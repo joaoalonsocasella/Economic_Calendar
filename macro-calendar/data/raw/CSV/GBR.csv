@@ -1,13 +1,13 @@
 Id,Start,Name,Impact,Currency
-f89434b7-6baf-4c70-a635-2d7562f18144,11/30/2026 00:01:00,BRC Shop Price Index (YoY),LOW,GBP
-29c521a2-663b-4b8d-aeb7-366932331a8f,11/30/2026 07:00:00,Nationwide Housing Prices n.s.a (YoY),LOW,GBP
-67a34a47-30c3-46cf-9267-da0f32ef6b0e,11/30/2026 07:00:00,Nationwide Housing Prices s.a (MoM),LOW,GBP
 2ac076e3-5def-44ef-9b55-716c6e89419d,11/30/2026 09:30:00,Consumer Credit,LOW,GBP
 e9e67865-9eba-4d1a-b48d-508f729a739b,11/30/2026 09:30:00,M4 Money Supply (MoM),LOW,GBP
 d48f776b-d47e-48fc-bd76-c7c028d750f4,11/30/2026 09:30:00,M4 Money Supply (YoY),LOW,GBP
 d352bcdc-7a78-42ca-9510-245dcaa055e5,11/30/2026 09:30:00,Mortgage Approvals,LOW,GBP
 f5a0807f-33d8-4153-bc85-8ba8db730411,11/30/2026 09:30:00,Net Lending to Individuals (MoM),LOW,GBP
 99163605-bd59-4ed1-bbea-4ccc43d2eb7e,11/30/2026 20:30:00,CFTC GBP NC Net Positions,LOW,GBP
+f89434b7-6baf-4c70-a635-2d7562f18144,12/01/2026 00:01:00,BRC Shop Price Index (YoY),LOW,GBP
+29c521a2-663b-4b8d-aeb7-366932331a8f,12/01/2026 07:00:00,Nationwide Housing Prices n.s.a (YoY),LOW,GBP
+67a34a47-30c3-46cf-9267-da0f32ef6b0e,12/01/2026 07:00:00,Nationwide Housing Prices s.a (MoM),LOW,GBP
 66375a51-5430-4a0f-8ccc-cf7be6d60833,12/01/2026 09:30:00,S&P Global Manufacturing PMI,LOW,GBP
 c8494bf8-5e7b-4038-84bc-be7210202c8a,12/01/2026 13:00:00,BoE's Breeden speech,MEDIUM,GBP
 72a10f0d-1d40-4a72-800a-c22751c7c58e,12/03/2026 09:30:00,S&P Global Composite PMI,LOW,GBP
@@ -16,6 +16,9 @@ c9d23882-32e7-495e-a533-9651eadb609a,12/03/2026 09:30:00,S&P Global Services PMI
 8d6ca15c-c093-4dc3-a51e-b14675cb0a13,12/04/2026 20:30:00,CFTC GBP NC Net Positions,LOW,GBP
 2af5fb8d-3d9d-4588-a778-23b4c2d1144f,12/07/2026 07:00:00,Lloyds House Price Index (MoM),LOW,GBP
 5c3c0df0-193e-4ac4-8ec5-53ef5468f973,12/07/2026 07:00:00,Lloyds House Price Index (YoY),LOW,GBP
+7c7ddda6-bf09-4e0f-8ad7-dba9b7f94768,12/07/2026 09:15:00,BoE's Governor Bailey speech,HIGH,GBP
+7ed626d8-f79e-40a7-ac68-207768e238fb,12/07/2026 10:30:00,BoE's Breeden speech,MEDIUM,GBP
+27e70306-9b69-48b2-983d-240d014fd8dc,12/07/2026 11:30:00,BoE's Ramsden speech,MEDIUM,GBP
 f4ebc9bc-a372-436c-802d-3cecd0569c30,12/08/2026 00:01:00,BRC Like-For-Like Retail Sales (YoY),MEDIUM,GBP
 16970454-1bc7-4a3d-9ff7-39e559f9a5c5,12/08/2026 10:30:00,10-y Bond Auction,LOW,GBP
 9c47a728-90ac-4800-afb2-ee2e52988da8,12/10/2026 00:01:00,RICS Housing Price Balance,LOW,GBP

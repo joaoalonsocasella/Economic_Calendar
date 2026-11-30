@@ -1,13 +1,9 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-0cd6f031-b059-4214-8727-4f68b2fe8834,11/29/2026 23:50:00,Industrial Production (MoM),HIGH,JPY,Release,0.17,Growth
-67e0ad5b-f0da-423f-b604-53d34146e9db,11/29/2026 23:50:00,Industrial Production (YoY),HIGH,JPY,Release,0.17,Growth
-ef1deda7-3f98-4e12-9f39-d9c58fff0935,11/29/2026 23:50:00,Large Retailer Sales,MEDIUM,JPY,Release,0.14,Confidence
-73544f82-358e-4198-ba30-f1d9f42b457a,11/29/2026 23:50:00,Retail Trade (YoY),MEDIUM,JPY,Release,0.11,Trade and External
-10af5562-4fd3-42ac-9f34-7d543bbaf482,11/29/2026 23:50:00,Retail Trade s.a (MoM),MEDIUM,JPY,Release,0.11,Trade and External
 47bd7710-68d7-4b6c-ac7d-531b3be86ff0,11/30/2026 01:05:00,BoJ Governor Ueda speech,MEDIUM,JPY,Speech,0.13,Monetary Policy
 8f895f9f-dd54-4b8b-a5ea-32f801c99ad5,11/30/2026 05:00:00,Annualized Housing Starts,LOW,JPY,Release,0.07,Housing
 aab2bb3f-7151-4bed-b851-14585e3bfd1f,11/30/2026 05:00:00,Construction Orders (YoY),HIGH,JPY,Release,0.17,Growth
 bd1ee578-4406-4643-91e3-d63408d2d67a,11/30/2026 05:00:00,Housing Starts (YoY),LOW,JPY,Release,0.07,Housing
+2a3dcba0-c699-4448-85b2-8628d75d00b7,11/30/2026 05:30:00,BoJ Governor Ueda speech,MEDIUM,JPY,Speech,0.13,Monetary Policy
 e6850255-a1db-4348-b55b-c073b4a0d762,11/30/2026 20:30:00,CFTC JPY NC Net Positions,LOW,JPY,Release,0.09,Money and Credit
 6dbb35b7-71bd-4bb6-9158-8dda124b01d5,11/30/2026 23:30:00,Jobs / Applicants Ratio,HIGH,JPY,Release,0.18,Labor Market
 30db7c3b-25bf-4c01-9ec8-bba458ee0f4d,11/30/2026 23:30:00,Unemployment Rate,HIGH,JPY,Release,0.18,Labor Market
