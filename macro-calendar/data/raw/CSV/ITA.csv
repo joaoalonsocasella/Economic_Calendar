@@ -1,31 +1,20 @@
 Id,Start,Name,Impact,Currency
-b637e479-07f9-4baa-8c24-0da8992fdf20,11/30/2026 09:00:00,Business Confidence,LOW,EUR
-3df90316-b9fb-4cfd-8764-44f5e8c22987,11/30/2026 09:00:00,Consumer Confidence,LOW,EUR
-64586637-e46e-4652-bcd4-c6bef6fc5bfc,11/30/2026 10:00:00,Consumer Price Index (EU Norm) (MoM),LOW,EUR
-80417baf-7adc-407f-af87-c89911570002,11/30/2026 10:00:00,Consumer Price Index (EU Norm) (YoY),MEDIUM,EUR
-f2954435-9c84-4814-a710-8561be0c990b,11/30/2026 10:00:00,Consumer Price Index (MoM),LOW,EUR
-1c0c0143-7f27-4ca5-9cc2-1234ac7ec10a,11/30/2026 10:00:00,Consumer Price Index (YoY),MEDIUM,EUR
-d0867e88-70c8-46fc-9259-5c410ffda31b,11/30/2026 11:00:00,Producer Price Index (MoM),LOW,EUR
-ca1b69d3-f387-43e4-bd8c-079844eba7b5,11/30/2026 11:00:00,Producer Price Index (YoY),LOW,EUR
-2e8c9a4a-c743-4e7f-aa13-3854c1b7bc57,12/01/2026 08:45:00,HCOB Manufacturing PMI,MEDIUM,EUR
-76bf1933-ff14-47af-bed3-c59fcfae6eae,12/01/2026 09:00:00,Gross Domestic Product (QoQ),MEDIUM,EUR
-f8dd066f-e845-4c21-981d-ff35810a82f6,12/01/2026 09:00:00,Gross Domestic Product (YoY),MEDIUM,EUR
 2a7f9bb7-8152-4e86-bf89-fa2300b12bc1,12/02/2026 09:00:00,Unemployment,LOW,EUR
 4e140149-18a4-42dc-9b08-795c2ceeadae,12/03/2026 08:45:00,HCOB Services PMI,LOW,EUR
 4f77ad4b-94bc-4eb9-a922-6bf6bd74235a,12/04/2026 10:00:00,Retail Sales n.s.a (YoY),LOW,EUR
 0a36bf3b-1fad-47f6-a632-d2723f3d370e,12/04/2026 10:00:00,Retail Sales s.a. (MoM),LOW,EUR
 0464a370-8e4b-4d7c-a116-210ced5a3a6c,12/11/2026 09:00:00,Industrial Output s.a. (MoM),LOW,EUR
 e9ae98b1-c763-4f27-b7d9-25693585e374,12/11/2026 09:00:00,Industrial Output w.d.a (YoY),LOW,EUR
-9ebadadb-ad01-404a-b0be-c7814d804a5c,12/15/2026 09:00:00,Global Trade Balance,LOW,EUR
-ec86b06c-24d1-4871-8438-1269f2d6bd2c,12/15/2026 09:00:00,Trade Balance EU,LOW,EUR
 2dee91ae-a22b-4b6b-b0ee-5bbe7e3f0aaf,12/16/2026 09:00:00,Consumer Price Index (EU Norm) (MoM),LOW,EUR
 c9256bc0-8e91-46d8-9988-68750b0fa2ef,12/16/2026 09:00:00,Consumer Price Index (EU Norm) (YoY),MEDIUM,EUR
 bb050a4f-39d1-4b7c-811e-cbf6a122ce3d,12/16/2026 09:00:00,Consumer Price Index (MoM),LOW,EUR
 5e2fc6ef-c444-4eb6-a140-32d30183c184,12/16/2026 09:00:00,Consumer Price Index (YoY),MEDIUM,EUR
+9ebadadb-ad01-404a-b0be-c7814d804a5c,12/16/2026 10:00:00,Global Trade Balance,LOW,EUR
+ec86b06c-24d1-4871-8438-1269f2d6bd2c,12/16/2026 10:00:00,Trade Balance EU,LOW,EUR
+0b45a107-3e78-4a43-bbb3-e7d18dfd604e,12/18/2026 09:00:00,Industrial Sales n.s.a. (YoY),LOW,EUR
+c1672ff4-ee10-49fe-9d67-eb1b56471c32,12/18/2026 09:00:00,Industrial Sales s.a. (MoM),LOW,EUR
 8044cfdc-4125-44d5-af15-c57abc3738da,12/22/2026 09:00:00,Business Confidence,LOW,EUR
 4ecd5078-1240-475b-a8d1-483463092030,12/22/2026 09:00:00,Consumer Confidence,LOW,EUR
-0b45a107-3e78-4a43-bbb3-e7d18dfd604e,12/22/2026 09:00:00,Industrial Sales n.s.a. (YoY),LOW,EUR
-c1672ff4-ee10-49fe-9d67-eb1b56471c32,12/22/2026 09:00:00,Industrial Sales s.a. (MoM),LOW,EUR
 49cd6500-a0f2-4266-929f-b12b8bb20af8,12/22/2026 09:00:00,Trade Balance non-EU,LOW,EUR
 0b688deb-7311-47bf-96f3-3f472f9eaa07,12/22/2026 10:00:00,Producer Price Index (MoM),LOW,EUR
 83647859-a56a-49e8-adb6-a9da7427bece,12/22/2026 10:00:00,Producer Price Index (YoY),LOW,EUR

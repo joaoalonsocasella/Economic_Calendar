@@ -1,15 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-2ac076e3-5def-44ef-9b55-716c6e89419d,11/30/2026 09:30:00,Consumer Credit,MEDIUM,GBP,Release,0.14,Confidence
-e9e67865-9eba-4d1a-b48d-508f729a739b,11/30/2026 09:30:00,M4 Money Supply (MoM),HIGH,GBP,Release,0.19,Inflation
-d48f776b-d47e-48fc-bd76-c7c028d750f4,11/30/2026 09:30:00,M4 Money Supply (YoY),HIGH,GBP,Release,0.19,Inflation
-d352bcdc-7a78-42ca-9510-245dcaa055e5,11/30/2026 09:30:00,Mortgage Approvals,LOW,GBP,Release,0.07,Housing
-f5a0807f-33d8-4153-bc85-8ba8db730411,11/30/2026 09:30:00,Net Lending to Individuals (MoM),MEDIUM,GBP,Release,0.11,Trade and External
-99163605-bd59-4ed1-bbea-4ccc43d2eb7e,11/30/2026 20:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
-f89434b7-6baf-4c70-a635-2d7562f18144,12/01/2026 00:01:00,BRC Shop Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
-29c521a2-663b-4b8d-aeb7-366932331a8f,12/01/2026 07:00:00,Nationwide Housing Prices n.s.a (YoY),LOW,GBP,Release,0.07,Housing
-67a34a47-30c3-46cf-9267-da0f32ef6b0e,12/01/2026 07:00:00,Nationwide Housing Prices s.a (MoM),LOW,GBP,Release,0.07,Housing
-66375a51-5430-4a0f-8ccc-cf7be6d60833,12/01/2026 09:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
-c8494bf8-5e7b-4038-84bc-be7210202c8a,12/01/2026 13:00:00,BoE's Breeden speech,MEDIUM,GBP,Speech,0.13,Monetary Policy
 72a10f0d-1d40-4a72-800a-c22751c7c58e,12/03/2026 09:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
 c9d23882-32e7-495e-a533-9651eadb609a,12/03/2026 09:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
 7afa706e-4e06-47be-9529-cd53b52f65bb,12/04/2026 09:30:00,S&P Global Construction PMI,HIGH,GBP,Release,0.17,Growth
@@ -54,6 +43,9 @@ af6e4ab4-b346-4bb4-8e1c-ed14b6d88a62,12/16/2026 07:00:00,Producer Price Index - 
 5506b73a-b3a8-45bf-8b7d-c56a9a85b67f,12/16/2026 07:00:00,Retail Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
 2d3422db-4437-46ed-87dd-89f563f39dba,12/16/2026 07:00:00,Retail Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
 d8e8d4e2-ee3c-4354-8534-988f7db6602f,12/16/2026 09:30:00,DCLG House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+c1fad5b6-2c60-42c6-81b6-225356d50b58,12/16/2026 09:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+a0116d5c-b86f-4110-ae86-af5216e42d06,12/16/2026 09:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+d4e6adc8-b86e-4eb8-9596-b4ee5740b156,12/16/2026 09:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
 20d0bbdf-40b5-4270-8165-32d9e389fe99,12/17/2026 12:00:00,BoE Interest Rate Decision,MEDIUM,GBP,Speech,0.13,Monetary Policy
 45fd5630-ed13-406b-8dba-b8b189d39470,12/17/2026 12:00:00,BoE Minutes,HIGH,GBP,Release,0.2,Monetary Policy
 88d683db-2eff-4800-8909-cec520543c0c,12/17/2026 12:00:00,BoE Monetary Policy Summary,MEDIUM,GBP,Speech,0.13,Monetary Policy
@@ -65,9 +57,6 @@ f9d06df6-4d55-4946-b1b5-6f61a2a958e8,12/18/2026 07:00:00,Retail Sales (MoM),HIGH
 e9c7246d-b418-4a02-b111-e05707635a4e,12/18/2026 07:00:00,Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
 55732ed4-f034-4f80-a671-9d62241dc058,12/18/2026 07:00:00,Retail Sales ex-Fuel (MoM),HIGH,GBP,Release,0.17,Growth
 07de2220-0363-426a-87f8-81aeb4d4c186,12/18/2026 07:00:00,Retail Sales ex-Fuel (YoY),HIGH,GBP,Release,0.17,Growth
-c1fad5b6-2c60-42c6-81b6-225356d50b58,12/18/2026 09:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
-a0116d5c-b86f-4110-ae86-af5216e42d06,12/18/2026 09:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
-d4e6adc8-b86e-4eb8-9596-b4ee5740b156,12/18/2026 09:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
 3aece348-f055-4719-83eb-68d7501a6fbb,12/18/2026 20:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
 0703bf4e-976a-4c3e-bc0d-55e393911fb0,12/22/2026 07:00:00,Current Account,MEDIUM,GBP,Release,0.11,Trade and External
 6f813c00-f5fe-4c23-812a-73b829921cfb,12/22/2026 07:00:00,Gross Domestic Product (QoQ),HIGH,GBP,Release,0.17,Growth

@@ -1,7 +1,4 @@
 Id,Start,Name,Impact,Currency
-b8e256a1-78a3-45a0-bb1f-9a754462877e,11/30/2026 07:00:00,Retail Sales (MoM),LOW,SEK
-e38352d8-85da-40df-a366-3f98bb3357af,11/30/2026 07:00:00,Retail Sales (YoY),LOW,SEK
-215a6fe6-9d15-4464-866d-e9f8aab81a75,12/01/2026 07:30:00,Manufacturing PMI,LOW,SEK
 1cc6cf19-c759-40ee-914b-dd57017f4e4e,12/04/2026 07:00:00,Consumer Price Index (MoM),LOW,SEK
 003383f4-ea7e-4ebf-8478-b79c21eec272,12/04/2026 07:00:00,Consumer Price Index (YoY),LOW,SEK
 8aa1a6d4-dca4-4dbb-a5bb-b64055c3e73e,12/04/2026 07:00:00,Current Account (QoQ),LOW,SEK
@@ -11,8 +8,8 @@ cced7100-2893-4fd2-a48b-a1650fd18f2c,12/10/2026 07:00:00,Industrial Production V
 c1ad8292-1ea3-4416-8c22-0c89afd4fa2a,12/11/2026 07:00:00,Consumer Price Index (MoM),LOW,SEK
 be7dbe81-d297-4e2f-aa21-d8b7be242a30,12/11/2026 07:00:00,Consumer Price Index (YoY),LOW,SEK
 b5bff10d-0ebb-430c-993a-5d12a7caabe7,12/16/2026 08:30:00,Riksbank Interest Rate Decision,MEDIUM,SEK
+0ebe2c3b-c08f-4449-80fb-91363dac7beb,12/18/2026 07:00:00,Consumer Confidence (MoM),LOW,SEK
 0c6f085b-8f41-4723-9415-1cef3f181733,12/18/2026 07:00:00,Unemployment Rate,LOW,SEK
-0ebe2c3b-c08f-4449-80fb-91363dac7beb,12/18/2026 08:00:00,Consumer Confidence (MoM),LOW,SEK
 d1a7cb72-b289-4be7-8b7f-d2fe7932e5b0,12/22/2026 07:00:00,Retail Sales (MoM),LOW,SEK
 fc72b633-bd30-4f2a-b15e-f48635109e28,12/22/2026 07:00:00,Retail Sales (YoY),LOW,SEK
 e3f982bb-b826-4a2e-9a53-a48952a95465,12/23/2026 07:00:00,Producer Price Index (MoM),LOW,SEK

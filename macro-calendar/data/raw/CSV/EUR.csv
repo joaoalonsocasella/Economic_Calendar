@@ -1,15 +1,4 @@
 Id,Start,Name,Impact,Currency
-80cc0fba-2248-444e-8ed6-11f39da4b42d,11/30/2026 14:30:00,ECB's President Lagarde speech,HIGH,EUR
-e914d300-6dd8-4792-82fa-5af3b2838a2b,11/30/2026 16:30:00,ECB's President Lagarde speech,HIGH,EUR
-19a3bcc8-f966-4e0f-ab5d-5b265974f179,11/30/2026 20:30:00,CFTC EUR NC Net Positions,LOW,EUR
-1371f6a9-710d-46bc-9fe4-58eac188d11c,12/01/2026 09:00:00,HCOB Manufacturing PMI,LOW,EUR
-6ca97029-5fe1-45f4-8ca7-8f32a6abf812,12/01/2026 10:00:00,Core Harmonized Index of Consumer Prices (MoM),HIGH,EUR
-5f477094-400c-4edc-aac7-6b3b1b1dfd43,12/01/2026 10:00:00,Core Harmonized Index of Consumer Prices (YoY),HIGH,EUR
-e74661dc-6d8d-4dca-a3fe-d6356704db85,12/01/2026 10:00:00,Harmonized Index of Consumer Prices (MoM),HIGH,EUR
-13df1ec8-04bc-421d-8bbc-0643492628ef,12/01/2026 10:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
-2502aa4f-c753-4e68-bb5f-772b91657134,12/01/2026 14:50:00,ECB's Cipollone speech,MEDIUM,EUR
-8c5cf796-eb92-4ab3-b1b2-9a81414f6f6f,12/01/2026 15:45:00,ECB's Lane speech,MEDIUM,EUR
-70a36e0f-b056-43cf-99a9-eaaf57e68b4f,12/01/2026 18:00:00,ECB's Lane speech,MEDIUM,EUR
 e68d4561-0869-434e-9d8d-661c2af60fcf,12/02/2026 08:40:00,ECB's President Lagarde speech,HIGH,EUR
 df78383c-0af0-424a-b1c0-c6b25eead7a7,12/02/2026 10:00:00,Unemployment Rate,MEDIUM,EUR
 3ac3ed50-b39e-4818-b2f1-08d67b2446b0,12/02/2026 15:00:00,ECB's Lane speech,MEDIUM,EUR
@@ -44,6 +33,7 @@ d3d3b2c7-c851-4854-8631-a0ffa03099af,12/11/2026 20:30:00,CFTC EUR NC Net Positio
 ed203753-abd4-46af-af1c-f2caff504f05,12/16/2026 09:00:00,HCOB Services PMI,HIGH,EUR
 1e2494d6-9043-4fe9-8953-bbd90e96fad3,12/16/2026 10:00:00,Trade Balance n.s.a.,LOW,EUR
 a3ddf941-dd9d-40cf-bb4c-01e9cfdea832,12/16/2026 10:00:00,Trade Balance s.a.,LOW,EUR
+eeae4714-0714-4fd0-a415-aa34c9db256b,12/17/2026 00:00:00,EU leaders summit,MEDIUM,EUR
 8c6b8924-eb77-4f4c-87e0-4dea59ee6eca,12/17/2026 10:00:00,Core Harmonized Index of Consumer Prices (MoM),MEDIUM,EUR
 db7e299a-d1b0-403a-80d6-659e274435b0,12/17/2026 10:00:00,Core Harmonized Index of Consumer Prices (YoY),MEDIUM,EUR
 39e1cba6-967a-426b-9e5a-6049260b8ec0,12/17/2026 10:00:00,Harmonized Index of Consumer Prices (MoM),MEDIUM,EUR
@@ -53,6 +43,7 @@ a3fd5937-a447-4e10-9aca-03ae94fdc344,12/17/2026 13:15:00,ECB Main Refinancing Op
 98e5408c-8198-4bc3-9102-1db253c44f45,12/17/2026 13:15:00,ECB Monetary Policy Statement,HIGH,EUR
 e69a23d4-381a-4f5f-aa44-4928bf6ef9a3,12/17/2026 13:15:00,ECB Rate On Deposit Facility,HIGH,EUR
 86f08fae-98cc-43fa-a545-3c89d483cff5,12/17/2026 13:45:00,ECB Press Conference,HIGH,EUR
+a638339e-4106-4745-adfe-7d9330a0d6c3,12/18/2026 00:00:00,EU leaders summit,MEDIUM,EUR
 f30bf53b-f818-4298-91fe-0aaec6228512,12/18/2026 09:00:00,Current Account n.s.a,LOW,EUR
 65256e5d-4640-4d68-858d-0ccc81b98f92,12/18/2026 09:00:00,Current Account s.a,LOW,EUR
 d6a57e5c-b617-4f7e-a5d9-b58d8ab3107b,12/18/2026 10:00:00,Construction Output  s.a (MoM),LOW,EUR

@@ -1,13 +1,13 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
 c8f67653-cb10-4014-82dd-8abb52967836,12/07/2026 11:00:00,FX Reserves,LOW,ILS,Release,0.09,Money and Credit
 101ce854-1c33-4825-bb39-891b11836311,12/10/2026 11:00:00,Budget Balance - ILS,MEDIUM,ILS,Release,0.11,Trade and External
-9fde08b1-7e9b-4961-b7fd-467d2d6585f1,12/12/2026 11:00:00,Exports,MEDIUM,ILS,Release,0.11,Trade and External
-ca499ebd-00b0-4740-afbe-b1d1a6c032a4,12/12/2026 11:00:00,Imports,MEDIUM,ILS,Release,0.11,Trade and External
-25b509b5-ccdc-4afd-9f76-7076e85e6e56,12/12/2026 11:00:00,Trade Balance,MEDIUM,ILS,Release,0.11,Trade and External
-859d5170-9859-41a6-bdc8-ce28c6fcd9c7,12/14/2026 16:30:00,Consumer Price Index (MoM),HIGH,ILS,Release,0.19,Inflation
-72c1547f-750e-4f48-85fb-ff1e474e6519,12/14/2026 16:30:00,Consumer Price Index (YoY),HIGH,ILS,Release,0.19,Inflation
-75294d23-64d2-474e-8c0f-80e0ceffdbc4,12/15/2026 11:00:00,Gross Domestic Product (QoQ),HIGH,ILS,Release,0.17,Growth
+9fde08b1-7e9b-4961-b7fd-467d2d6585f1,12/13/2026 11:00:00,Exports,MEDIUM,ILS,Release,0.11,Trade and External
+ca499ebd-00b0-4740-afbe-b1d1a6c032a4,12/13/2026 11:00:00,Imports,MEDIUM,ILS,Release,0.11,Trade and External
+25b509b5-ccdc-4afd-9f76-7076e85e6e56,12/13/2026 11:00:00,Trade Balance,MEDIUM,ILS,Release,0.11,Trade and External
 4710a20f-79ba-45cc-a6d2-be76289e6ab2,12/15/2026 11:00:00,M1 Money Supply (YoY),HIGH,ILS,Release,0.19,Inflation
+859d5170-9859-41a6-bdc8-ce28c6fcd9c7,12/15/2026 16:30:00,Consumer Price Index (MoM),HIGH,ILS,Release,0.19,Inflation
+72c1547f-750e-4f48-85fb-ff1e474e6519,12/15/2026 16:30:00,Consumer Price Index (YoY),HIGH,ILS,Release,0.19,Inflation
+75294d23-64d2-474e-8c0f-80e0ceffdbc4,12/16/2026 11:00:00,Gross Domestic Product (QoQ),HIGH,ILS,Release,0.17,Growth
 0f78f7d7-15f8-43ed-8576-f6b6f054743e,12/26/2026 11:00:00,Industrial Production (MoM),HIGH,ILS,Release,0.17,Growth
 96a3bc65-9d69-408f-9be0-08f1e0899f61,01/04/2027 14:00:00,BoI Interest Rate Decision,HIGH,ILS,Release,0.2,Monetary Policy
 f24c7a27-184f-431c-a2d6-dedf64e0e461,01/07/2027 11:00:00,FX Reserves,LOW,ILS,Release,0.09,Money and Credit

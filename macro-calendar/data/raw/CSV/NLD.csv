@@ -1,6 +1,4 @@
 Id,Start,Name,Impact,Currency
-c83590a4-91bd-4e2a-870d-050790b1625b,12/01/2026 05:30:00,Retail Sales (YoY),LOW,EUR
-e693f7f4-c392-428d-89ba-dcfef2608116,12/01/2026 06:00:00,Nevi Manufacturing PMI,LOW,EUR
 2a177fed-8d11-4ab1-abe5-9c8ae5eaaab2,12/08/2026 05:30:00,Consumer Price Index n.s.a (YoY),LOW,EUR
 c9e85af1-036a-4907-8637-ad7418b7d1df,12/09/2026 05:30:00,Consumer Spending Volume,LOW,EUR
 bec972e5-fc97-4ca2-bb97-daec8d5b422b,12/10/2026 05:30:00,Manufacturing Output (MoM),LOW,EUR
@@ -23,30 +21,44 @@ a006cea8-0c49-4d15-aa44-9bd863563427,02/09/2027 05:30:00,Consumer Price Index n.
 1fc90195-95a2-46cb-a479-0557c7a9002c,03/09/2027 05:30:00,Consumer Price Index n.s.a (YoY),LOW,EUR
 a8facf1c-32a8-4f89-be47-6dc2873269f0,03/09/2027 05:30:00,Consumer Spending Volume,LOW,EUR
 55d90754-7582-4301-98de-c388eebf55bd,03/22/2027 05:30:00,Consumer Confidence Adj,LOW,EUR
+2a352f98-9054-4ee9-bf74-422db96374ef,03/23/2027 06:30:00,Gross Domestic Product n.s.a (YoY),LOW,EUR
+cf289769-8cf9-4739-86c3-7404a1974e8a,03/23/2027 06:30:00,"Gross Domestic Product s.a (QoQ) ",LOW,EUR
 ada54cd4-1b7b-46bb-bc0d-e61ac81411c5,04/08/2027 04:30:00,Consumer Price Index n.s.a (YoY),LOW,EUR
 23fd7aa0-5f46-4e9f-86d4-d8b0f16935e1,04/08/2027 04:30:00,Consumer Spending Volume,LOW,EUR
 a84a7cde-dd70-488f-af4e-f5efc2ef16fb,04/22/2027 04:30:00,Consumer Confidence Adj,LOW,EUR
+7be55c6e-94d0-461e-9099-277edcef0b7d,04/30/2027 07:30:00,Gross Domestic Product n.s.a (YoY),LOW,EUR
+130dff4c-1b6f-410d-87a5-37329b26e0d7,04/30/2027 07:30:00,"Gross Domestic Product s.a (QoQ) ",LOW,EUR
 2e1492eb-49d3-491d-868d-01d80e9e8f05,05/06/2027 04:30:00,Consumer Spending Volume,LOW,EUR
 c4015280-8385-4e4a-9f4f-4e37a702999a,05/10/2027 04:30:00,Consumer Price Index n.s.a (YoY),LOW,EUR
 f7927d0e-3eeb-4d39-804c-a0596a3adf35,05/21/2027 04:30:00,Consumer Confidence Adj,LOW,EUR
 af155abf-4b41-4418-a637-3c0be684c1f9,06/09/2027 04:30:00,Consumer Spending Volume,LOW,EUR
 de2c095e-0b55-428c-a06e-305c74519130,06/11/2027 04:30:00,Consumer Price Index n.s.a (YoY),LOW,EUR
 5c4a4572-1e0c-4d6f-8d34-d2b1194284af,06/22/2027 04:30:00,Consumer Confidence Adj,LOW,EUR
+960776dd-841c-4b18-9d82-735fd0f8760c,06/24/2027 05:30:00,Gross Domestic Product n.s.a (YoY),LOW,EUR
+be54b0a8-f60a-4c37-b95f-3c4eb04ff30e,06/24/2027 05:30:00,"Gross Domestic Product s.a (QoQ) ",LOW,EUR
 1271d37a-c3b8-4837-9fce-385235ca71e8,07/08/2027 04:30:00,Consumer Price Index n.s.a (YoY),LOW,EUR
 0e9c2572-262f-4966-b8e1-9b5c9fc1845f,07/08/2027 04:30:00,Consumer Spending Volume,LOW,EUR
 018056b2-ce05-476c-8f9f-769281157206,07/23/2027 04:30:00,Consumer Confidence Adj,LOW,EUR
+de46b166-b62d-4d39-9a95-61d071df854d,07/30/2027 07:30:00,Gross Domestic Product n.s.a (YoY),LOW,EUR
+34d95c28-c36e-4673-a160-f05225dac64f,07/30/2027 07:30:00,"Gross Domestic Product s.a (QoQ) ",LOW,EUR
 d1feff43-bfd7-4e22-8180-dd4c868088e6,08/06/2027 04:30:00,Consumer Spending Volume,LOW,EUR
 345640ba-224e-4849-97b3-9d5c08f6295f,08/10/2027 04:30:00,Consumer Price Index n.s.a (YoY),LOW,EUR
 a25058fe-8c70-497b-96f0-33368fa8b87a,08/23/2027 04:30:00,Consumer Confidence Adj,LOW,EUR
 670d6fe0-5f4a-4d34-bd3d-1fba19634685,09/07/2027 04:30:00,Consumer Spending Volume,LOW,EUR
 c959d964-fdba-4c94-bb6f-c60c539c6070,09/09/2027 04:30:00,Consumer Price Index n.s.a (YoY),LOW,EUR
 37b0b2cd-ce67-4827-924f-bc5fab6ec648,09/23/2027 04:30:00,Consumer Confidence Adj,LOW,EUR
+bee0da0b-3131-475b-b0e1-5e4e5bf0a56f,09/23/2027 05:30:00,Gross Domestic Product n.s.a (YoY),LOW,EUR
+bcf029d7-115f-45ba-a471-2c2129a8909f,09/23/2027 05:30:00,"Gross Domestic Product s.a (QoQ) ",LOW,EUR
 86de96fe-c589-4b49-898a-ceb85be1924e,10/08/2027 04:30:00,Consumer Price Index n.s.a (YoY),LOW,EUR
 d2ddc739-66ac-4b0d-8ed5-24e8e60fb87b,10/08/2027 04:30:00,Consumer Spending Volume,LOW,EUR
 cf963858-f10c-457d-b59e-2c40352b5a41,10/22/2027 04:30:00,Consumer Confidence Adj,LOW,EUR
+b00a3120-08de-4893-9af2-34be5de2d11a,10/29/2027 07:30:00,Gross Domestic Product n.s.a (YoY),LOW,EUR
+4cfa64df-0f6a-4dc1-bb65-c6d7a6798840,10/29/2027 07:30:00,"Gross Domestic Product s.a (QoQ) ",LOW,EUR
 8f776417-ff46-4240-ae85-5e0759c0d1b2,11/09/2027 05:30:00,Consumer Spending Volume,LOW,EUR
 9c18a55f-e6c7-4d7d-a92c-8b679af55d4a,11/11/2027 05:30:00,Consumer Price Index n.s.a (YoY),LOW,EUR
 319341ae-ea5d-4574-acb6-75cbd5cfdfc4,11/23/2027 05:30:00,Consumer Confidence Adj,LOW,EUR
 1b2526ef-48df-4517-8508-d80353c17af0,12/08/2027 05:30:00,Consumer Spending Volume,LOW,EUR
 b1c32fde-74fd-41a0-8485-4c59fa248ba7,12/09/2027 05:30:00,Consumer Price Index n.s.a (YoY),LOW,EUR
 01c1b4c1-5da6-405a-85c0-980b4f90cb14,12/22/2027 05:30:00,Consumer Confidence Adj,LOW,EUR
+15d93cdf-7679-4e96-89ba-ad1116d07eb6,12/23/2027 05:30:00,Gross Domestic Product n.s.a (YoY),LOW,EUR
+fe3aa990-bae2-42a7-972e-40ac8dbdef3a,12/23/2027 05:30:00,"Gross Domestic Product s.a (QoQ) ",LOW,EUR

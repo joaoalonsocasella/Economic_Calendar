@@ -1,17 +1,13 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-da13dcd0-3bb2-42e0-87a5-644a69ccb7f1,12/01/2026 00:00:00,Trade Balance,MEDIUM,KRW,Release,0.11,Trade and External
-ff6fe553-f8ca-4843-a7ba-f3bce516c146,12/01/2026 00:30:00,S&P Global Manufacturing PMI,HIGH,KRW,Release,0.17,Growth
-d3691977-e60b-40b9-923a-aed4b1998874,12/01/2026 23:00:00,Consumer Price Index Growth (MoM),HIGH,KRW,Release,0.19,Inflation
-aabad44f-5571-4320-a148-a5d2e5432f08,12/01/2026 23:00:00,Consumer Price Index Growth (YoY),HIGH,KRW,Release,0.19,Inflation
 e85a4be4-8b1b-43d9-b07b-e87c01d9245b,12/03/2026 21:00:00,FX Reserves,LOW,KRW,Release,0.09,Money and Credit
 ad8d8680-401a-4f7f-a933-8af297958559,12/07/2026 23:00:00,Current Account Balance,MEDIUM,KRW,Release,0.11,Trade and External
 bf33e13c-eb58-440b-8cb0-2f0e2b96d10f,12/08/2026 23:00:00,Gross Domestic Product Growth (QoQ) ,HIGH,KRW,Release,0.17,Growth
 92eff390-d78f-4581-9812-3e6a5aaa13b9,12/08/2026 23:00:00,Gross Domestic Product Growth (YoY),HIGH,KRW,Release,0.17,Growth
 0f9a9f1e-53b1-44b0-808d-6274449695e6,12/14/2026 21:00:00,Export Price Growth (YoY),MEDIUM,KRW,Release,0.11,Trade and External
 c8037e37-e581-4de4-910a-cebe1703ce54,12/14/2026 21:00:00,Import Price Growth (YoY),MEDIUM,KRW,Release,0.11,Trade and External
+74ac9c7e-d354-4ad3-97cd-edf25b053f87,12/14/2026 23:55:00,Trade Balance,MEDIUM,KRW,Release,0.11,Trade and External
 18db6eda-9404-4ae4-b9f1-40d59e2b920a,12/15/2026 03:00:00,Money Supply Growth,HIGH,KRW,Release,0.2,Monetary Policy
 fb6e9356-f351-4e2e-81aa-32db0411d085,12/15/2026 23:00:00,Unemployment Rate,HIGH,KRW,Release,0.18,Labor Market
-74ac9c7e-d354-4ad3-97cd-edf25b053f87,12/15/2026 23:55:00,Trade Balance,MEDIUM,KRW,Release,0.11,Trade and External
 f21bb2dd-c767-4129-aa5f-21ae2053b159,12/21/2026 21:00:00,Producer Price Index Growth (MoM),HIGH,KRW,Release,0.19,Inflation
 50fce11a-41c7-4002-b0e1-32dc1ce88ec4,12/21/2026 21:00:00,Producer Price Index Growth (YoY),HIGH,KRW,Release,0.19,Inflation
 5ce117cd-526c-4eeb-9bd4-e54874334716,12/23/2026 01:00:00,BoK Interest Rate Decision,HIGH,KRW,Release,0.2,Monetary Policy

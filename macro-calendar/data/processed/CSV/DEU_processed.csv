@@ -1,25 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-3033ecec-c2de-46c8-8c72-88871aabc101,11/30/2026 07:00:00,Import Price Index (MoM),HIGH,EUR,Release,0.468,Trade and External
-cc25182e-9821-4ed8-b2e3-e220875b0d79,11/30/2026 07:00:00,Import Price Index (YoY),HIGH,EUR,Release,0.468,Trade and External
-10b668f4-0aed-4abc-81bd-8d73aa7719db,11/30/2026 07:00:00,Retail Sales (MoM),HIGH,EUR,Release,0.722,Growth
-8b56deba-be73-4a31-b27b-80578a8e8ad7,11/30/2026 07:00:00,Retail Sales (YoY),HIGH,EUR,Release,0.722,Growth
-56c8eba1-ca84-473b-8061-b685e0ab3809,11/30/2026 09:00:00,Baden-Wuerttemberg CPI (MoM),HIGH,EUR,Release,0.807,Inflation
-c0a71dac-e369-4972-b701-f719f1a003b7,11/30/2026 09:00:00,Baden-Wuerttemberg CPI (YoY),HIGH,EUR,Release,0.807,Inflation
-9f67838d-66fc-49cb-9d77-9ff78d3d1ebd,11/30/2026 09:00:00,Bavaria CPI (MoM),HIGH,EUR,Release,0.807,Inflation
-a8ffded1-0d68-42db-8726-92bf1924d256,11/30/2026 09:00:00,Bavaria CPI (YoY),HIGH,EUR,Release,0.807,Inflation
-fa5c85f2-522d-4648-a512-2a409d5035c3,11/30/2026 09:00:00,Brandenburg CPI (MoM),HIGH,EUR,Release,0.807,Inflation
-1a09059e-a112-44e2-bf8b-64b736fcd833,11/30/2026 09:00:00,Brandenburg CPI (YoY),HIGH,EUR,Release,0.807,Inflation
-c3fc7761-15ed-4754-9d26-288ef15142cc,11/30/2026 09:00:00,Hesse CPI (MoM),HIGH,EUR,Release,0.807,Inflation
-72184f9a-7982-4686-8cc4-1433d1f053fa,11/30/2026 09:00:00,Hesse CPI (YoY),HIGH,EUR,Release,0.807,Inflation
-415d5d29-6248-46f6-9daf-fffc2a26a07a,11/30/2026 09:00:00,North Rhine-Westphalia CPI (MoM),HIGH,EUR,Release,0.807,Inflation
-6f2991f1-df42-403d-ba39-201495033a2c,11/30/2026 09:00:00,North Rhine-Westphalia CPI (YoY),HIGH,EUR,Release,0.807,Inflation
-1bc8cc5c-9f29-4cd8-91b7-037044f3c53c,11/30/2026 09:00:00,Saxony CPI (MoM),HIGH,EUR,Release,0.807,Inflation
-f106ed34-0155-44c7-b4be-f083027c2723,11/30/2026 09:00:00,Saxony CPI (YoY),HIGH,EUR,Release,0.807,Inflation
-9432f73f-46b0-4e30-aaac-95ba108fea8a,11/30/2026 13:00:00,Consumer Price Index (MoM),HIGH,EUR,Release,0.807,Inflation
-20297ef8-2ae3-4b02-be51-525d787ef369,11/30/2026 13:00:00,Consumer Price Index (YoY),HIGH,EUR,Release,0.807,Inflation
-cf02c40b-3877-408e-a196-5c3476773e11,11/30/2026 13:00:00,Harmonized Index of Consumer Prices (MoM),HIGH,EUR,Release,0.595,Confidence
-06bdc96f-b26f-4a80-82dc-0ba06567ade1,11/30/2026 13:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR,Release,0.595,Confidence
-cd1801c6-14e1-4b00-b7f5-6fa4c0de39d1,12/01/2026 08:55:00,HCOB Manufacturing PMI,HIGH,EUR,Release,0.722,Growth
 d13d30fe-321e-41cb-b213-58bf6ffd4009,12/03/2026 08:55:00,HCOB Composite PMI,HIGH,EUR,Release,0.722,Growth
 2eab94e0-1e1f-44c3-b5f7-651982111089,12/03/2026 08:55:00,HCOB Services PMI,HIGH,EUR,Release,0.722,Growth
 5d3f462a-9cb4-4d51-8d21-8c1743073721,12/07/2026 07:00:00,Factory Orders n.s.a. (YoY),HIGH,EUR,Release,0.722,Growth
@@ -34,8 +13,8 @@ ffba2df2-e263-4625-9ed4-089999ab77bf,12/10/2026 07:00:00,Consumer Price Index (M
 3b7cd01c-22a5-43f0-87d5-5f168db0f5db,12/10/2026 07:00:00,Harmonized Index of Consumer Prices (MoM),HIGH,EUR,Release,0.595,Confidence
 daea703a-7c66-4bd1-846c-b3283b9c5f6b,12/10/2026 07:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR,Release,0.595,Confidence
 654afabf-69a6-4917-890d-9e22ced45017,12/11/2026 13:30:00,Current Account n.s.a.,HIGH,EUR,Release,0.468,Trade and External
-0090b877-ab6f-4d2f-821c-10a7ca37b342,12/14/2026 07:00:00,Wholesale Price Index (MoM),HIGH,EUR,Release,0.468,Trade and External
-1c6859ac-494b-4a2f-b1ac-cc4e19c2a129,12/14/2026 07:00:00,Wholesale Price Index (YoY),HIGH,EUR,Release,0.468,Trade and External
+0090b877-ab6f-4d2f-821c-10a7ca37b342,12/15/2026 07:00:00,Wholesale Price Index (MoM),HIGH,EUR,Release,0.468,Trade and External
+1c6859ac-494b-4a2f-b1ac-cc4e19c2a129,12/15/2026 07:00:00,Wholesale Price Index (YoY),HIGH,EUR,Release,0.468,Trade and External
 f4404ea2-b6a5-4f71-b06a-470e1de1738d,12/15/2026 10:00:00,ZEW Survey – Current Situation,HIGH,EUR,Release,0.595,Confidence
 9afee1ad-50c3-4752-85f3-ea795d6e08de,12/15/2026 10:00:00,ZEW Survey – Economic Sentiment,HIGH,EUR,Release,0.595,Confidence
 10065227-cbc6-4c42-ae2d-64f86e68f557,12/16/2026 08:30:00,HCOB Composite PMI,HIGH,EUR,Release,0.722,Growth

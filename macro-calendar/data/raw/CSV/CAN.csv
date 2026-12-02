@@ -1,8 +1,4 @@
 Id,Start,Name,Impact,Currency
-63ba2498-3b32-47e0-aa21-0685ecdfc11d,11/30/2026 13:30:00,Gross Domestic Product (MoM),MEDIUM,CAD
-d076f15d-82b0-467c-9a95-0c37d31ffcbd,11/30/2026 13:30:00,Gross Domestic Product (QoQ),MEDIUM,CAD
-8f249def-8a17-4ddc-9d06-b2e508f40531,11/30/2026 13:30:00,Gross Domestic Product Annualized,HIGH,CAD
-4804c9cc-7d4a-4f9b-a7c4-58f401cdbdb7,12/01/2026 14:30:00,S&P Global Manufacturing PMI,MEDIUM,CAD
 46967c1b-1ac9-4717-9db0-4aa3e4df8f65,12/02/2026 13:30:00,Labor Productivity (QoQ),LOW,CAD
 2c2c57bb-4fab-4bd2-ba3b-1d4508186b0c,12/04/2026 13:30:00,Average Hourly Wages (YoY),MEDIUM,CAD
 2aa2d3c0-90b8-4249-b98d-3c78b5dedbf6,12/04/2026 13:30:00,Net Change in Employment,HIGH,CAD
@@ -26,9 +22,9 @@ d2e287ff-3a79-4cd8-bffb-7de933225962,12/14/2026 13:30:00,Consumer Price Index (M
 77e5ee31-286f-4003-8720-78cc68de5a5d,12/14/2026 13:30:00,CPI Median (YoY),MEDIUM,CAD
 39f74e98-d021-4f3b-8ea9-51a6b51737fe,12/14/2026 13:30:00,CPI Trimmed Mean (YoY),MEDIUM,CAD
 35fa7d50-ddc0-4ad4-a3ed-ee6de98aebef,12/14/2026 13:30:00,Manufacturing Sales (MoM),LOW,CAD
+0634cac9-cd6c-43ac-8fce-23d61152fb62,12/15/2026 13:15:00,Housing Starts s.a (YoY),LOW,CAD
+c5dedb33-8eaf-4808-a1e2-65bd41a7948a,12/15/2026 13:30:00,Wholesale Sales (MoM),LOW,CAD
 4dbcb632-cfb1-44f6-aeb5-e376d033b3f5,12/15/2026 16:30:00,BoC's Governor Macklem speech,HIGH,CAD
-0634cac9-cd6c-43ac-8fce-23d61152fb62,12/16/2026 13:15:00,Housing Starts s.a (YoY),LOW,CAD
-c5dedb33-8eaf-4808-a1e2-65bd41a7948a,12/16/2026 13:30:00,Wholesale Sales (MoM),LOW,CAD
 c9bfee16-602d-45eb-802b-39e10010546a,12/17/2026 13:30:00,Canadian Portfolio Investment in Foreign Securities,LOW,CAD
 b76ea6a5-5e0d-4390-b42e-b35a913350fb,12/17/2026 13:30:00,Employment Insurance Beneficiaries Change (MoM),LOW,CAD
 2cb66f0a-e2c6-4c5e-b327-19d775845975,12/17/2026 13:30:00,Foreign Portfolio Investment in Canadian Securities,LOW,CAD

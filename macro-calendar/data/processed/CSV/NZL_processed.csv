@@ -1,9 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-e156902e-56db-4e65-9f47-086ac0d05fb1,11/30/2026 00:00:00,ANZ Activity Outlook,MEDIUM,NZD,Release,0.14,Confidence
-edb04eab-3322-438b-a979-1c465eb45da5,11/30/2026 00:00:00,ANZ Business Confidence,MEDIUM,NZD,Release,0.14,Confidence
-c3b53a4e-c7cc-4eb9-b123-11592eaab3f0,12/01/2026 15:00:00,GDT Price Index,MEDIUM,NZD,Release,0.11,Trade and External
-cf47d934-19af-455d-b2e6-95a02debdca3,12/01/2026 21:45:00,Building Permits s.a. (MoM),LOW,NZD,Release,0.07,Housing
-34a0d4eb-2781-4367-8436-581a05afe549,12/01/2026 21:45:00,Terms of Trade Index,MEDIUM,NZD,Release,0.11,Trade and External
 691dbb6f-162d-451e-a983-61865daaa01c,12/03/2026 00:00:00,ANZ Commodity Price,MEDIUM,NZD,Release,0.14,Confidence
 d2a0f9c8-185b-4725-ac9b-0b7cff582272,12/07/2026 21:45:00,Manufacturing Sales,HIGH,NZD,Release,0.17,Growth
 38af29be-e910-467a-8696-eb2bcf265c2f,12/09/2026 01:00:00,RBNZ Interest Rate Decision,MEDIUM,NZD,Speech,0.13,Monetary Policy
