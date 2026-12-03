@@ -1,8 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-8421abec-76b1-4b74-bc89-809bb2b62434,12/02/2026 00:30:00,Gross Domestic Product (QoQ),HIGH,AUD,Release,0.17,Growth
-34a3af80-c4ae-4cf7-9993-8383bca27fa2,12/02/2026 00:30:00,Gross Domestic Product (YoY),HIGH,AUD,Release,0.17,Growth
-3cbd4e27-0d97-488a-a3d9-9b62514ceb0a,12/02/2026 22:00:00,S&P Global Composite PMI,HIGH,AUD,Release,0.17,Growth
-759ceea9-c4d1-404d-aac7-e775dbb5b16c,12/02/2026 22:00:00,S&P Global Services PMI,HIGH,AUD,Release,0.17,Growth
 49280315-757c-421e-a310-42656efbd050,12/03/2026 00:30:00,Exports (MoM),MEDIUM,AUD,Release,0.11,Trade and External
 24ae4502-0ce4-420e-ac54-65663e817d4d,12/03/2026 00:30:00,Imports (MoM),MEDIUM,AUD,Release,0.11,Trade and External
 16758672-76f4-4aae-bf89-05f0bee46937,12/03/2026 00:30:00,Trade Balance (MoM),MEDIUM,AUD,Release,0.11,Trade and External
