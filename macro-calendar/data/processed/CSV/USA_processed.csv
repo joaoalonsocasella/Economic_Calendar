@@ -1,18 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-5c5d6b4c-ab3a-4049-b95b-9f17c2fac85d,12/03/2026 10:30:00,Challenger Job Cuts,HIGH,USD,Release,0.18,Labor Market
-ad49dd0b-da2a-4bf5-81e2-0bcbb120bfde,12/03/2026 13:30:00,Continuing Jobless Claims,HIGH,USD,Release,0.18,Labor Market
-4d889abd-df04-4c86-87df-e71202dc1ff0,12/03/2026 13:30:00,Initial Jobless Claims,HIGH,USD,Release,0.18,Labor Market
-33fa6da1-02a4-400f-be8d-09d88b565577,12/03/2026 13:30:00,Initial Jobless Claims 4-week average,HIGH,USD,Release,0.18,Labor Market
-ad291f77-96db-4b9c-8fc0-75bdd79f0ae8,12/03/2026 14:45:00,S&P Global Composite PMI,HIGH,USD,Release,0.17,Growth
-bdc6b4c8-018b-4aa8-86b7-890be2353598,12/03/2026 14:45:00,S&P Global Services PMI,HIGH,USD,Release,0.17,Growth
-20985000-ef97-46e2-a6cc-d18bbf03cb83,12/03/2026 15:00:00,Factory Orders (MoM),HIGH,USD,Release,0.17,Growth
-e025cb24-f5f5-4be2-8f59-c3c2f7a7b965,12/03/2026 15:00:00,ISM Services Employment Index,HIGH,USD,Release,0.18,Labor Market
-efd97113-509d-4e4e-85b0-658a92086f2c,12/03/2026 15:00:00,ISM Services New Orders Index,HIGH,USD,Release,0.17,Growth
-5181b7e1-326c-4e28-9636-3fbaf38279d1,12/03/2026 15:00:00,ISM Services PMI,HIGH,USD,Release,0.17,Growth
-64708035-0916-4cfc-87f1-2965f096b3d3,12/03/2026 15:00:00,ISM Services Prices Paid,MEDIUM,USD,Release,0.14,Confidence
-a2ceab7d-dbac-4867-b846-24b6310d80c2,12/03/2026 15:30:00,EIA Natural Gas Storage Change,HIGH,USD,Release,0.18,Labor Market
-40bcbe6f-72c4-4775-8112-d47ac7fca2d6,12/03/2026 16:30:00,4-Week Bill Auction,LOW,USD,Release,0.09,Money and Credit
-45a7b802-4505-47f4-a162-c53824a645c2,12/03/2026 20:30:00,Total Vehicle Sales,HIGH,USD,Release,0.17,Growth
 b49ee1fa-42a0-4273-995b-2eb1f7d68f3e,12/04/2026 13:30:00,Average Hourly Earnings (MoM),HIGH,USD,Release,0.18,Labor Market
 09a8ce2f-ea31-434b-9c97-68e820b28eac,12/04/2026 13:30:00,Average Hourly Earnings (YoY),HIGH,USD,Release,0.18,Labor Market
 04605e4a-82ec-44d6-8a5a-1b35f8538a09,12/04/2026 13:30:00,Average Weekly Hours,HIGH,USD,Release,0.18,Labor Market
@@ -74,6 +60,8 @@ f5ec4377-2232-47b7-8097-529b7d150ff5,12/10/2026 16:30:00,4-Week Bill Auction,LOW
 1367429f-f532-4d38-a69f-5e3971ef9fe6,12/10/2026 19:00:00,Monthly Budget Statement,HIGH,USD,Release,0.2,Monetary Policy
 a4ead147-7050-40ca-af72-c0aef3ea80bf,12/11/2026 14:40:00,Fed's Goolsbee speech,MEDIUM,USD,Speech,0.13,Monetary Policy
 ff5fe5e6-c6ac-4a0b-bb24-3c76d2594177,12/11/2026 18:00:00,Baker Hughes US Oil Rig Count,MEDIUM,USD,Release,0.11,Trade and External
+b1cb9d50-4008-4d52-b12f-b8af2c5f6976,12/11/2026 19:00:00,Fed's Waller speech,MEDIUM,USD,Speech,0.13,Monetary Policy
+187d3cdb-d7b3-4584-8bf2-d8fefbcddfca,12/11/2026 19:15:00,Fed's Cook speech,MEDIUM,USD,Speech,0.13,Monetary Policy
 90279cbd-772c-4ba2-bb43-299e9d2a4829,12/11/2026 20:30:00,CFTC Gold NC Net Positions,LOW,USD,Release,0.09,Money and Credit
 91b926da-96ec-4364-b643-4173dc435249,12/11/2026 20:30:00,CFTC Oil NC Net Positions,MEDIUM,USD,Release,0.11,Trade and External
 031b6efc-7bcb-4a10-8fea-918419245ccb,12/11/2026 20:30:00,CFTC S&P 500 NC Net Positions,LOW,USD,Release,0.09,Money and Credit

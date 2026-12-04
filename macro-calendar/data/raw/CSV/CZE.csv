@@ -3,8 +3,8 @@ Id,Start,Name,Impact,Currency
 a570ee34-0717-4e95-916e-0dd26ee9b874,12/07/2026 08:00:00,Foreign Trade Balance (MoM),LOW,CZK
 dabf7b0a-c9b8-4933-a770-e564fe3178e2,12/07/2026 08:00:00,Industrial Production (YoY),LOW,CZK
 8324ce4d-f259-4654-805c-f133d8e5e026,12/08/2026 08:00:00,Retail Sales (YoY),LOW,CZK
-21813b83-45b6-45f8-96d2-25d23f22ee5b,12/08/2026 08:00:00,Unemployment Rate,LOW,CZK
 e7b9ab30-81d9-4223-bf2e-0e4eb339bd1b,12/08/2026 09:00:00,FX Reserves,LOW,CZK
+21813b83-45b6-45f8-96d2-25d23f22ee5b,12/08/2026 09:00:00,Unemployment Rate,LOW,CZK
 0a8b5101-c042-49eb-a67d-9018b1df4bfb,12/10/2026 08:00:00,Consumer Price Index (MoM),LOW,CZK
 9d63e199-c9b6-44ad-98e2-7137a80a5644,12/10/2026 08:00:00,Consumer Price Index (YoY),LOW,CZK
 060d208f-aa5a-4a7b-bd54-038c47f71765,12/14/2026 09:00:00,Current Account (MoM),LOW,CZK
@@ -19,104 +19,175 @@ e6e8c06b-ad63-4dca-913b-ec293d479ff0,01/06/2027 08:00:00,Foreign Trade Balance (
 1d5a32b9-a3a5-4521-9ffe-3b0252a83ad8,01/07/2027 09:00:00,FX Reserves,LOW,CZK
 3929c15f-ff7d-488e-93e6-269316d4bae0,01/08/2027 08:00:00,Construction output (YoY),LOW,CZK
 bb48e9ef-9ad6-44f8-acf3-fd1794fe36aa,01/08/2027 08:00:00,Industrial Production (YoY),LOW,CZK
-f1b10488-d168-4f85-be5a-570c9dcc46d8,01/08/2027 08:00:00,Unemployment Rate,LOW,CZK
+f1b10488-d168-4f85-be5a-570c9dcc46d8,01/08/2027 09:00:00,Unemployment Rate,LOW,CZK
 b4c77d92-f58f-4167-aa4c-f52d95ec8673,01/13/2027 08:00:00,Consumer Price Index (MoM),LOW,CZK
 231090cb-3f65-44e6-bb41-62a91a243e16,01/13/2027 08:00:00,Consumer Price Index (YoY),LOW,CZK
 7ea34556-15f5-4fce-bd0c-798b47a3fda3,01/13/2027 08:00:00,Retail Sales (YoY),LOW,CZK
 dfa97f2b-67f1-4f21-b888-e3e89f6d4335,01/13/2027 09:00:00,Current Account (MoM),LOW,CZK
-c94ac44f-f514-4ec6-9e17-ebb454fa85fc,01/18/2027 08:00:00,Producer Price Index (MoM),LOW,CZK
-4887fa98-6138-4ec9-9005-eb6bca824001,01/18/2027 08:00:00,Producer Price Index (YoY),LOW,CZK
+c94ac44f-f514-4ec6-9e17-ebb454fa85fc,01/19/2027 08:00:00,Producer Price Index (MoM),LOW,CZK
+4887fa98-6138-4ec9-9005-eb6bca824001,01/19/2027 08:00:00,Producer Price Index (YoY),LOW,CZK
+17d239ee-241e-45ee-976d-9e18ae05e04e,01/29/2027 08:00:00,Gross Domestic Product (YoY) 	,LOW,CZK
+eb78bd99-7776-4255-9d07-e810775d7a75,02/01/2027 08:30:00,S&P Global PMI,LOW,CZK
 89e51175-498d-47c7-9dbf-eb07e1fddcd1,02/01/2027 13:00:00,Budget Balance,LOW,CZK
 8c833561-d670-4de5-8c19-fcce697b5a92,02/04/2027 08:00:00,Retail Sales (YoY),LOW,CZK
 ee67ebe4-71c3-4345-bd31-c99ed49ef666,02/04/2027 13:30:00,CNB Interest Rate Decision,LOW,CZK
 89064fee-2b85-4390-bb87-eb79dc01acf6,02/08/2027 08:00:00,Construction output (YoY),LOW,CZK
 c067eb7c-8219-4fa6-a752-8c4a2115f924,02/08/2027 08:00:00,Foreign Trade Balance (MoM),LOW,CZK
 b3ebbe0d-3009-4cc8-9e61-12f6ba025393,02/08/2027 08:00:00,Industrial Production (YoY),LOW,CZK
+ae7c4521-d022-4b80-9e4e-66a2ab1eb0a9,02/08/2027 09:00:00,Unemployment Rate,LOW,CZK
 0a98aab4-00b7-4b26-a394-13d2f11fbf74,02/09/2027 09:00:00,FX Reserves,LOW,CZK
 c69eea6d-38b0-4648-abe1-2d750a20e479,02/11/2027 08:00:00,Consumer Price Index (MoM),LOW,CZK
 446bb086-0e11-4ad4-b698-e262e2813c36,02/11/2027 08:00:00,Consumer Price Index (YoY),LOW,CZK
 aaf6e62e-f5d1-4834-9d6f-ca8afc74529b,02/12/2027 09:00:00,Current Account (MoM),LOW,CZK
+d4d39e89-a6ea-4e34-a416-0b1aaa3cb728,02/26/2027 08:00:00,Producer Price Index (MoM),LOW,CZK
+bc687889-f058-4297-a735-a463058ac3c0,02/26/2027 08:00:00,Producer Price Index (YoY),LOW,CZK
+df4487c8-64b5-49e6-a30c-3bd5d5773129,03/01/2027 08:30:00,S&P Global PMI,LOW,CZK
 95ec3bfb-a816-4757-9557-bbac00dc93aa,03/01/2027 13:00:00,Budget Balance,LOW,CZK
+bc5d271f-a72e-4c58-9cf5-40cadbfe5394,03/02/2027 08:00:00,Gross Domestic Product (YoY) 	,LOW,CZK
+4fcb99a3-2b0d-4e1e-a8cb-ecd5225ef92e,03/08/2027 09:00:00,Unemployment Rate,LOW,CZK
 c284e4db-dc06-4dcb-bac3-b694be0ec076,03/09/2027 09:00:00,FX Reserves,LOW,CZK
 f041b7c2-5c62-408c-872a-025cb9483a31,03/10/2027 08:00:00,Consumer Price Index (MoM),LOW,CZK
 bb881722-f760-471d-bde1-12d93ace924c,03/10/2027 08:00:00,Consumer Price Index (YoY),LOW,CZK
+1e81de87-1e7c-4042-be9e-0013433b5eb9,03/10/2027 08:00:00,Retail Sales (YoY),LOW,CZK
 fd40975a-e629-4e23-a269-403bd5128e0f,03/12/2027 08:00:00,Construction output (YoY),LOW,CZK
 4ed18a87-bdcd-4cc4-98ed-77669971623d,03/12/2027 08:00:00,Industrial Production (YoY),LOW,CZK
+26e6d3a6-2d87-481d-800c-1453be25b8c2,03/16/2027 08:00:00,Producer Price Index (MoM),LOW,CZK
+49abb460-25fe-4391-bfe1-759bf0228b77,03/16/2027 08:00:00,Producer Price Index (YoY),LOW,CZK
 8d77f4c1-adb7-494c-a6ed-71849e69b7b3,03/16/2027 09:00:00,Current Account (MoM),LOW,CZK
 e00af0b6-3485-4b8a-a601-de5252398ba5,03/18/2027 13:30:00,CNB Interest Rate Decision,LOW,CZK
 455c9466-eb67-43af-bfad-27f8c8b2927e,03/22/2027 09:00:00,Foreign Debt,LOW,CZK
+c09eb1bb-dd29-4b66-bab0-a165895ed370,03/31/2027 07:00:00,Gross Domestic Product (YoY) 	,LOW,CZK
+04940a1b-4b0c-4f77-a925-8dd8723e3a9d,04/01/2027 07:30:00,S&P Global PMI,LOW,CZK
 ea563799-4358-4b9a-bb14-5c4e38d9e902,04/01/2027 12:00:00,Budget Balance,LOW,CZK
 27e4355d-a3a1-4766-aeef-aa8c2b420f04,04/06/2027 07:00:00,Construction output (YoY),LOW,CZK
 d22630e2-83ab-4acf-adc9-145be80d4177,04/06/2027 07:00:00,Foreign Trade Balance (MoM),LOW,CZK
 7568796c-5955-4f10-ae9f-0a07fa11746c,04/06/2027 07:00:00,Industrial Production (YoY),LOW,CZK
+32719626-88d3-43bf-b001-0ed1b61f555d,04/08/2027 07:00:00,Retail Sales (YoY),LOW,CZK
 93c4c8a9-814e-45a7-b408-2daef9a7bbcd,04/08/2027 08:00:00,FX Reserves,LOW,CZK
+7ad2e2c1-ca11-43a0-9f3d-60c08e856e70,04/08/2027 08:00:00,Unemployment Rate,LOW,CZK
 4e6c6cbd-b4b9-461e-9e00-efd33a2741fe,04/13/2027 07:00:00,Consumer Price Index (MoM),LOW,CZK
 5165f6c2-d97f-46bc-9b7a-85122bfe7618,04/13/2027 07:00:00,Consumer Price Index (YoY),LOW,CZK
 6686c212-6dee-4b7a-819b-5b2534784534,04/15/2027 08:00:00,Current Account (MoM),LOW,CZK
+b0f42f45-0ed0-4b1a-b948-ba5404ea06a5,04/16/2027 07:00:00,Producer Price Index (MoM),LOW,CZK
+56cba164-96ed-4ed5-82fe-012431c43cf3,04/16/2027 07:00:00,Producer Price Index (YoY),LOW,CZK
+357c82c8-627c-434e-806a-7abb9b9efb20,04/30/2027 07:00:00,Gross Domestic Product (YoY) 	,LOW,CZK
+a19e597e-52dc-499e-bdc9-b8332b3fbc77,05/03/2027 07:30:00,S&P Global PMI,LOW,CZK
 e075e325-46d2-4d5a-9f2b-bf0d5f2b9d01,05/03/2027 12:00:00,Budget Balance,LOW,CZK
+e54ce216-3cb9-4d9e-a649-62c0b6bdc406,05/06/2027 07:00:00,Retail Sales (YoY),LOW,CZK
 3c080463-82a9-4e47-b9fb-f8ec0e4404d9,05/06/2027 12:30:00,CNB Interest Rate Decision,LOW,CZK
 adb445f9-84e1-4cef-bf04-564c663fbafd,05/07/2027 07:00:00,Construction output (YoY),LOW,CZK
 8612c146-2194-452d-80f8-a0cc16e1b03d,05/07/2027 07:00:00,Foreign Trade Balance (MoM),LOW,CZK
 b994da8f-f2bc-41b5-9367-10bcb900e0b0,05/07/2027 07:00:00,Industrial Production (YoY),LOW,CZK
 c03a5d92-9639-4ca6-b95a-069af0c157ad,05/07/2027 08:00:00,FX Reserves,LOW,CZK
+9f1f1f93-c908-46d8-acc2-d41591fa853b,05/10/2027 08:00:00,Unemployment Rate,LOW,CZK
 d46cc6ef-3eaf-45c5-8f8f-09d488991ed5,05/11/2027 07:00:00,Consumer Price Index (MoM),LOW,CZK
 e902a26c-94e3-4820-b803-898876c6072e,05/11/2027 07:00:00,Consumer Price Index (YoY),LOW,CZK
 d32680ce-69f7-49ca-976f-06729d72c9c8,05/14/2027 08:00:00,Current Account (MoM),LOW,CZK
+ecb08bda-9c17-44d9-8ef1-7d3e1663cbbb,05/18/2027 07:00:00,Producer Price Index (MoM),LOW,CZK
+ece07694-88ba-4c43-a37f-97036a719751,05/18/2027 07:00:00,Producer Price Index (YoY),LOW,CZK
+16a0dbd7-872b-4939-b3ff-0a2e6709cef7,06/01/2027 07:00:00,Gross Domestic Product (YoY) 	,LOW,CZK
+e822001d-2e73-40db-840d-1c4a9a38ab59,06/01/2027 07:30:00,S&P Global PMI,LOW,CZK
 123b521f-4ec3-44a5-a75e-f32fce899065,06/01/2027 12:00:00,Budget Balance,LOW,CZK
+9756fc0f-7ac5-40d6-81e1-d31fa42a5cb8,06/04/2027 07:00:00,Retail Sales (YoY),LOW,CZK
 80c1ada6-a0ba-44f2-9b75-7bfac631731b,06/08/2027 07:00:00,Construction output (YoY),LOW,CZK
 7d0eb2c6-2c2e-47a6-9d3b-bf1e53545519,06/08/2027 07:00:00,Foreign Trade Balance (MoM),LOW,CZK
 185c4028-1884-47ef-9646-7ab86c9f2f3a,06/08/2027 07:00:00,Industrial Production (YoY),LOW,CZK
 b0d5a26e-4f97-4939-a757-207079894798,06/08/2027 08:00:00,FX Reserves,LOW,CZK
 6c83d98f-e8e2-479d-b411-f9c43e053568,06/10/2027 07:00:00,Consumer Price Index (MoM),LOW,CZK
 aeb6cd09-1640-4d9b-8e46-550ca15493c3,06/10/2027 07:00:00,Consumer Price Index (YoY),LOW,CZK
+d8ffe034-f7f4-4d64-9003-2c1dd442a99b,06/10/2027 08:00:00,Unemployment Rate,LOW,CZK
 fcdc15df-a34b-448c-b470-2ef06c365fd2,06/14/2027 08:00:00,Current Account (MoM),LOW,CZK
+b2e737ed-d3f5-4212-b8f8-96963f341789,06/16/2027 07:00:00,Producer Price Index (MoM),LOW,CZK
+36c096f4-79c7-42bb-a636-7fb844ae23df,06/16/2027 07:00:00,Producer Price Index (YoY),LOW,CZK
 db8849c0-9b4a-4074-a783-4db72ca02c28,06/17/2027 12:30:00,CNB Interest Rate Decision,LOW,CZK
 e0b16f05-cb69-4681-845a-2a5c0913fa71,06/22/2027 08:00:00,Foreign Debt,LOW,CZK
+5745234f-b799-432f-ab6c-ca6367b96fa1,06/29/2027 07:00:00,Gross Domestic Product (YoY) 	,LOW,CZK
+98b18a71-d4ac-42cd-8f20-a26d7a8d42bd,07/01/2027 07:30:00,S&P Global PMI,LOW,CZK
 b26cedb0-1515-4c6f-9c20-e9e6acb0237c,07/01/2027 12:00:00,Budget Balance,LOW,CZK
+d1ede6a3-4717-4118-8eb3-dd18e3a335ea,07/07/2027 08:00:00,FX Reserves,LOW,CZK
 bdb78e47-680f-4dad-88ec-e4a04a9f8721,07/08/2027 07:00:00,Foreign Trade Balance (MoM),LOW,CZK
+b195276b-2d7c-43a8-8b90-f0a7ae8e4efb,07/08/2027 07:00:00,Retail Sales (YoY),LOW,CZK
 a9c1fa1a-50b3-4fc4-b2b1-3a7bdf6f9a16,07/09/2027 07:00:00,Construction output (YoY),LOW,CZK
 14531933-e153-4a0d-92b5-a9afc150ed85,07/09/2027 07:00:00,Industrial Production (YoY),LOW,CZK
+a699d227-ef25-4887-bb9f-f7c66a8b976a,07/09/2027 08:00:00,Unemployment Rate,LOW,CZK
 693555f4-9668-4db3-b94e-22148a36d3a6,07/13/2027 07:00:00,Consumer Price Index (MoM),LOW,CZK
 c02bcd5f-9495-4bf7-8da6-162732ec74de,07/13/2027 07:00:00,Consumer Price Index (YoY),LOW,CZK
 e71ee4c8-270d-47f1-8570-606ec45a9aea,07/13/2027 08:00:00,Current Account (MoM),LOW,CZK
+da1f8f92-9c70-4142-8a33-8d21d36f7e37,07/20/2027 07:00:00,Producer Price Index (MoM),LOW,CZK
+4b6f132f-c023-490c-9ed8-c76aebea49e6,07/20/2027 07:00:00,Producer Price Index (YoY),LOW,CZK
+c2abb414-031f-4561-b77e-53ea5d176643,07/30/2027 07:00:00,Gross Domestic Product (YoY) 	,LOW,CZK
+dbfc282f-dcef-4baf-9f53-a250998aed0d,08/02/2027 07:30:00,S&P Global PMI,LOW,CZK
 671564d9-e3e0-49f1-8c59-17aa0144a599,08/02/2027 12:00:00,Budget Balance,LOW,CZK
+194def56-9bb8-4487-b0bf-20d5001bbf7b,08/05/2027 07:00:00,Retail Sales (YoY),LOW,CZK
 d554f44f-cf1c-4217-9026-3779c7b03a53,08/05/2027 12:30:00,CNB Interest Rate Decision,LOW,CZK
 b8ce9374-9728-48bd-a980-f9940cbc3891,08/06/2027 07:00:00,Construction output (YoY),LOW,CZK
 761aa336-601c-431d-8058-c735a8d508b9,08/06/2027 07:00:00,Foreign Trade Balance (MoM),LOW,CZK
 f152d9c6-647c-4816-85a1-031a9ec46b4f,08/06/2027 07:00:00,Industrial Production (YoY),LOW,CZK
+941920fb-689f-472d-8c6c-912311bd2f2f,08/09/2027 08:00:00,FX Reserves,LOW,CZK
 ccab1c2e-9fac-4b4f-b254-2adab371df8b,08/10/2027 07:00:00,Consumer Price Index (MoM),LOW,CZK
 36e80e96-fa04-4ac2-8a84-42b6f4605c94,08/10/2027 07:00:00,Consumer Price Index (YoY),LOW,CZK
+b9ac3175-bebe-4431-afdd-2e0c1caa8b66,08/10/2027 08:00:00,Unemployment Rate,LOW,CZK
 bab2d33d-f239-4098-adaa-0dc506203ff1,08/13/2027 08:00:00,Current Account (MoM),LOW,CZK
+1bdf43a0-00a3-471d-b87e-e6c325cb9ffd,08/17/2027 07:00:00,Producer Price Index (MoM),LOW,CZK
+b0308526-79a6-45b7-a873-22b4cac6f433,08/17/2027 07:00:00,Producer Price Index (YoY),LOW,CZK
+a83ddd2f-826b-4437-b68d-2dc3796136e3,08/31/2027 07:00:00,Gross Domestic Product (YoY) 	,LOW,CZK
+1cbbac7f-63e7-4646-a144-c13f5cd70c71,09/01/2027 07:30:00,S&P Global PMI,LOW,CZK
 23dc61fa-1da1-4107-a30f-b8a13b180a0c,09/01/2027 12:00:00,Budget Balance,LOW,CZK
 db6a3a3b-9488-43cc-9531-258ae4b28634,09/06/2027 07:00:00,Construction output (YoY),LOW,CZK
 80cdb89d-63fc-4256-85b2-e9d2964df104,09/06/2027 07:00:00,Industrial Production (YoY),LOW,CZK
+a5689d39-e707-421e-b731-878a4173873b,09/06/2027 07:00:00,Retail Sales (YoY),LOW,CZK
 7d9578ec-cc7a-4a3a-a529-91d63e0e42d7,09/07/2027 07:00:00,Foreign Trade Balance (MoM),LOW,CZK
+c1229d66-d50e-4078-828b-691b9fd70674,09/07/2027 08:00:00,FX Reserves,LOW,CZK
+c3c3bf8d-1880-47a5-811c-07f51d45ec20,09/09/2027 08:00:00,Unemployment Rate,LOW,CZK
 2392eed6-8f3a-4b8e-81ff-f9bbde7c0bbd,09/10/2027 07:00:00,Consumer Price Index (MoM),LOW,CZK
 2c34b0ec-791d-4fc0-b9dc-658ada872638,09/10/2027 07:00:00,Consumer Price Index (YoY),LOW,CZK
 a1d0167b-f74d-4de2-89cc-98acc633b9b0,09/15/2027 08:00:00,Current Account (MoM),LOW,CZK
+eb87e0cc-e89a-48a8-bc2f-d520b6791574,09/16/2027 07:00:00,Producer Price Index (MoM),LOW,CZK
+13903e23-aff4-418c-9370-5f4f3886dfdf,09/16/2027 07:00:00,Producer Price Index (YoY),LOW,CZK
 3b28fcba-0608-45bf-ac27-e1466cc96062,09/16/2027 12:30:00,CNB Interest Rate Decision,LOW,CZK
 7fc343a7-3641-4d03-bfba-b3d100f58f1c,09/21/2027 08:00:00,Foreign Debt,LOW,CZK
+224e8272-217c-4966-a0ce-c9f8844fc16c,10/01/2027 07:00:00,Gross Domestic Product (YoY) 	,LOW,CZK
+9756c289-a3b5-4b90-9534-afc7dede3437,10/01/2027 07:30:00,S&P Global PMI,LOW,CZK
 d827e7bb-a25e-4b01-94e0-7ebf2d7aafb6,10/01/2027 12:00:00,Budget Balance,LOW,CZK
 a89f4169-59db-4be4-a45b-e5f9b271831d,10/07/2027 07:00:00,Construction output (YoY),LOW,CZK
 4b1f5a21-9912-49c2-9047-915e74bc4857,10/07/2027 07:00:00,Foreign Trade Balance (MoM),LOW,CZK
 defdd343-c9c0-497d-8c32-0113c588d8e5,10/07/2027 07:00:00,Industrial Production (YoY),LOW,CZK
+b0dab217-4eb1-4249-9203-817c5e96adec,10/07/2027 08:00:00,FX Reserves,LOW,CZK
+3da4507b-0b0c-4349-a8f6-f62b2fd933c3,10/08/2027 07:00:00,Retail Sales (YoY),LOW,CZK
+6a8f756c-f151-455d-968c-2edd672fbcb2,10/08/2027 08:00:00,Unemployment Rate,LOW,CZK
 256bb70a-98fd-4f30-b904-e63919b9f41e,10/12/2027 07:00:00,Consumer Price Index (MoM),LOW,CZK
 dcb96029-74e2-41f2-8b4a-9762e05945d1,10/12/2027 07:00:00,Consumer Price Index (YoY),LOW,CZK
 f78ec379-ebec-4e0d-8b6d-a80bf329da53,10/14/2027 08:00:00,Current Account (MoM),LOW,CZK
+45085258-45ae-4e1a-8412-623c933e6e5b,10/19/2027 07:00:00,Producer Price Index (MoM),LOW,CZK
+022cdbe7-b63f-428c-8c92-6a90f01b9497,10/19/2027 07:00:00,Producer Price Index (YoY),LOW,CZK
+cba00466-7241-4f89-a3a8-a2e180ec26ed,10/29/2027 07:00:00,Gross Domestic Product (YoY) 	,LOW,CZK
+0f4bbd97-670b-4e32-b0e1-1f1b92b71e1f,11/01/2027 08:30:00,S&P Global PMI,LOW,CZK
 8f387204-0f81-4284-bc68-1be4084ec56b,11/01/2027 13:00:00,Budget Balance,LOW,CZK
 1f42374c-d42d-41e9-ba03-7f87911940e0,11/04/2027 13:30:00,CNB Interest Rate Decision,LOW,CZK
+c8638429-668f-470b-a5c9-8c6377ff39e4,11/05/2027 08:00:00,Retail Sales (YoY),LOW,CZK
 440a5c23-a82b-448f-86ba-5c38dfb565a2,11/08/2027 08:00:00,Construction output (YoY),LOW,CZK
 d6b9079b-f39a-4486-9f86-00083440908f,11/08/2027 08:00:00,Industrial Production (YoY),LOW,CZK
 5471691d-3708-4065-bfc1-733612fbd144,11/09/2027 08:00:00,Foreign Trade Balance (MoM),LOW,CZK
+37d09a1b-c0b8-4350-a5d2-04b6f38fb4cc,11/09/2027 09:00:00,FX Reserves,LOW,CZK
 7e6b56d9-c23c-4726-8d89-058820916542,11/10/2027 08:00:00,Consumer Price Index (MoM),LOW,CZK
 2d2326a7-d767-48c5-a7fd-0386a7dc4bbe,11/10/2027 08:00:00,Consumer Price Index (YoY),LOW,CZK
+9a96bbb6-9947-4f9a-a8ce-29dbec818cc5,11/10/2027 09:00:00,Unemployment Rate,LOW,CZK
 177022b6-77ab-4267-8346-c7e8075b61e5,11/12/2027 09:00:00,Current Account (MoM),LOW,CZK
+cba854ff-907d-48a5-af75-a994f57500b6,11/16/2027 08:00:00,Producer Price Index (MoM),LOW,CZK
+6befdbdd-319d-484a-b8d0-f4b2695d6f54,11/16/2027 08:00:00,Producer Price Index (YoY),LOW,CZK
+6e6644c3-73ee-4295-b7f8-6ae563a5c789,11/30/2027 07:00:00,Gross Domestic Product (YoY) 	,LOW,CZK
+78532a17-ec9d-40b6-8c70-947c70dbbfcb,12/01/2027 08:30:00,S&P Global PMI,LOW,CZK
 b65a11ab-b598-4534-8356-2cf2927361a7,12/01/2027 13:00:00,Budget Balance,LOW,CZK
 cf2192bd-43ab-4d8a-be5a-cc89835776ae,12/07/2027 08:00:00,Foreign Trade Balance (MoM),LOW,CZK
+11f8ceb3-209f-49a8-a4bd-7da59198c001,12/07/2027 08:00:00,Retail Sales (YoY),LOW,CZK
+a0511cd1-8329-47a8-90f0-687579324014,12/07/2027 09:00:00,FX Reserves,LOW,CZK
 d71663a5-0dd7-4027-82f5-815cf879812c,12/08/2027 08:00:00,Construction output (YoY),LOW,CZK
 5d62e0b0-822c-45fd-a88f-ec95acd1e5bd,12/08/2027 08:00:00,Industrial Production (YoY),LOW,CZK
+0fd66cc9-ec6f-48ac-812f-b5334589870f,12/09/2027 09:00:00,Unemployment Rate,LOW,CZK
 e5575e39-715d-4e99-9e6f-e3a79cc761a2,12/10/2027 08:00:00,Consumer Price Index (MoM),LOW,CZK
 1614b8c3-5501-457d-a31f-3cbed2ab4977,12/10/2027 08:00:00,Consumer Price Index (YoY),LOW,CZK
 28a27d26-6f88-4e59-b2b6-9938a9a4dc64,12/14/2027 09:00:00,Current Account (MoM),LOW,CZK
+b61c0110-acc8-43eb-99fa-71d073d13b5a,12/16/2027 08:00:00,Producer Price Index (MoM),LOW,CZK
+06544a96-aa2d-4f43-a4e2-4b865abc37ad,12/16/2027 08:00:00,Producer Price Index (YoY),LOW,CZK
 4879c3e9-fe9b-4cf6-9c8b-1a6b07c268ec,12/16/2027 13:30:00,CNB Interest Rate Decision,LOW,CZK
 08ec853a-24bc-47da-9ee7-2d18c558b0d1,12/20/2027 09:00:00,Foreign Debt,LOW,CZK
