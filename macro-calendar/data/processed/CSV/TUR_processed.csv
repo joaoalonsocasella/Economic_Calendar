@@ -1,13 +1,13 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
+6c07dea4-3d93-4d7a-866a-b120f64f3c81,12/07/2026 14:30:00,Treasury Cash Balance,MEDIUM,TRY,Release,0.11,Trade and External
 0268f86d-ccf3-4b87-9719-463e24e63cdc,12/10/2026 07:00:00,Industrial Production (YoY),HIGH,TRY,Release,0.17,Growth
 022138ca-a232-48f6-b998-25989d273757,12/10/2026 11:00:00,CBRT Interest Rate Decision,HIGH,TRY,Release,0.2,Monetary Policy
-6c07dea4-3d93-4d7a-866a-b120f64f3c81,12/10/2026 14:30:00,Treasury Cash Balance,MEDIUM,TRY,Release,0.11,Trade and External
 bc749875-466d-4809-b7e3-b469d7b3ffeb,12/14/2026 07:00:00,Current Account Balance,MEDIUM,TRY,Release,0.11,Trade and External
 f2ce8963-d665-414c-be4a-077c6effc949,12/16/2026 08:00:00,Budget Balance,MEDIUM,TRY,Release,0.11,Trade and External
+6e9eb8f9-7eca-4424-b21a-347430b7f089,12/21/2026 07:00:00,Capacity Utilization,HIGH,TRY,Release,0.2,Monetary Policy
 bf5af18c-69c0-4e00-b909-715d1ae94f69,12/21/2026 07:00:00,Consumer Confidence,MEDIUM,TRY,Release,0.14,Confidence
+97dd6feb-fda8-41a6-94e8-3d772b2155a4,12/21/2026 07:00:00,Manufacturing Confidence,MEDIUM,TRY,Release,0.14,Confidence
 283a082f-82e3-40f9-9afc-2fa235c95252,12/21/2026 08:00:00,Foreign Arrivals,MEDIUM,TRY,Release,0.11,Trade and External
-6e9eb8f9-7eca-4424-b21a-347430b7f089,12/25/2026 07:00:00,Capacity Utilization,HIGH,TRY,Release,0.2,Monetary Policy
-97dd6feb-fda8-41a6-94e8-3d772b2155a4,12/25/2026 07:00:00,Manufacturing Confidence,MEDIUM,TRY,Release,0.14,Confidence
 33cb9a1c-fb3c-4f3a-97b3-b93f1cfeb8c7,12/30/2026 07:00:00,Economic Confidence Index,MEDIUM,TRY,Release,0.14,Confidence
 89b1cc5b-a963-4c40-92f8-8f25945354ac,12/30/2026 07:00:00,Unemployment Rate,HIGH,TRY,Release,0.18,Labor Market
 d7d23b6b-655a-4666-bf25-ffee236b782b,12/31/2026 07:00:00,Trade Balance,MEDIUM,TRY,Release,0.11,Trade and External

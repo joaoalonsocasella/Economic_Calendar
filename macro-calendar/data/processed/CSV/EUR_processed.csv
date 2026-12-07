@@ -1,13 +1,16 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
+4c56e07c-30f6-4f83-93f4-39998879fa1c,12/07/2026 00:30:00,ECB's Moulin speech,HIGH,EUR,Speech,0.552,Monetary Policy
 27200c1d-9996-4172-826c-91e73f95de4f,12/07/2026 09:30:00,Sentix Investor Confidence,HIGH,EUR,Release,0.595,Confidence
 db076a7c-7501-446d-858f-796fda3dde6d,12/07/2026 10:00:00,Employment Change (QoQ),HIGH,EUR,Release,0.765,Labor Market
 878e419b-f3ca-4504-9ab0-78db2f62ff78,12/07/2026 10:00:00,Employment Change (YoY),HIGH,EUR,Release,0.765,Labor Market
 6d89c89f-4cbb-49df-869d-bbb6814b2d55,12/07/2026 10:00:00,Gross Domestic Product s.a. (QoQ),HIGH,EUR,Release,0.722,Growth
 a24055a4-860f-40fa-923e-e9c1984b34f9,12/07/2026 10:00:00,Gross Domestic Product s.a. (YoY),HIGH,EUR,Release,0.722,Growth
+18a2aed5-3547-494d-b7e4-91cfdfae9c72,12/07/2026 14:20:00,ECB's De Cos speech,HIGH,EUR,Speech,0.552,Monetary Policy
 2cdcfad8-b308-4800-a35d-b9a75ef8d9ce,12/09/2026 09:10:00,ECB's President Lagarde speech,HIGH,EUR,Speech,0.552,Monetary Policy
 0347ad38-fdb2-4956-a7ff-41c758f9105c,12/09/2026 12:55:00,ECB's Lane speech,HIGH,EUR,Release,0.85,Monetary Policy
 2fe660b2-f71f-43c9-ba87-73b65b8f5d0f,12/09/2026 14:30:00,ECB's Sleijpen speech,HIGH,EUR,Speech,0.552,Monetary Policy
 f445a517-993a-4206-8135-717c7c859dc2,12/09/2026 18:00:00,ECB's Elderson speech,HIGH,EUR,Speech,0.552,Monetary Policy
+292bd6ab-307c-49f5-9575-51ef47afa099,12/09/2026 18:00:00,ECB's Escrivá speech,HIGH,EUR,Speech,0.552,Monetary Policy
 d142a5bd-a02b-40d2-ad06-45387bc5543a,12/09/2026 18:00:00,ECB's Nagel speech,HIGH,EUR,Speech,0.552,Monetary Policy
 1cd62e99-5a9c-4633-933a-e972d5108087,12/10/2026 14:00:00,ECB's Elderson speech,HIGH,EUR,Speech,0.552,Monetary Policy
 b6c03ace-2203-45cb-8f8b-66004810fa3f,12/11/2026 07:00:00,Eurogroup Meeting,HIGH,EUR,Speech,0.552,Monetary Policy
@@ -39,7 +42,7 @@ d6a57e5c-b617-4f7e-a5d9-b58d8ab3107b,12/18/2026 10:00:00,Construction Output  s.
 47cd6c7d-7114-4f74-8866-454d4bca9741,12/18/2026 10:00:00,Construction Output w.d.a (YoY),HIGH,EUR,Release,0.722,Growth
 1c7b444f-4ec9-4b22-a6f1-70f17a40d491,12/18/2026 20:30:00,CFTC EUR NC Net Positions,HIGH,EUR,Release,0.383,Money and Credit
 c98e6b06-fb71-4125-b00d-7f980e670aed,12/21/2026 15:00:00,Consumer Confidence,HIGH,EUR,Release,0.595,Confidence
-15bb9970-c486-4ab8-8e7f-49a14f79580a,12/25/2026 20:30:00,CFTC EUR NC Net Positions,HIGH,EUR,Release,0.383,Money and Credit
+15bb9970-c486-4ab8-8e7f-49a14f79580a,12/28/2026 20:30:00,CFTC EUR NC Net Positions,HIGH,EUR,Release,0.383,Money and Credit
 0273a90e-c963-4cee-bd4c-398cb917eae9,12/30/2026 09:00:00,M3 Money Supply (3m),HIGH,EUR,Release,0.85,Monetary Policy
 2483ea71-ca71-4865-8e22-c12a3a90a16e,12/30/2026 09:00:00,M3 Money Supply (YoY),HIGH,EUR,Release,0.807,Inflation
 a235a672-df64-4363-a0e7-9fcbc4104510,12/30/2026 09:00:00,Private Loans (YoY),HIGH,EUR,Release,0.383,Money and Credit
