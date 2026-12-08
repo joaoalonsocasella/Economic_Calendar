@@ -1,7 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-5bc7ab21-2b36-404a-8826-c342353bceed,12/07/2026 11:00:00,Consumer Price Index (Inflation) (MoM),HIGH,CLP,Release,0.19,Inflation
-a43492a4-9d72-409f-a9cb-b8c3048b88c8,12/07/2026 11:00:00,Core Consumer Price Index (Inflation) (MoM),HIGH,CLP,Release,0.19,Inflation
-fd077463-3e68-435d-8740-3db02d4d6258,12/07/2026 11:30:00,Trade Balance,MEDIUM,CLP,Release,0.11,Trade and External
 0314e922-5236-4de1-8dd1-201eb0e98ed2,12/15/2026 22:00:00,BCCH Interest Rate,HIGH,CLP,Release,0.2,Monetary Policy
 9ab45a90-511a-4a1a-957f-db9e09e119ef,12/30/2026 12:00:00,Unemployment rate,HIGH,CLP,Release,0.18,Labor Market
 d1934902-5fa4-4055-bf0c-d619f3578a42,12/31/2026 12:00:00,Industrial Production (YoY),HIGH,CLP,Release,0.17,Growth

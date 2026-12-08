@@ -1,11 +1,6 @@
 Id,Start,Name,Impact,Currency
-2af5fb8d-3d9d-4588-a778-23b4c2d1144f,12/07/2026 07:00:00,Lloyds House Price Index (MoM),LOW,GBP
-5c3c0df0-193e-4ac4-8ec5-53ef5468f973,12/07/2026 07:00:00,Lloyds House Price Index (YoY),LOW,GBP
-7c7ddda6-bf09-4e0f-8ad7-dba9b7f94768,12/07/2026 09:15:00,BoE's Governor Bailey speech,HIGH,GBP
-7ed626d8-f79e-40a7-ac68-207768e238fb,12/07/2026 10:30:00,BoE's Breeden speech,MEDIUM,GBP
-27e70306-9b69-48b2-983d-240d014fd8dc,12/07/2026 11:30:00,BoE's Ramsden speech,MEDIUM,GBP
 f4ebc9bc-a372-436c-802d-3cecd0569c30,12/08/2026 00:01:00,BRC Like-For-Like Retail Sales (YoY),MEDIUM,GBP
-16970454-1bc7-4a3d-9ff7-39e559f9a5c5,12/08/2026 10:30:00,10-y Bond Auction,LOW,GBP
+16970454-1bc7-4a3d-9ff7-39e559f9a5c5,12/08/2026 10:10:00,10-y Bond Auction,LOW,GBP
 abe4c27c-e83c-42c3-857c-51be2d6ab1c2,12/09/2026 10:00:00,BoE's Breeden speech,MEDIUM,GBP
 9c47a728-90ac-4800-afb2-ee2e52988da8,12/10/2026 00:01:00,RICS Housing Price Balance,LOW,GBP
 91d8f90d-8fa3-4d4d-bb3e-60d3c5d21699,12/11/2026 07:00:00,Goods Trade Balance,LOW,GBP

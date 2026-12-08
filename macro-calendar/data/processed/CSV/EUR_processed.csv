@@ -1,11 +1,5 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-4c56e07c-30f6-4f83-93f4-39998879fa1c,12/07/2026 00:30:00,ECB's Moulin speech,HIGH,EUR,Speech,0.552,Monetary Policy
-27200c1d-9996-4172-826c-91e73f95de4f,12/07/2026 09:30:00,Sentix Investor Confidence,HIGH,EUR,Release,0.595,Confidence
-db076a7c-7501-446d-858f-796fda3dde6d,12/07/2026 10:00:00,Employment Change (QoQ),HIGH,EUR,Release,0.765,Labor Market
-878e419b-f3ca-4504-9ab0-78db2f62ff78,12/07/2026 10:00:00,Employment Change (YoY),HIGH,EUR,Release,0.765,Labor Market
-6d89c89f-4cbb-49df-869d-bbb6814b2d55,12/07/2026 10:00:00,Gross Domestic Product s.a. (QoQ),HIGH,EUR,Release,0.722,Growth
-a24055a4-860f-40fa-923e-e9c1984b34f9,12/07/2026 10:00:00,Gross Domestic Product s.a. (YoY),HIGH,EUR,Release,0.722,Growth
-18a2aed5-3547-494d-b7e4-91cfdfae9c72,12/07/2026 14:20:00,ECB's De Cos speech,HIGH,EUR,Speech,0.552,Monetary Policy
+1dd46520-1e4d-4098-9ef6-ee6dbe43fc20,12/08/2026 07:40:00,ECB's Lane speech,HIGH,EUR,Release,0.85,Monetary Policy
 2cdcfad8-b308-4800-a35d-b9a75ef8d9ce,12/09/2026 09:10:00,ECB's President Lagarde speech,HIGH,EUR,Speech,0.552,Monetary Policy
 0347ad38-fdb2-4956-a7ff-41c758f9105c,12/09/2026 12:55:00,ECB's Lane speech,HIGH,EUR,Release,0.85,Monetary Policy
 2fe660b2-f71f-43c9-ba87-73b65b8f5d0f,12/09/2026 14:30:00,ECB's Sleijpen speech,HIGH,EUR,Speech,0.552,Monetary Policy
