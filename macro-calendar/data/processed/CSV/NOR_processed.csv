@@ -10,6 +10,7 @@ dbe778b7-f706-44d7-993f-ccc8a765a4da,12/18/2026 07:00:00,Registered Unemployment
 019a850c-23c8-493c-9ba3-eae09919dbb9,12/18/2026 09:00:00,Registered Unemployment s.a,HIGH,NOK,Release,0.18,Labor Market
 b1857c23-0b74-45e4-8f66-5369352a7d7e,12/23/2026 07:00:00,Credit Indicator,LOW,NOK,Release,0.09,Money and Credit
 22193e3a-2d3d-4f5e-bfbc-d13451b01d4b,12/29/2026 07:00:00,Retail Sales ,HIGH,NOK,Release,0.17,Growth
+a6d6f117-d372-42bd-b168-44e152b4974b,01/08/2027 07:00:00,Foreign Exchange Reserves,LOW,NOK,Release,0.09,Money and Credit
 a5efe4aa-ecac-485b-a71f-c5cb95a7316b,01/08/2027 07:00:00,Manufacturing Output,HIGH,NOK,Release,0.17,Growth
 ad27dd15-e191-46d9-8b4b-7fa56f68dc95,01/11/2027 07:00:00,Consumer Price Index (MoM),HIGH,NOK,Release,0.19,Inflation
 8e2eb1b8-37e4-430f-9bf4-628c2fbfc3c0,01/11/2027 07:00:00,Consumer Price Index (YoY),HIGH,NOK,Release,0.19,Inflation
@@ -22,6 +23,7 @@ fb0a40c3-a6dd-40ac-b792-574f90ebf27d,01/11/2027 07:00:00,Core Inflation (MoM),HI
 c3a8fe83-4be6-45bc-b7cc-4c14a5b1dea9,01/29/2027 07:00:00,Retail Sales ,HIGH,NOK,Release,0.17,Growth
 e77aec8c-157b-4757-a5a4-1745bb4ad490,01/29/2027 09:00:00,Registered Unemployment n.s.a,HIGH,NOK,Release,0.18,Labor Market
 f012d0a6-344d-47d9-a19d-0c54ff6f749c,01/29/2027 09:00:00,Registered Unemployment s.a,HIGH,NOK,Release,0.18,Labor Market
+ecb510bc-1b2a-4bf4-a729-dec67cc44298,02/05/2027 07:00:00,Foreign Exchange Reserves,LOW,NOK,Release,0.09,Money and Credit
 84127905-6ec6-448f-98d3-f6951f21e32d,02/05/2027 07:00:00,Manufacturing Output,HIGH,NOK,Release,0.17,Growth
 513f2268-e08f-4099-a2cf-f55c10888cce,02/09/2027 07:00:00,Producer Price Index (YoY),HIGH,NOK,Release,0.19,Inflation
 6c1893d9-b4fe-4678-88a2-82bc517633e1,02/11/2027 07:00:00,Consumer Price Index (MoM),HIGH,NOK,Release,0.19,Inflation
@@ -37,6 +39,7 @@ c24b9c30-ec5d-456d-939e-5a8a02afe64a,02/16/2027 07:00:00,Gross Domestic Product 
 e7e73e47-9e15-48bd-9dc3-2eeb552590fd,03/02/2027 07:00:00,Credit Indicator,LOW,NOK,Release,0.09,Money and Credit
 d274266f-607b-49e0-a4f6-2e80b44c880f,03/04/2027 07:00:00,Current Account,MEDIUM,NOK,Release,0.11,Trade and External
 e7b9c96d-433f-4597-b1dc-3e5705787ef0,03/05/2027 07:00:00,Manufacturing Output,HIGH,NOK,Release,0.17,Growth
+c125e437-2a10-4b76-95c6-fad5ae12fa33,03/08/2027 07:00:00,Foreign Exchange Reserves,LOW,NOK,Release,0.09,Money and Credit
 a1a76cd2-8f2a-429a-a181-66b8290e39fe,03/09/2027 07:00:00,Producer Price Index (YoY),HIGH,NOK,Release,0.19,Inflation
 b8a06d6f-8446-48c8-b324-4eec3b27b073,03/10/2027 07:00:00,Consumer Price Index (MoM),HIGH,NOK,Release,0.19,Inflation
 5bcd5caf-eb81-44c5-ae9c-ae4cbf44a41c,03/10/2027 07:00:00,Consumer Price Index (YoY),HIGH,NOK,Release,0.19,Inflation
@@ -53,6 +56,7 @@ ef1222e8-1b01-4d14-8ec0-6d5577d7e854,04/09/2027 06:00:00,Consumer Price Index (M
 e60ea0b5-84ae-4927-a6f4-7ee151fdc765,04/09/2027 06:00:00,Consumer Price Index (YoY),HIGH,NOK,Release,0.19,Inflation
 311f51dc-0a1e-464c-9e88-17acadcc8151,04/09/2027 06:00:00,Core Inflation (MoM),HIGH,NOK,Release,0.19,Inflation
 cb3a0bae-be77-4afc-9254-59fb4599393d,04/09/2027 06:00:00,Core Inflation (YoY),HIGH,NOK,Release,0.19,Inflation
+14c94b7d-4eee-43ef-87e5-af42a0f40ca6,04/09/2027 06:00:00,Foreign Exchange Reserves,LOW,NOK,Release,0.09,Money and Credit
 6f140886-f6dc-4daf-a4ed-1380f75366f7,04/09/2027 06:00:00,Producer Price Index (YoY),HIGH,NOK,Release,0.19,Inflation
 0e6600d0-96f3-4417-8b25-1c7ac60dd185,04/15/2027 06:00:00,Trade Balance,MEDIUM,NOK,Release,0.11,Trade and External
 88b3b13e-0f3d-4900-b4ff-32062135413f,04/27/2027 06:00:00,Credit Indicator,LOW,NOK,Release,0.09,Money and Credit
@@ -60,6 +64,7 @@ f18eee18-ad4a-46df-ba6b-23624c33849f,04/29/2027 06:00:00,Retail Sales ,HIGH,NOK,
 3ad25a67-2417-4e1b-bacf-caa246bdf0e4,04/30/2027 08:00:00,Registered Unemployment n.s.a,HIGH,NOK,Release,0.18,Labor Market
 6d0d85a0-5f8b-449b-8e1e-b47d0464bb03,04/30/2027 08:00:00,Registered Unemployment s.a,HIGH,NOK,Release,0.18,Labor Market
 6b7ad22b-8dfa-4b95-9858-f2ac9d5b78f7,05/05/2027 08:00:00,Norges Bank Interest Rate Decision,HIGH,NOK,Release,0.2,Monetary Policy
+48100501-61dc-4ada-ad2c-c914413b1ab0,05/07/2027 06:00:00,Foreign Exchange Reserves,LOW,NOK,Release,0.09,Money and Credit
 267666e4-d582-4cba-8e24-65b51e1e49a9,05/10/2027 06:00:00,Consumer Price Index (MoM),HIGH,NOK,Release,0.19,Inflation
 47ea0698-2368-42a3-aebd-b95b7a816ef1,05/10/2027 06:00:00,Consumer Price Index (YoY),HIGH,NOK,Release,0.19,Inflation
 cc00d996-bd99-440f-9c20-e2909038daed,05/10/2027 06:00:00,Core Inflation (MoM),HIGH,NOK,Release,0.19,Inflation
@@ -74,6 +79,7 @@ bf9007c2-59d4-45b0-a8f2-85636481ea6c,05/28/2027 06:00:00,Gross Domestic Product 
 58e14e76-5e33-4ae8-a153-bf0c7e8e1989,05/28/2027 08:00:00,Registered Unemployment n.s.a,HIGH,NOK,Release,0.18,Labor Market
 1dde0767-2419-4588-9e8c-57b022f5c613,05/28/2027 08:00:00,Registered Unemployment s.a,HIGH,NOK,Release,0.18,Labor Market
 7fa00ba9-7811-4002-8dbe-d3ff79e9f6f9,06/03/2027 06:00:00,Current Account,MEDIUM,NOK,Release,0.11,Trade and External
+d0c10cbd-6b92-48f4-8e43-d3300a75b0bb,06/07/2027 06:00:00,Foreign Exchange Reserves,LOW,NOK,Release,0.09,Money and Credit
 7aeb852d-cda9-4d06-82b5-944d445e66a3,06/07/2027 06:00:00,Manufacturing Output,HIGH,NOK,Release,0.17,Growth
 0f35fdd7-d214-4936-a9a0-afe42a85a68f,06/10/2027 06:00:00,Consumer Price Index (MoM),HIGH,NOK,Release,0.19,Inflation
 6876cb7c-d682-4496-be8a-702d5453d8b3,06/10/2027 06:00:00,Consumer Price Index (YoY),HIGH,NOK,Release,0.19,Inflation
@@ -91,12 +97,14 @@ af2af8da-fd5c-4372-a89f-f63812527d23,07/09/2027 06:00:00,Consumer Price Index (M
 e57805f3-6799-42b6-932c-a18d4dd1365a,07/09/2027 06:00:00,Consumer Price Index (YoY),HIGH,NOK,Release,0.19,Inflation
 7adc9a52-907d-4adf-9492-e96432dcf2ec,07/09/2027 06:00:00,Core Inflation (MoM),HIGH,NOK,Release,0.19,Inflation
 0f88c030-43f9-4d98-8c65-e0bd078d0b65,07/09/2027 06:00:00,Core Inflation (YoY),HIGH,NOK,Release,0.19,Inflation
+dc335c43-2e46-41ce-95ca-cf6dc5aa50e1,07/09/2027 06:00:00,Foreign Exchange Reserves,LOW,NOK,Release,0.09,Money and Credit
 66a280df-d438-4818-875b-1dffd5ae5eb9,07/09/2027 06:00:00,Producer Price Index (YoY),HIGH,NOK,Release,0.19,Inflation
 e6a1c7f8-a0c8-4258-8f9c-914d293c5e41,07/15/2027 06:00:00,Trade Balance,MEDIUM,NOK,Release,0.11,Trade and External
 78aa6682-c2b1-4b33-ac29-a6cbecf74ce3,07/29/2027 06:00:00,Retail Sales ,HIGH,NOK,Release,0.17,Growth
 ccf5aa8d-f2bc-4625-ad8d-55215a34d45e,07/30/2027 06:00:00,Credit Indicator,LOW,NOK,Release,0.09,Money and Credit
 3ff78654-01b0-4000-984b-5840fbede593,07/30/2027 08:00:00,Registered Unemployment n.s.a,HIGH,NOK,Release,0.18,Labor Market
 e38fd8ef-4db5-44f2-be05-d83ccf71eeb9,07/30/2027 08:00:00,Registered Unemployment s.a,HIGH,NOK,Release,0.18,Labor Market
+7fba5c92-8699-4211-913c-02f79b21d781,08/06/2027 06:00:00,Foreign Exchange Reserves,LOW,NOK,Release,0.09,Money and Credit
 7c0bc9a7-a043-4e59-aa36-bb7c383ef379,08/06/2027 06:00:00,Manufacturing Output,HIGH,NOK,Release,0.17,Growth
 44cb0538-5833-4385-895e-b9e2d367a8dc,08/09/2027 06:00:00,Producer Price Index (YoY),HIGH,NOK,Release,0.19,Inflation
 0e554ee7-8353-4e3b-ac78-9f07c5ef09db,08/10/2027 06:00:00,Consumer Price Index (MoM),HIGH,NOK,Release,0.19,Inflation
@@ -112,6 +120,7 @@ b08cf19f-f6b1-46a7-b687-5bf245d02ad3,08/24/2027 06:00:00,Credit Indicator,LOW,NO
 141d1372-a7a0-402a-961c-fa859ee39eb9,08/27/2027 08:00:00,Registered Unemployment n.s.a,HIGH,NOK,Release,0.18,Labor Market
 b85a3615-21cd-40d8-a355-07b74bce451e,08/27/2027 08:00:00,Registered Unemployment s.a,HIGH,NOK,Release,0.18,Labor Market
 4648dbb9-c2d2-41d0-9ba1-a9a3abc95b34,09/02/2027 06:00:00,Current Account,MEDIUM,NOK,Release,0.11,Trade and External
+3d55a422-cd9a-4dbd-84c6-556c5654252a,09/06/2027 06:00:00,Foreign Exchange Reserves,LOW,NOK,Release,0.09,Money and Credit
 59d6462f-ca02-4e73-aef3-1018f88058bd,09/07/2027 06:00:00,Manufacturing Output,HIGH,NOK,Release,0.17,Growth
 7ff533ed-7db1-4c67-b704-268b530c57c5,09/09/2027 06:00:00,Producer Price Index (YoY),HIGH,NOK,Release,0.19,Inflation
 e2947c9c-0a9f-4321-bd21-45b5ec6b1b3a,09/10/2027 06:00:00,Consumer Price Index (MoM),HIGH,NOK,Release,0.19,Inflation
@@ -125,6 +134,7 @@ f0987a2b-fcf4-4c37-8c7f-b0b3197a5c05,09/23/2027 08:00:00,Norges Bank Interest Ra
 de65c523-0cf5-4eb6-96fc-f3a30f6da9ef,10/01/2027 08:00:00,Registered Unemployment n.s.a,HIGH,NOK,Release,0.18,Labor Market
 35f4beb1-54f3-4f21-8e7f-dd8bda6fe564,10/01/2027 08:00:00,Registered Unemployment s.a,HIGH,NOK,Release,0.18,Labor Market
 89cfd3a6-8dbf-4354-b871-1036c2f9874e,10/07/2027 06:00:00,Manufacturing Output,HIGH,NOK,Release,0.17,Growth
+eb98126e-b36a-4c9a-a027-72910b8f46b5,10/08/2027 06:00:00,Foreign Exchange Reserves,LOW,NOK,Release,0.09,Money and Credit
 d64981f2-99d4-47eb-a3dc-63bf485fb32f,10/11/2027 06:00:00,Consumer Price Index (MoM),HIGH,NOK,Release,0.19,Inflation
 0e65e724-02eb-404c-9611-ba4bdc69931a,10/11/2027 06:00:00,Consumer Price Index (YoY),HIGH,NOK,Release,0.19,Inflation
 417d481c-d177-44f0-9d4e-ea3398418c13,10/11/2027 06:00:00,Core Inflation (MoM),HIGH,NOK,Release,0.19,Inflation
@@ -137,6 +147,7 @@ b2e8608c-c59f-40b5-9c11-35144c013761,10/29/2027 08:00:00,Registered Unemployment
 2336df4f-380e-4838-9317-1c0fd4c221da,10/29/2027 08:00:00,Registered Unemployment s.a,HIGH,NOK,Release,0.18,Labor Market
 3aa0325a-eb86-4a60-b780-55526a3d59d3,11/04/2027 09:00:00,Norges Bank Interest Rate Decision,HIGH,NOK,Release,0.2,Monetary Policy
 0118b785-4c14-49d4-9c02-3764eec9d192,11/05/2027 07:00:00,Manufacturing Output,HIGH,NOK,Release,0.17,Growth
+05459bad-1bfb-42f3-99e6-b9e2613c68ba,11/08/2027 07:00:00,Foreign Exchange Reserves,LOW,NOK,Release,0.09,Money and Credit
 14480db1-cfc5-4962-8ea4-8023088e02c2,11/09/2027 07:00:00,Producer Price Index (YoY),HIGH,NOK,Release,0.19,Inflation
 63d65814-d0e9-4a37-a9f1-714bd209c0c1,11/10/2027 07:00:00,Consumer Price Index (MoM),HIGH,NOK,Release,0.19,Inflation
 6cfffc8b-6284-430c-8cc5-525efe7df4df,11/10/2027 07:00:00,Consumer Price Index (YoY),HIGH,NOK,Release,0.19,Inflation
@@ -150,6 +161,7 @@ c78b4116-34e3-4fbe-95c5-c6a77e1f9f66,11/26/2027 07:00:00,Gross Domestic Product 
 abdbb3cc-d709-4add-90be-69c3ab0669ec,12/02/2027 07:00:00,Current Account,MEDIUM,NOK,Release,0.11,Trade and External
 b8547e25-ca46-4230-b608-c3093ba08652,12/03/2027 09:00:00,Registered Unemployment n.s.a,HIGH,NOK,Release,0.18,Labor Market
 572a224e-e523-4bc6-b8d2-9729a1cba0f4,12/03/2027 09:00:00,Registered Unemployment s.a,HIGH,NOK,Release,0.18,Labor Market
+28d14b6d-0755-4bc9-8db9-abbe4b63a09e,12/06/2027 07:00:00,Foreign Exchange Reserves,LOW,NOK,Release,0.09,Money and Credit
 55fe69f1-4da3-4302-8679-090187239d1e,12/07/2027 07:00:00,Manufacturing Output,HIGH,NOK,Release,0.17,Growth
 8563136f-41a1-4279-97b0-fab41ba293dd,12/09/2027 07:00:00,Consumer Price Index (MoM),HIGH,NOK,Release,0.19,Inflation
 132dd669-3923-4c2b-a6c4-27f18e5d7023,12/09/2027 07:00:00,Consumer Price Index (YoY),HIGH,NOK,Release,0.19,Inflation

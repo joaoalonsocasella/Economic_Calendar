@@ -1,8 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-56a157f8-7cb4-4b05-8edc-2cd6151e9aba,12/08/2026 07:45:00,Current Account,HIGH,EUR,Release,0.468,Trade and External
-554f18e1-3db2-4f2b-ab31-27276a2bb4a4,12/08/2026 07:45:00,"Exports, EUR",HIGH,EUR,Release,0.468,Trade and External
-e8ab2949-0747-4dcd-ac24-de6a4ddb2982,12/08/2026 07:45:00,"Imports, EUR",HIGH,EUR,Release,0.468,Trade and External
-c81b90c0-9a14-419a-9399-fb6fc95231d8,12/08/2026 07:45:00,Trade Balance EUR,HIGH,EUR,Release,0.468,Trade and External
 eed678d8-8e88-4b1d-af97-4762b4fb78f8,12/11/2026 07:45:00,Consumer Price Index (EU norm) (MoM),HIGH,EUR,Release,0.807,Inflation
 09ea5fe4-cbb2-4b23-89ee-33ed2e889ee9,12/11/2026 07:45:00,Consumer Price Index (EU norm) (YoY),HIGH,EUR,Release,0.807,Inflation
 ba94a0f6-28ed-480f-9671-3b29804ac3a8,12/11/2026 07:45:00,Inflation ex-tobacco (MoM),HIGH,EUR,Release,0.807,Inflation

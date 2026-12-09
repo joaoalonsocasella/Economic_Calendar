@@ -1,13 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-b075d5b9-3046-4a73-b8ba-e55afa265308,12/08/2026 11:00:00,NFIB Business Optimism Index,MEDIUM,USD,Release,0.14,Confidence
-9e1b8daa-8791-4cbf-a0cb-5943d9b4d58f,12/08/2026 13:15:00,ADP Employment Change 4-week average,HIGH,USD,Release,0.18,Labor Market
-a7a90641-9d13-4d25-8cd2-90331459b803,12/08/2026 13:30:00,Goods and Services Trade Balance,MEDIUM,USD,Release,0.11,Trade and External
-b38acafa-32e0-494a-a7cf-488f00fd336e,12/08/2026 13:30:00,Goods Trade Balance,MEDIUM,USD,Release,0.11,Trade and External
-e893c262-adfd-44cc-b11b-5848b55b4f4f,12/08/2026 13:30:00,Nonfarm Productivity,HIGH,USD,Release,0.18,Labor Market
-ce4cf7f1-8a42-4559-bb1e-5af9214da5ff,12/08/2026 13:30:00,Unit Labor Costs,HIGH,USD,Release,0.18,Labor Market
-979e28e7-e9fb-4543-874f-2474b25ed70a,12/08/2026 13:55:00,Redbook Index (YoY),HIGH,USD,Release,0.17,Growth
-07139a1f-47ee-4fd4-83f6-e40e65d9e87a,12/08/2026 18:00:00,10-Year Note Auction,LOW,USD,Release,0.09,Money and Credit
-3756a950-1510-4589-ad39-506702bbbecf,12/08/2026 21:30:00,API Weekly Crude Oil Stock,MEDIUM,USD,Release,0.11,Trade and External
 9525ea7a-3f9c-44a0-8fc7-79850c46f03f,12/09/2026 12:00:00,MBA Mortgage Applications,LOW,USD,Release,0.09,Money and Credit
 0f7b3fd9-c981-4560-823e-51cc16958b88,12/09/2026 15:00:00,Existing Home Sales (MoM),LOW,USD,Release,0.07,Housing
 a70b02a4-9025-42e2-94ae-7e4966d64ad7,12/09/2026 15:00:00,Existing Home Sales Change (MoM),LOW,USD,Release,0.07,Housing
