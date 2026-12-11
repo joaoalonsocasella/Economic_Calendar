@@ -1,7 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-2c9912b5-d057-4034-a07d-8a4fd8f3052e,12/09/2026 01:30:00,Consumer Price Index (MoM),HIGH,CNY,Release,0.19,Inflation
-bad17b15-08fb-473a-9dfd-2efa6cb93319,12/09/2026 01:30:00,Consumer Price Index (YoY),HIGH,CNY,Release,0.19,Inflation
-9fbd4268-4edf-4298-a982-4c790df33fb8,12/09/2026 01:30:00,Producer Price Index (YoY),HIGH,CNY,Release,0.19,Inflation
 f5add503-f58a-49db-b28a-5969d50aeddc,12/14/2026 10:00:00,M2 Money Supply (YoY),HIGH,CNY,Release,0.19,Inflation
 aa461825-c5e8-49f4-bff4-eff66fcf0231,12/14/2026 10:00:00,New Loans,LOW,CNY,Release,0.09,Money and Credit
 22ae9465-445a-4c38-8562-350d55a19b3b,12/15/2026 01:30:00,House Price Index ,LOW,CNY,Release,0.07,Housing

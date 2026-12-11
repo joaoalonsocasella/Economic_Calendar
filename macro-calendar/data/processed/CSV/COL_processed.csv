@@ -6,8 +6,85 @@ f36edcfa-d349-48af-b434-2dd33dd4587b,12/22/2026 15:00:00,Trade Balance,MEDIUM,CO
 a9e34d35-a29a-4483-aed8-cf026cb6fb65,12/31/2026 15:00:00,National Jobless Rate,HIGH,COP,Release,0.18,Labor Market
 f11bd5a2-cafc-4f07-a35f-37b55c19251a,01/08/2027 23:00:00,Consumer Price Index (MoM),HIGH,COP,Release,0.19,Inflation
 e9d2308e-caa4-4215-a59e-7b70c2c05e43,01/08/2027 23:00:00,Consumer Price Index (YoY),HIGH,COP,Release,0.19,Inflation
-50c72b2c-a374-452f-8331-ec86b6a51998,01/14/2027 15:00:00,Industrial output (YoY),HIGH,COP,Release,0.17,Growth
-e54a7584-cf28-46ca-afbc-1ff6845d66e2,01/15/2027 15:00:00,Retail Sales (YoY),HIGH,COP,Release,0.17,Growth
-744acaf1-775b-4746-91c0-3661608a2de5,01/20/2027 15:00:00,Trade Balance,MEDIUM,COP,Release,0.11,Trade and External
+744acaf1-775b-4746-91c0-3661608a2de5,01/21/2027 15:00:00,Trade Balance,MEDIUM,COP,Release,0.11,Trade and External
+50c72b2c-a374-452f-8331-ec86b6a51998,01/25/2027 15:00:00,Industrial output (YoY),HIGH,COP,Release,0.17,Growth
+e54a7584-cf28-46ca-afbc-1ff6845d66e2,01/25/2027 15:00:00,Retail Sales (YoY),HIGH,COP,Release,0.17,Growth
 78c07d1c-5484-4de3-a65b-02b858c409de,01/29/2027 15:00:00,National Jobless Rate,HIGH,COP,Release,0.18,Labor Market
+99d7db6a-fc6c-4fe9-b436-ef674a14b4f5,01/29/2027 18:00:00,Interest rate,HIGH,COP,Release,0.2,Monetary Policy
+4ed8ab11-2a39-4ed5-a2d1-a8b47249c435,02/05/2027 23:00:00,Consumer Price Index (MoM),HIGH,COP,Release,0.19,Inflation
+24308257-dbaa-4dd6-bb20-a3a0255389f3,02/05/2027 23:00:00,Consumer Price Index (YoY),HIGH,COP,Release,0.19,Inflation
+1b64a19d-22ea-4a79-8788-b23fcf890831,02/12/2027 15:00:00,Industrial output (YoY),HIGH,COP,Release,0.17,Growth
+e71ec40c-ffcd-435d-94be-93e10a093928,02/12/2027 15:00:00,Retail Sales (YoY),HIGH,COP,Release,0.17,Growth
 276fc78c-e8c0-4d03-8669-cc1e80e9eb5c,02/15/2027 16:00:00,Gross Domestic Product (YoY),HIGH,COP,Release,0.17,Growth
+f21c5a20-4061-4b0f-8ac1-88f8d556f731,02/17/2027 15:00:00,Trade Balance,MEDIUM,COP,Release,0.11,Trade and External
+12dafaea-a6fd-480b-99d6-022fe04618ee,02/26/2027 15:00:00,National Jobless Rate,HIGH,COP,Release,0.18,Labor Market
+e7ae02b0-e451-44cd-b0e2-f35a40117758,03/05/2027 23:00:00,Consumer Price Index (MoM),HIGH,COP,Release,0.19,Inflation
+5d7fe7be-8f74-4697-bca8-12231d4b956e,03/05/2027 23:00:00,Consumer Price Index (YoY),HIGH,COP,Release,0.19,Inflation
+63d57b7e-35a2-4fac-99fe-2d6baf377ff2,03/16/2027 15:00:00,Industrial output (YoY),HIGH,COP,Release,0.17,Growth
+e8d3fcbf-b206-401b-afbb-fb02aea348bc,03/16/2027 15:00:00,Retail Sales (YoY),HIGH,COP,Release,0.17,Growth
+2fb06fe8-7cff-4e1b-9f79-8ce19a52b98d,03/23/2027 15:00:00,Trade Balance,MEDIUM,COP,Release,0.11,Trade and External
+81a352d9-9137-4057-8656-d597c87428f1,03/31/2027 15:00:00,National Jobless Rate,HIGH,COP,Release,0.18,Labor Market
+67c25dd6-e8ae-4b61-884b-3dba3b81971b,03/31/2027 18:00:00,Interest rate,HIGH,COP,Release,0.2,Monetary Policy
+1dd44138-a0ec-48f4-8f28-31d5dfe803b4,04/07/2027 23:00:00,Consumer Price Index (MoM),HIGH,COP,Release,0.19,Inflation
+1d2fb521-b236-43e5-b655-926f1b750433,04/07/2027 23:00:00,Consumer Price Index (YoY),HIGH,COP,Release,0.19,Inflation
+cd3bfbf0-79f4-4cc9-97fd-baf86268d280,04/16/2027 15:00:00,Industrial output (YoY),HIGH,COP,Release,0.17,Growth
+c42fc2c2-5fa9-4261-9fa5-4b2c98fb60b3,04/16/2027 15:00:00,Retail Sales (YoY),HIGH,COP,Release,0.17,Growth
+d7180267-d84c-4dfc-9f86-480d9a4b3f1d,04/22/2027 15:00:00,Trade Balance,MEDIUM,COP,Release,0.11,Trade and External
+96204282-01ca-4c74-ab6d-9f97ca39d57a,04/29/2027 18:00:00,Interest rate,HIGH,COP,Release,0.2,Monetary Policy
+ba5c95a6-892e-4521-9bc8-f97ffc07e8e2,04/30/2027 15:00:00,National Jobless Rate,HIGH,COP,Release,0.18,Labor Market
+37c065c1-aacd-464d-80de-d2efdfc1031a,05/07/2027 23:00:00,Consumer Price Index (MoM),HIGH,COP,Release,0.19,Inflation
+7a4ee085-21c3-407c-8fb0-a4ef9f984ab6,05/07/2027 23:00:00,Consumer Price Index (YoY),HIGH,COP,Release,0.19,Inflation
+f7fb0fef-e8da-4b6a-b5a0-5a284f0adac4,05/14/2027 15:00:00,Industrial output (YoY),HIGH,COP,Release,0.17,Growth
+02ff2cfa-81d7-4171-ac15-5372577ec77b,05/14/2027 15:00:00,Retail Sales (YoY),HIGH,COP,Release,0.17,Growth
+156d5bc3-7263-4777-8b47-79d5faa61987,05/17/2027 16:00:00,Gross Domestic Product (YoY),HIGH,COP,Release,0.17,Growth
+51d9f464-6224-43b5-bc19-f139f01e24c1,05/20/2027 15:00:00,Trade Balance,MEDIUM,COP,Release,0.11,Trade and External
+7defb819-b6cc-4b6d-b585-72d4c3b68285,05/28/2027 15:00:00,National Jobless Rate,HIGH,COP,Release,0.18,Labor Market
+c26e5c5a-9c70-41cd-8ad4-0c3f0409e220,06/08/2027 23:00:00,Consumer Price Index (MoM),HIGH,COP,Release,0.19,Inflation
+dd5fdd73-ffad-4dc1-ac7d-264ea754faaa,06/08/2027 23:00:00,Consumer Price Index (YoY),HIGH,COP,Release,0.19,Inflation
+944e078c-f2e6-42fb-af4b-f81b8fd796ce,06/15/2027 15:00:00,Industrial output (YoY),HIGH,COP,Release,0.17,Growth
+a8176895-ec55-4453-a92b-598dba4471a7,06/16/2027 15:00:00,Retail Sales (YoY),HIGH,COP,Release,0.17,Growth
+407aa278-9a9e-457b-90ac-81b00e56e08a,06/23/2027 15:00:00,Trade Balance,MEDIUM,COP,Release,0.11,Trade and External
+3d39e252-71c2-46ab-a85c-200dfa7d5806,06/29/2027 18:00:00,Interest rate,HIGH,COP,Release,0.2,Monetary Policy
+8589a296-d829-4151-8d93-012b0e5a1661,06/30/2027 15:00:00,National Jobless Rate,HIGH,COP,Release,0.18,Labor Market
+06bb5070-b8cb-421c-84e2-0a7800c42236,07/08/2027 23:00:00,Consumer Price Index (MoM),HIGH,COP,Release,0.19,Inflation
+b8b16fb9-22b2-4cdf-99fb-b82cda93edd0,07/08/2027 23:00:00,Consumer Price Index (YoY),HIGH,COP,Release,0.19,Inflation
+f6ce7395-188d-45ad-8ef1-8d732d252ba4,07/15/2027 15:00:00,Industrial output (YoY),HIGH,COP,Release,0.17,Growth
+c2365515-3cfd-4013-8e12-4d42a54996ad,07/15/2027 15:00:00,Retail Sales (YoY),HIGH,COP,Release,0.17,Growth
+ad462992-2d66-45b2-b3aa-9ee101076acb,07/22/2027 15:00:00,Trade Balance,MEDIUM,COP,Release,0.11,Trade and External
+cb05bf3f-b396-43cf-9048-6238a93fd1e9,07/30/2027 15:00:00,National Jobless Rate,HIGH,COP,Release,0.18,Labor Market
+03efadc3-4aff-4a72-aee3-1b5b03192eb4,07/30/2027 18:00:00,Interest rate,HIGH,COP,Release,0.2,Monetary Policy
+1a58bc4b-fa9a-4a84-9b5c-603777148ac1,08/06/2027 23:00:00,Consumer Price Index (MoM),HIGH,COP,Release,0.19,Inflation
+c2cc41e8-1f41-4e01-9e5a-f02fcb51c81d,08/06/2027 23:00:00,Consumer Price Index (YoY),HIGH,COP,Release,0.19,Inflation
+64fbe2d8-eb3b-4693-9fc6-b8b9fc561847,08/13/2027 15:00:00,Industrial output (YoY),HIGH,COP,Release,0.17,Growth
+85e9b212-6bb3-4ef3-9d9a-1af81f399b60,08/13/2027 15:00:00,Retail Sales (YoY),HIGH,COP,Release,0.17,Growth
+cfd636e1-1415-4e7c-ac0d-f29da6a2b9fd,08/16/2027 16:00:00,Gross Domestic Product (YoY),HIGH,COP,Release,0.17,Growth
+7bfc439f-b493-4caa-821f-52234020a5de,08/20/2027 15:00:00,Trade Balance,MEDIUM,COP,Release,0.11,Trade and External
+7a51a0b1-9266-4e91-bf02-b576d78f8ba2,08/31/2027 15:00:00,National Jobless Rate,HIGH,COP,Release,0.18,Labor Market
+edff230b-1f0f-4f69-ad81-cb3f707d48f0,09/07/2027 23:00:00,Consumer Price Index (MoM),HIGH,COP,Release,0.19,Inflation
+1b9fd907-27a4-483b-ba57-46bbf829227b,09/07/2027 23:00:00,Consumer Price Index (YoY),HIGH,COP,Release,0.19,Inflation
+fe9790df-53aa-47fd-8063-0c17da609a9b,09/15/2027 15:00:00,Industrial output (YoY),HIGH,COP,Release,0.17,Growth
+6ec9f2eb-5341-46d8-b4ff-61e8e6fe2802,09/15/2027 15:00:00,Retail Sales (YoY),HIGH,COP,Release,0.17,Growth
+1ec6bad7-6414-48d0-a2ec-74dd00c90aa8,09/22/2027 15:00:00,Trade Balance,MEDIUM,COP,Release,0.11,Trade and External
+9aa1bcc9-6aa0-40ee-8390-58dcf2df7ba2,09/30/2027 15:00:00,National Jobless Rate,HIGH,COP,Release,0.18,Labor Market
+5024fa10-eafb-425d-8c7b-57357118966a,09/30/2027 18:00:00,Interest rate,HIGH,COP,Release,0.2,Monetary Policy
+9abd6cf9-c903-4374-9c34-3d9dba919347,10/08/2027 23:00:00,Consumer Price Index (MoM),HIGH,COP,Release,0.19,Inflation
+b5e31781-4cdf-4c45-98d1-cf11a4c8c6f0,10/08/2027 23:00:00,Consumer Price Index (YoY),HIGH,COP,Release,0.19,Inflation
+9d867743-f8d2-48ca-b9a3-2f6ae0772958,10/15/2027 15:00:00,Industrial output (YoY),HIGH,COP,Release,0.17,Growth
+72281e61-8304-42be-9b4f-0bf85940a6f4,10/15/2027 15:00:00,Retail Sales (YoY),HIGH,COP,Release,0.17,Growth
+af441ecb-34bc-4e4b-b7b1-d2c7a59da41c,10/22/2027 15:00:00,Trade Balance,MEDIUM,COP,Release,0.11,Trade and External
+e0e8d765-4df6-4457-a862-efa20f0af584,10/29/2027 15:00:00,National Jobless Rate,HIGH,COP,Release,0.18,Labor Market
+a6073754-bd02-4e01-a9f6-2648871ac7e2,10/29/2027 18:00:00,Interest rate,HIGH,COP,Release,0.2,Monetary Policy
+a1efefe3-413e-4635-b9e4-5288cf35070c,11/08/2027 23:00:00,Consumer Price Index (MoM),HIGH,COP,Release,0.19,Inflation
+95b0c7cd-7e78-4cd3-9239-96034c4034c0,11/08/2027 23:00:00,Consumer Price Index (YoY),HIGH,COP,Release,0.19,Inflation
+dd11ac44-a738-4cff-a024-23978927dc89,11/12/2027 15:00:00,Industrial output (YoY),HIGH,COP,Release,0.17,Growth
+b1922d1e-6c25-42f1-bc75-24a66fdc4cc6,11/12/2027 15:00:00,Retail Sales (YoY),HIGH,COP,Release,0.17,Growth
+494c31b9-fe8d-4aef-9650-f4261d5d3443,11/15/2027 16:00:00,Gross Domestic Product (YoY),HIGH,COP,Release,0.17,Growth
+157792fe-7f8b-4689-ae5b-ad9b46064c89,11/19/2027 15:00:00,Trade Balance,MEDIUM,COP,Release,0.11,Trade and External
+f97d5436-2b7b-4af7-960f-ee2ef02f773c,11/30/2027 15:00:00,National Jobless Rate,HIGH,COP,Release,0.18,Labor Market
+ffd9c4e1-5956-4670-9456-e4ce7d9b99a5,12/07/2027 23:00:00,Consumer Price Index (MoM),HIGH,COP,Release,0.19,Inflation
+ed60f6b6-4ca5-489b-8df3-8ee63e7d7ab0,12/07/2027 23:00:00,Consumer Price Index (YoY),HIGH,COP,Release,0.19,Inflation
+d637de26-7b63-43e5-92d4-9663ccf6e50d,12/15/2027 15:00:00,Industrial output (YoY),HIGH,COP,Release,0.17,Growth
+53ed72da-ccaf-4612-9801-d4428fdc633a,12/15/2027 15:00:00,Retail Sales (YoY),HIGH,COP,Release,0.17,Growth
+62f5e561-e703-410d-bb9e-f62848787e5e,12/17/2027 18:00:00,Interest rate,HIGH,COP,Release,0.2,Monetary Policy
+75b7bc80-537e-4d57-91d3-e9d367091a50,12/23/2027 15:00:00,Trade Balance,MEDIUM,COP,Release,0.11,Trade and External
+d267a3c0-452f-4277-88e0-13c8076c0841,12/30/2027 15:00:00,National Jobless Rate,HIGH,COP,Release,0.18,Labor Market

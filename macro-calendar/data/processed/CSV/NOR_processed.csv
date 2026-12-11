@@ -1,9 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-074fe9b5-744a-4fac-a685-d9ed302a07f4,12/09/2026 07:00:00,Producer Price Index (YoY),HIGH,NOK,Release,0.19,Inflation
-e5928246-0c68-4b52-8bba-92f6a98d999a,12/10/2026 07:00:00,Consumer Price Index (MoM),HIGH,NOK,Release,0.19,Inflation
-8a178353-4d5b-43c0-a1d9-7f16d34a1901,12/10/2026 07:00:00,Consumer Price Index (YoY),HIGH,NOK,Release,0.19,Inflation
-df3294dd-6a64-429d-9f75-f9db688e572c,12/10/2026 07:00:00,Core Inflation (MoM),HIGH,NOK,Release,0.19,Inflation
-7d86af2e-8e71-4a32-b3eb-dc7109ddde90,12/10/2026 07:00:00,Core Inflation (YoY),HIGH,NOK,Release,0.19,Inflation
 1c71c867-e0d7-4719-bdb9-1355a169dee7,12/15/2026 07:00:00,Trade Balance,MEDIUM,NOK,Release,0.11,Trade and External
 fe9ef40f-3610-41f5-8f6f-5f762f8649c6,12/17/2026 09:00:00,Norges Bank Interest Rate Decision,HIGH,NOK,Release,0.2,Monetary Policy
 dbe778b7-f706-44d7-993f-ccc8a765a4da,12/18/2026 07:00:00,Registered Unemployment n.s.a,HIGH,NOK,Release,0.18,Labor Market
