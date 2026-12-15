@@ -1,17 +1,13 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-2d240ce5-85a1-483a-a1f7-f509a6478fc7,12/11/2026 14:00:00,Foreign Trade,MEDIUM,RUB,Release,0.11,Trade and External
 a76c0098-786a-4a3b-a22f-2eea9ddfb19f,12/16/2026 16:00:00,Consumer Price Index (MoM),HIGH,RUB,Release,0.19,Inflation
 c2088338-53d7-4fef-ac13-0c2fff89bb5c,12/16/2026 16:00:00,Producer Price Index (MoM),HIGH,RUB,Release,0.19,Inflation
-74f9b31c-18ca-47a0-b873-1f9801da510d,12/16/2026 16:00:00,Producer Price Index (MoM),HIGH,RUB,Release,0.19,Inflation
-3b5e9f0b-e733-44cd-87e8-3313ba6411bd,12/16/2026 16:00:00,Producer Price Index (YoY),HIGH,RUB,Release,0.19,Inflation
 1cffee5f-b7b9-42d6-9b76-b79078f6cc3e,12/16/2026 16:00:00,Producer Price Index (YoY),HIGH,RUB,Release,0.19,Inflation
 1aee8c21-ddba-4786-b634-47383b17f421,12/17/2026 13:00:00,Central Bank Reserves $,LOW,RUB,Release,0.09,Money and Credit
 4eee4749-f0f7-4228-a3e8-a383394154a9,12/18/2026 10:30:00,Interest Rate Decision,HIGH,RUB,Release,0.2,Monetary Policy
 b626883b-708b-423f-90ec-e88853168fc6,12/23/2026 16:00:00,Industrial Output,HIGH,RUB,Release,0.17,Growth
 cdba67be-a2d5-4a5d-b7f5-a227a57af8da,12/24/2026 13:00:00,Central Bank Reserves $,LOW,RUB,Release,0.09,Money and Credit
-c61287c4-65e9-4de0-b45b-11ce0b57ce3c,12/25/2026 16:00:00,Unemployment Rate,HIGH,RUB,Release,0.18,Labor Market
-855ca923-e775-4bb9-83ee-fcdd8a8f500c,12/25/2026 16:00:00,Unemployment Rate,HIGH,RUB,Release,0.18,Labor Market
 3b702c7d-59c0-4efd-a5fd-371e16835af8,12/30/2026 16:00:00,Industrial Output,HIGH,RUB,Release,0.17,Growth
+c61287c4-65e9-4de0-b45b-11ce0b57ce3c,12/30/2026 16:00:00,Unemployment Rate,HIGH,RUB,Release,0.18,Labor Market
 9942b963-99b7-4009-9f5a-025dd1a21f68,12/31/2026 13:00:00,Central Bank Reserves $,LOW,RUB,Release,0.09,Money and Credit
 95aaf577-ca2f-48f3-97f6-503d8d9e8f10,01/04/2027 06:00:00,S&P Global Manufacturing PMI,HIGH,RUB,Release,0.17,Growth
 ce9a6b58-c330-4d87-962e-f0074096b725,01/06/2027 06:00:00,S&P Global Services PMI,HIGH,RUB,Release,0.17,Growth
@@ -20,7 +16,10 @@ ce9a6b58-c330-4d87-962e-f0074096b725,01/06/2027 06:00:00,S&P Global Services PMI
 6ae66104-1019-47a9-beec-03d5093be91b,01/14/2027 13:00:00,Central Bank Reserves $,LOW,RUB,Release,0.09,Money and Credit
 e694a526-fcbe-48bf-ae71-f188b30475d6,01/15/2027 14:00:00,Foreign Trade,MEDIUM,RUB,Release,0.11,Trade and External
 a81fa112-cf32-4b0a-9f36-0461899a2a84,01/18/2027 16:00:00,Producer Price Index (MoM),HIGH,RUB,Release,0.19,Inflation
+74f9b31c-18ca-47a0-b873-1f9801da510d,01/18/2027 16:00:00,Producer Price Index (MoM),HIGH,RUB,Release,0.19,Inflation
+3b5e9f0b-e733-44cd-87e8-3313ba6411bd,01/18/2027 16:00:00,Producer Price Index (YoY),HIGH,RUB,Release,0.19,Inflation
 fafa57d8-2070-4f8e-b41a-886334cd69ff,01/18/2027 16:00:00,Producer Price Index (YoY),HIGH,RUB,Release,0.19,Inflation
+855ca923-e775-4bb9-83ee-fcdd8a8f500c,01/20/2027 16:00:00,Unemployment Rate,HIGH,RUB,Release,0.18,Labor Market
 3bbef17b-52c8-4174-8a0f-bc4fb1452134,01/21/2027 13:00:00,Central Bank Reserves $,LOW,RUB,Release,0.09,Money and Credit
 e34e859c-2981-482a-8bee-bccff39068b4,01/25/2027 16:00:00,Industrial Output,HIGH,RUB,Release,0.17,Growth
 4611d6e7-6e40-4330-9981-c3deba4c8513,01/28/2027 13:00:00,Central Bank Reserves $,LOW,RUB,Release,0.09,Money and Credit

@@ -1,17 +1,16 @@
 Id,Start,Name,Impact,Currency
-b6c03ace-2203-45cb-8f8b-66004810fa3f,12/11/2026 07:00:00,Eurogroup Meeting,MEDIUM,EUR
-066586c1-055d-4ded-8c19-29758fc1eb52,12/11/2026 10:15:00,ECB's Cipollone speech,MEDIUM,EUR
-db284d29-eb22-4d16-91ba-a96afcb2bce8,12/11/2026 14:00:00,ECB's Panetta speech,MEDIUM,EUR
-d3d3b2c7-c851-4854-8631-a0ffa03099af,12/11/2026 20:30:00,CFTC EUR NC Net Positions,LOW,EUR
+45bf66bb-45dd-4fcc-8f2f-5d10fcb08be2,12/15/2026 00:00:00,G20 Meeting,MEDIUM,EUR
 3874bc47-a202-48f1-b2e9-d5aaf5143036,12/15/2026 10:00:00,Industrial Production s.a. (MoM),MEDIUM,EUR
 4ba52647-b91d-4b3a-af2c-caf18aa6959f,12/15/2026 10:00:00,Industrial Production w.d.a. (YoY),LOW,EUR
 0a9fd689-bb3e-4e85-8b51-96060e060656,12/15/2026 10:00:00,ZEW Survey – Economic Sentiment,MEDIUM,EUR
+f6ea5993-ec34-40d3-b699-9452daf6a1b9,12/16/2026 00:00:00,European Council Meeting,HIGH,EUR
 64b3e76c-5f82-4f31-92b3-3226c2330628,12/16/2026 09:00:00,HCOB Composite PMI,HIGH,EUR
 0f8187a3-d55d-4866-969e-5cd97d513338,12/16/2026 09:00:00,HCOB Manufacturing PMI,HIGH,EUR
 ed203753-abd4-46af-af1c-f2caff504f05,12/16/2026 09:00:00,HCOB Services PMI,HIGH,EUR
 1e2494d6-9043-4fe9-8953-bbd90e96fad3,12/16/2026 10:00:00,Trade Balance n.s.a.,LOW,EUR
 a3ddf941-dd9d-40cf-bb4c-01e9cfdea832,12/16/2026 10:00:00,Trade Balance s.a.,LOW,EUR
 eeae4714-0714-4fd0-a415-aa34c9db256b,12/17/2026 00:00:00,EU leaders summit,MEDIUM,EUR
+4877c59c-e444-4102-931a-b2879707283e,12/17/2026 00:00:00,European Council Meeting,HIGH,EUR
 8c6b8924-eb77-4f4c-87e0-4dea59ee6eca,12/17/2026 10:00:00,Core Harmonized Index of Consumer Prices (MoM),MEDIUM,EUR
 db7e299a-d1b0-403a-80d6-659e274435b0,12/17/2026 10:00:00,Core Harmonized Index of Consumer Prices (YoY),MEDIUM,EUR
 39e1cba6-967a-426b-9e5a-6049260b8ec0,12/17/2026 10:00:00,Harmonized Index of Consumer Prices (MoM),MEDIUM,EUR

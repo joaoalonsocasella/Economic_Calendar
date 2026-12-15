@@ -1,13 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-c914459c-8705-4a01-a4ed-c6d5d4116cd9,12/11/2026 20:30:00,CFTC JPY NC Net Positions,LOW,JPY,Release,0.09,Money and Credit
-b37be552-c38d-401d-af80-9292ca0c5246,12/13/2026 23:50:00,Tankan Large All Industry Capex,HIGH,JPY,Release,0.17,Growth
-5907dc02-8cc2-4974-bddd-a24269092fbb,12/13/2026 23:50:00,Tankan Large Manufacturing Index,MEDIUM,JPY,Release,0.14,Confidence
-9542d861-edec-4067-ba8e-d432b6581469,12/13/2026 23:50:00,Tankan Large Manufacturing Outlook,MEDIUM,JPY,Release,0.14,Confidence
-887b2bfe-bc2a-4cf5-b96f-c929f049b623,12/13/2026 23:50:00,Tankan Non - Manufacturing Index,HIGH,JPY,Release,0.17,Growth
-90739eeb-6d31-48ff-a56e-960c0aacf508,12/13/2026 23:50:00,Tankan Non - Manufacturing Outlook,MEDIUM,JPY,Release,0.14,Confidence
-e9db2aeb-5958-4755-97ee-7ff4d84a2bc5,12/14/2026 04:30:00,Capacity Utilization,HIGH,JPY,Release,0.2,Monetary Policy
-1cde6614-0fe7-479d-9a26-dca8cc59dd6e,12/14/2026 04:30:00,Industrial Production (MoM),HIGH,JPY,Release,0.17,Growth
-3f0521ee-d334-4a03-96b8-f3014534f984,12/14/2026 04:30:00,Industrial Production (YoY),HIGH,JPY,Release,0.17,Growth
 5509bfd1-a6bc-4d41-9827-1aa4965ea1e2,12/15/2026 23:50:00,Adjusted Merchandise Trade Balance,MEDIUM,JPY,Release,0.11,Trade and External
 7801e041-e0ca-458d-9d31-7315f700241f,12/15/2026 23:50:00,Exports (YoY),MEDIUM,JPY,Release,0.11,Trade and External
 ed5aab82-107a-4a1b-8280-0bc5e075c22b,12/15/2026 23:50:00,Imports (YoY),MEDIUM,JPY,Release,0.11,Trade and External
@@ -27,24 +18,27 @@ fb577bfd-7b18-4543-bd30-35fda94811e6,12/17/2026 23:30:00,National CPI ex Fresh F
 39c1b2a8-8eca-442c-80f4-c18ec32ac5aa,12/18/2026 06:30:00,BoJ Press Conference,MEDIUM,JPY,Speech,0.13,Monetary Policy
 681ff369-eb17-4b7c-b96c-180e789974d7,12/18/2026 20:30:00,CFTC JPY NC Net Positions,LOW,JPY,Release,0.09,Money and Credit
 4727258c-a848-4d35-b445-88f1a3f1c365,12/22/2026 23:50:00,BoJ Monetary Policy Meeting Minutes,MEDIUM,JPY,Speech,0.13,Monetary Policy
+ec52750d-878b-403b-9c23-575d7f07b77c,12/23/2026 23:50:00,Corporate Service Price Index (YoY),HIGH,JPY,Release,0.19,Inflation
 9d93b22a-d793-4e55-9c1f-05b84a686972,12/23/2026 23:50:00,Foreign Bond Investment,HIGH,JPY,Release,0.17,Growth
 fa3adea9-d5aa-4f22-b158-2f296f8a76a1,12/23/2026 23:50:00,Foreign Investment in Japan Stocks,HIGH,JPY,Release,0.17,Growth
+8cadaf39-18ea-450f-814a-a5190637d054,12/24/2026 05:00:00,Coincident Index,MEDIUM,JPY,Release,0.11,Trade and External
+365d0dc0-318f-47a0-a5a2-74b3e98cec9c,12/24/2026 05:00:00,Leading Economic Index,MEDIUM,JPY,Release,0.14,Confidence
 f78e4046-819e-4add-9fd6-c2561aaaff16,12/24/2026 06:00:00,BoJ Governor Ueda speech,MEDIUM,JPY,Speech,0.13,Monetary Policy
-ec52750d-878b-403b-9c23-575d7f07b77c,12/24/2026 23:50:00,Corporate Service Price Index (YoY),HIGH,JPY,Release,0.19,Inflation
-8cadaf39-18ea-450f-814a-a5190637d054,12/25/2026 05:00:00,Coincident Index,MEDIUM,JPY,Release,0.11,Trade and External
-365d0dc0-318f-47a0-a5a2-74b3e98cec9c,12/25/2026 05:00:00,Leading Economic Index,MEDIUM,JPY,Release,0.14,Confidence
+e7bd1158-4dac-4d16-bb65-dcc2ce902794,12/24/2026 23:30:00,Jobs / Applicants Ratio,HIGH,JPY,Release,0.18,Labor Market
+f841777e-c6d7-4363-82fe-fe47222c5773,12/24/2026 23:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY,Release,0.19,Inflation
+bcc0c66a-9096-4ce6-af63-09339aa3b722,12/24/2026 23:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY,Release,0.19,Inflation
+312b5837-57d5-43bb-9310-57674cdb025c,12/24/2026 23:30:00,Tokyo CPI ex Fresh Food (YoY),HIGH,JPY,Release,0.19,Inflation
+3053aaa5-7ec9-4ec4-98cd-b977fc9f8fb6,12/24/2026 23:30:00,Unemployment Rate,HIGH,JPY,Release,0.18,Labor Market
+b7b39695-8c2c-40e9-a9e9-8fe73561c3b2,12/25/2026 05:00:00,Annualized Housing Starts,LOW,JPY,Release,0.07,Housing
+d0a5cf7e-7b29-4dc4-8a58-606a671fadc1,12/25/2026 05:00:00,Construction Orders (YoY),HIGH,JPY,Release,0.17,Growth
+fceea8be-2a86-4c39-b0a9-a658affaabb3,12/25/2026 05:00:00,Housing Starts (YoY),LOW,JPY,Release,0.07,Housing
 dfa2e1d2-6585-4cec-99ea-2df20e9414ce,12/27/2026 23:50:00,BoJ Summary of Opinions,MEDIUM,JPY,Speech,0.13,Monetary Policy
 63f61a72-e9cc-44d7-8c91-9de4135281f3,12/27/2026 23:50:00,Industrial Production (MoM),HIGH,JPY,Release,0.17,Growth
 2cad1088-1b19-4970-ba45-a1d2a9f7df94,12/27/2026 23:50:00,Industrial Production (YoY),HIGH,JPY,Release,0.17,Growth
 f2dd832c-4a95-4777-9502-4f5a8cc032da,12/27/2026 23:50:00,Large Retailer Sales,MEDIUM,JPY,Release,0.14,Confidence
 a4916511-a0ee-45a9-af95-b4b9e84133ef,12/27/2026 23:50:00,Retail Trade (YoY),MEDIUM,JPY,Release,0.11,Trade and External
 7468ae82-a627-47ad-a916-750dd8432bd4,12/27/2026 23:50:00,Retail Trade s.a (MoM),MEDIUM,JPY,Release,0.11,Trade and External
-b7b39695-8c2c-40e9-a9e9-8fe73561c3b2,12/28/2026 05:00:00,Annualized Housing Starts,LOW,JPY,Release,0.07,Housing
-d0a5cf7e-7b29-4dc4-8a58-606a671fadc1,12/28/2026 05:00:00,Construction Orders (YoY),HIGH,JPY,Release,0.17,Growth
-fceea8be-2a86-4c39-b0a9-a658affaabb3,12/28/2026 05:00:00,Housing Starts (YoY),LOW,JPY,Release,0.07,Housing
 01c8da33-5e3a-4b8a-a91d-308ea6b73677,12/28/2026 20:30:00,CFTC JPY NC Net Positions,LOW,JPY,Release,0.09,Money and Credit
-e7bd1158-4dac-4d16-bb65-dcc2ce902794,12/28/2026 23:30:00,Jobs / Applicants Ratio,HIGH,JPY,Release,0.18,Labor Market
-3053aaa5-7ec9-4ec4-98cd-b977fc9f8fb6,12/28/2026 23:30:00,Unemployment Rate,HIGH,JPY,Release,0.18,Labor Market
 9a2a4091-6ec0-43b5-8255-dfa1725c8db1,12/30/2026 23:50:00,Foreign Bond Investment,HIGH,JPY,Release,0.17,Growth
 5bf148fa-1b3d-4aae-ba2c-6d1117b56886,12/30/2026 23:50:00,Foreign Investment in Japan Stocks,HIGH,JPY,Release,0.17,Growth
 577a059f-f58a-4779-ae8f-dea272b718e5,01/01/2027 20:30:00,CFTC JPY NC Net Positions,LOW,JPY,Release,0.09,Money and Credit
@@ -59,9 +53,6 @@ d5103a77-0598-4074-8574-20346c5b8128,01/06/2027 23:50:00,Foreign Investment in J
 2944034f-2d4e-45e5-99c3-d5ccef9badbf,01/07/2027 03:35:00,10-y Bond Auction,LOW,JPY,Release,0.09,Money and Credit
 336a5856-bcae-477d-aeb2-9f028c9d6047,01/07/2027 23:30:00,Labor Cash Earnings (YoY),HIGH,JPY,Release,0.18,Labor Market
 6a6524dd-6e47-4610-a383-f1a1271c735a,01/07/2027 23:30:00,Overall Household Spending (YoY),HIGH,JPY,Release,0.17,Growth
-f841777e-c6d7-4363-82fe-fe47222c5773,01/07/2027 23:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY,Release,0.19,Inflation
-bcc0c66a-9096-4ce6-af63-09339aa3b722,01/07/2027 23:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY,Release,0.19,Inflation
-312b5837-57d5-43bb-9310-57674cdb025c,01/07/2027 23:30:00,Tokyo CPI ex Fresh Food (YoY),HIGH,JPY,Release,0.19,Inflation
 a834defa-796c-4108-be84-f610ab6e6268,01/07/2027 23:50:00,Current Account n.s.a.,MEDIUM,JPY,Release,0.11,Trade and External
 b3f10eb1-f297-4747-a3dd-db5205c0f72b,01/07/2027 23:50:00,JP Foreign Reserves,LOW,JPY,Release,0.09,Money and Credit
 fb09c7f9-ab2c-4ba4-ad83-b084007d9d21,01/07/2027 23:50:00,Trade Balance - BOP Basis,MEDIUM,JPY,Release,0.11,Trade and External

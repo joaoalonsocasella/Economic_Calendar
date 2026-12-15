@@ -1,13 +1,5 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-a4ead147-7050-40ca-af72-c0aef3ea80bf,12/11/2026 14:40:00,Fed's Goolsbee speech,MEDIUM,USD,Speech,0.13,Monetary Policy
-ff5fe5e6-c6ac-4a0b-bb24-3c76d2594177,12/11/2026 18:00:00,Baker Hughes US Oil Rig Count,MEDIUM,USD,Release,0.11,Trade and External
-b1cb9d50-4008-4d52-b12f-b8af2c5f6976,12/11/2026 19:00:00,Fed's Waller speech,MEDIUM,USD,Speech,0.13,Monetary Policy
-187d3cdb-d7b3-4584-8bf2-d8fefbcddfca,12/11/2026 19:15:00,Fed's Cook speech,MEDIUM,USD,Speech,0.13,Monetary Policy
-90279cbd-772c-4ba2-bb43-299e9d2a4829,12/11/2026 20:30:00,CFTC Gold NC Net Positions,LOW,USD,Release,0.09,Money and Credit
-91b926da-96ec-4364-b643-4173dc435249,12/11/2026 20:30:00,CFTC Oil NC Net Positions,MEDIUM,USD,Release,0.11,Trade and External
-031b6efc-7bcb-4a10-8fea-918419245ccb,12/11/2026 20:30:00,CFTC S&P 500 NC Net Positions,LOW,USD,Release,0.09,Money and Credit
-6b952096-1528-4d87-a92c-4ec6ced7a3f5,12/14/2026 16:30:00,3-Month Bill Auction,LOW,USD,Release,0.09,Money and Credit
-b8dca0fa-29cf-4f6d-b3d0-c36e1cc42029,12/14/2026 16:30:00,6-Month Bill Auction,LOW,USD,Release,0.09,Money and Credit
+016395d3-8ca7-4182-a3bd-0148746c5cff,12/15/2026 12:00:00,Fed's Bowman speech,MEDIUM,USD,Speech,0.13,Monetary Policy
 8cdeffac-cfe9-4d4c-a958-a041004550b3,12/15/2026 13:15:00,ADP Employment Change 4-week average,HIGH,USD,Release,0.18,Labor Market
 1c737205-ac27-4e88-8e49-dced43ae357f,12/15/2026 13:30:00,NY Empire State Manufacturing Index,HIGH,USD,Release,0.17,Growth
 65d715f5-b083-44da-a84f-1609380e9a14,12/15/2026 13:30:00,Producer Price Index (MoM),HIGH,USD,Release,0.19,Inflation
@@ -15,6 +7,7 @@ f0443842-f093-432b-9d0e-1096859e3d4e,12/15/2026 13:30:00,Producer Price Index (Y
 9b5e3fa3-76a8-4228-8b58-d1ec4ae353b7,12/15/2026 13:30:00,Producer Price Index ex Food & Energy (MoM),HIGH,USD,Release,0.19,Inflation
 905878e9-2ccd-4c4a-9c76-f2d64513763b,12/15/2026 13:30:00,Producer Price Index ex Food & Energy (YoY),MEDIUM,USD,Release,0.11,Trade and External
 aa7be3a8-241c-4d12-a417-5b4c4e3b29d9,12/15/2026 13:55:00,Redbook Index (YoY),HIGH,USD,Release,0.17,Growth
+9740cbcf-012b-42a3-af9e-12d0b4dfc4c6,12/15/2026 15:00:00,Fed's Bowman speech,MEDIUM,USD,Speech,0.13,Monetary Policy
 22619662-f304-46e6-b089-8482b804a832,12/15/2026 18:15:00,Fed's Williams speech,HIGH,USD,Release,0.2,Monetary Policy
 7ecc75cb-fc44-47e8-b801-44da972c590e,12/15/2026 21:00:00,Net Long-Term TIC Flows,MEDIUM,USD,Release,0.11,Trade and External
 fa1df148-e88b-465b-a061-16a3ae6dbc63,12/15/2026 21:00:00,Total Net TIC Flows,MEDIUM,USD,Release,0.11,Trade and External
@@ -24,6 +17,7 @@ d662480b-72d0-496c-888a-0e77f6cb7f07,12/16/2026 12:00:00,MBA Mortgage Applicatio
 956ec349-c843-4a57-87bd-2916260c10b1,12/16/2026 13:30:00,Retail Sales (YoY),HIGH,USD,Release,0.17,Growth
 651de243-6e02-4385-ac0a-63d754ab48b6,12/16/2026 13:30:00,Retail Sales Control Group,HIGH,USD,Release,0.17,Growth
 28b447b9-60fb-451b-9c83-0373c800fe06,12/16/2026 13:30:00,Retail Sales ex Autos (MoM),HIGH,USD,Release,0.17,Growth
+f5fdeeb0-ee29-4523-bb6a-2e71e5f35ec2,12/16/2026 14:00:00,Fed's Bowman speech,MEDIUM,USD,Speech,0.13,Monetary Policy
 37d757c8-3a3d-440d-b86f-6a8bf3a4531e,12/16/2026 14:15:00,Capacity Utilization,HIGH,USD,Release,0.2,Monetary Policy
 abf40988-ad21-4280-a88c-73a560925c91,12/16/2026 14:15:00,Industrial Production (MoM),HIGH,USD,Release,0.17,Growth
 baa36f13-0bd7-49b3-a739-bcb7644b3e7b,12/16/2026 14:45:00,S&P Global Composite PMI,HIGH,USD,Release,0.17,Growth
@@ -67,6 +61,7 @@ ea9bb4e7-88c9-4884-b022-a8b521961365,12/21/2026 13:30:00,Chicago Fed National Ac
 c4f609ba-96bd-42c3-ba91-2888f6f6b777,12/22/2026 13:15:00,ADP Employment Change 4-week average,HIGH,USD,Release,0.18,Labor Market
 fd67f8a6-001f-4fa8-a9f9-b200f40c026a,12/22/2026 13:55:00,Redbook Index (YoY),HIGH,USD,Release,0.17,Growth
 f53c4fae-f230-42c9-9a4f-923634a9fa83,12/22/2026 15:00:00,Richmond Fed Manufacturing Index,HIGH,USD,Release,0.17,Growth
+2a6ea0f4-3f81-4643-9dda-b5363c234a3d,12/22/2026 15:30:00,52-Week Bill Auction,LOW,USD,Release,0.09,Money and Credit
 e848f502-e72a-4c19-829b-5c8388026f00,12/22/2026 18:00:00,5-year TIPS Auction,LOW,USD,Release,0.09,Money and Credit
 f1746494-08b5-46af-a38b-1cac0fb09954,12/22/2026 21:30:00,API Weekly Crude Oil Stock,MEDIUM,USD,Release,0.11,Trade and External
 8d6be8ff-ddc3-42e9-966c-de29d94a0a08,12/23/2026 12:00:00,MBA Mortgage Applications,LOW,USD,Release,0.09,Money and Credit
@@ -93,10 +88,11 @@ d38ffc7f-4385-43cd-9c52-86141a22f5af,12/23/2026 15:30:00,EIA Crude Oil Stocks Ch
 cb4eae3a-6dfc-41f4-98b2-42bb28e2f663,12/23/2026 15:30:00,EIA Distillate Stocks Change,HIGH,USD,Release,0.18,Labor Market
 f4a707b7-c87c-4b0a-b112-b21329dd2b05,12/23/2026 15:30:00,EIA Gasoline Stocks Change,HIGH,USD,Release,0.18,Labor Market
 4eb0e847-d939-4fb5-95e6-d8e4f5147566,12/23/2026 15:30:00,EIA Heating Oil Stocks Change,HIGH,USD,Release,0.18,Labor Market
-68296ca4-2eea-4505-ba99-f1021b927247,12/23/2026 16:30:00,4-Week Bill Auction,LOW,USD,Release,0.09,Money and Credit
 cba09b8d-9c27-4cea-9c92-18fab5057394,12/23/2026 18:00:00,20-Year Bond Auction,LOW,USD,Release,0.09,Money and Credit
 d1e546be-0734-45f0-b9cb-e11a2bedc79c,12/23/2026 18:00:00,Baker Hughes US Oil Rig Count,MEDIUM,USD,Release,0.11,Trade and External
 0cce440a-270e-44b4-8dd3-772e5cfa2d7d,12/24/2026 15:30:00,EIA Natural Gas Storage Change,HIGH,USD,Release,0.18,Labor Market
+68296ca4-2eea-4505-ba99-f1021b927247,12/24/2026 16:30:00,4-Week Bill Auction,LOW,USD,Release,0.09,Money and Credit
+61ada45f-92fc-479c-bec0-6a161ba472f9,12/28/2026 13:30:00,Goods Trade Balance,MEDIUM,USD,Release,0.11,Trade and External
 94893656-545f-479e-b475-1a36f05cd3c0,12/28/2026 13:30:00,Wholesale Inventories,MEDIUM,USD,Release,0.11,Trade and External
 a3d052fb-2495-47fd-8775-871a121fa26f,12/28/2026 15:30:00,Dallas Fed Manufacturing Business Index,MEDIUM,USD,Release,0.14,Confidence
 5d241340-5500-4c6b-b933-0ac9023f5504,12/28/2026 16:30:00,3-Month Bill Auction,LOW,USD,Release,0.09,Money and Credit
@@ -110,12 +106,10 @@ db19dc43-ecbf-408e-993e-20b8bd110d14,12/28/2026 20:30:00,CFTC Gold NC Net Positi
 2cd9a1db-94c0-49cf-aa1c-75f2af145270,12/29/2026 14:00:00,Housing Price Index (MoM),LOW,USD,Release,0.07,Housing
 3b3e4fe9-88bb-449b-90cf-d2b16cf2209e,12/29/2026 14:00:00,S&P/Case-Shiller Home Price Indices (YoY),LOW,USD,Release,0.07,Housing
 c284b768-1462-4025-bb2d-9c2408acc0e4,12/29/2026 15:00:00,Consumer Confidence,MEDIUM,USD,Release,0.14,Confidence
-2a6ea0f4-3f81-4643-9dda-b5363c234a3d,12/29/2026 15:30:00,52-Week Bill Auction,LOW,USD,Release,0.09,Money and Credit
 77bb9962-9137-4a9e-b0eb-20c745a0c548,12/29/2026 18:00:00,7-Year Note Auction,LOW,USD,Release,0.09,Money and Credit
 4ff084fd-1814-4401-88c5-0def12e0d1a4,12/29/2026 21:30:00,API Weekly Crude Oil Stock,MEDIUM,USD,Release,0.11,Trade and External
 325856e3-fb8e-497b-ad9f-9afc9dbce72b,12/30/2026 12:00:00,MBA Mortgage Applications,LOW,USD,Release,0.09,Money and Credit
 c0e1d088-3a3a-4f51-ae8e-40ac7bf9be65,12/30/2026 13:30:00,Continuing Jobless Claims,HIGH,USD,Release,0.18,Labor Market
-61ada45f-92fc-479c-bec0-6a161ba472f9,12/30/2026 13:30:00,Goods Trade Balance,MEDIUM,USD,Release,0.11,Trade and External
 0a3b2a6a-1eb0-45e7-b9eb-60b697859588,12/30/2026 13:30:00,Initial Jobless Claims,HIGH,USD,Release,0.18,Labor Market
 4385fefc-0eac-4653-b5c0-168033774ab7,12/30/2026 13:30:00,Initial Jobless Claims 4-week average,HIGH,USD,Release,0.18,Labor Market
 80b60a6c-38b9-4479-a336-a8935ce75f3b,12/30/2026 14:45:00,Chicago PMI,MEDIUM,USD,Release,0.14,Confidence
