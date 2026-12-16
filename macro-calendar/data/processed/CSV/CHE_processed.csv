@@ -1,9 +1,9 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-d928b940-d86b-44bc-bca9-34e20a892496,12/16/2026 08:00:00,SECO Economic Forecasts,MEDIUM,CHF,Release,0.14,Confidence
 098003e9-8b28-4e7b-be1c-455d1f489bb4,12/16/2026 14:00:00,SNB Quarterly Bulletin,HIGH,CHF,Release,0.2,Monetary Policy
 755d5f34-0eb6-4e54-8fec-51850925d572,12/17/2026 07:00:00,Exports (MoM),MEDIUM,CHF,Release,0.11,Trade and External
 8c73f1af-dba2-4df7-8601-136c648751e8,12/17/2026 07:00:00,Imports (MoM),MEDIUM,CHF,Release,0.11,Trade and External
 0b3737a0-46e8-4c8f-aa21-8db6896bdf68,12/17/2026 07:00:00,Trade Balance,MEDIUM,CHF,Release,0.11,Trade and External
+d928b940-d86b-44bc-bca9-34e20a892496,12/17/2026 08:00:00,SECO Economic Forecasts,MEDIUM,CHF,Release,0.14,Confidence
 20b42c51-0360-47e3-a2b7-f385e33eaa5b,12/30/2026 08:00:00,KOF Leading Indicator,MEDIUM,CHF,Release,0.14,Confidence
 18d1046c-d5ee-499c-8b73-37d300b4a3ba,12/30/2026 09:00:00,ZEW Survey – Expectations,MEDIUM,CHF,Release,0.14,Confidence
 5d60333d-b543-44cf-b7f7-eab765f8c0a6,01/04/2027 07:30:00,Real Retail Sales (YoY),HIGH,CHF,Release,0.17,Growth

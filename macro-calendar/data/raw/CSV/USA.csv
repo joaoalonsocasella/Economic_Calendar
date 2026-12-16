@@ -101,22 +101,13 @@ c284b768-1462-4025-bb2d-9c2408acc0e4,12/29/2026 15:00:00,Consumer Confidence,MED
 b047c1fc-fba9-4594-a72f-2b0381b1f16c,12/30/2026 15:30:00,EIA Distillate Stocks Change,LOW,USD
 cf674847-fd46-4acb-84d2-f85086648157,12/30/2026 15:30:00,EIA Gasoline Stocks Change,LOW,USD
 26f8ae5c-d889-4d98-9700-b7b0b6738188,12/30/2026 15:30:00,EIA Heating Oil Stocks Change,LOW,USD
-3a229598-1dd9-4d0a-9554-20731c26d9ff,12/30/2026 16:30:00,4-Week Bill Auction,LOW,USD
+ae1dd4fc-da7f-47ac-939d-5b40c342bb9f,12/30/2026 18:00:00,Baker Hughes US Oil Rig Count,LOW,USD
 c0e1d088-3a3a-4f51-ae8e-40ac7bf9be65,12/31/2026 13:30:00,Continuing Jobless Claims,LOW,USD
 0a3b2a6a-1eb0-45e7-b9eb-60b697859588,12/31/2026 13:30:00,Initial Jobless Claims,MEDIUM,USD
 4385fefc-0eac-4653-b5c0-168033774ab7,12/31/2026 13:30:00,Initial Jobless Claims 4-week average,LOW,USD
 e05a1327-3e9e-4beb-862b-fd71e5b569b9,12/31/2026 15:30:00,EIA Natural Gas Storage Change,LOW,USD
-0652c2ec-abdd-4bf3-8a4e-09ee31fb3ccf,01/01/2027 13:30:00,Average Hourly Earnings (MoM),HIGH,USD
-983aad37-8ae4-43cf-a1d3-08640fd76477,01/01/2027 13:30:00,Average Hourly Earnings (YoY),HIGH,USD
+3a229598-1dd9-4d0a-9554-20731c26d9ff,12/31/2026 16:30:00,4-Week Bill Auction,LOW,USD
 17779eea-21c5-474c-a6cf-2cea57f3669d,01/01/2027 13:30:00,Average Weekly Hours,LOW,USD
-8f3add65-ca16-4bd7-a4a4-3fe73e0a7fc6,01/01/2027 13:30:00,Labor Force Participation Rate,MEDIUM,USD
-14cabcee-65bb-4584-89f0-c77bf5452f78,01/01/2027 13:30:00,Nonfarm Payrolls,HIGH,USD
-984c1b4b-3f98-4387-afd2-6c2d58d679ad,01/01/2027 13:30:00,U6 Underemployment Rate,MEDIUM,USD
-b9c4d656-c336-4c49-bd86-088615ad9fc0,01/01/2027 13:30:00,Unemployment Rate,MEDIUM,USD
-ae1dd4fc-da7f-47ac-939d-5b40c342bb9f,01/01/2027 18:00:00,Baker Hughes US Oil Rig Count,LOW,USD
-6be3921d-86b1-4955-ba8c-625553e18927,01/01/2027 20:30:00,CFTC Gold NC Net Positions,LOW,USD
-854c7b75-1598-4ef5-abd3-66c5b28dda31,01/01/2027 20:30:00,CFTC Oil NC Net Positions,LOW,USD
-48d0b1d0-c4cd-478f-b523-20ad99ccc649,01/01/2027 20:30:00,CFTC S&P 500 NC Net Positions,LOW,USD
 d2abfbca-47e6-40a1-9d9d-f3349629b4ed,01/04/2027 14:45:00,S&P Global Manufacturing PMI,LOW,USD
 f2600b0e-099f-4c76-a0cb-dea4c44cdacf,01/04/2027 15:00:00,Construction Spending (MoM),LOW,USD
 32059714-d592-49b8-bd74-eb242994f4ce,01/04/2027 15:00:00,ISM Manufacturing Employment Index,MEDIUM,USD
@@ -125,6 +116,9 @@ aa5d6a14-d213-4ec0-ba62-f26596db3c2d,01/04/2027 15:00:00,ISM Manufacturing New O
 01ee7c7e-2e50-40b8-ba5a-52e00f999f98,01/04/2027 15:00:00,ISM Manufacturing Prices Paid,MEDIUM,USD
 a0b06f4e-0950-4012-9219-5ead757d738b,01/04/2027 16:30:00,3-Month Bill Auction,LOW,USD
 3b7e7f02-f917-4822-8b52-eb6e7db7fd61,01/04/2027 16:30:00,6-Month Bill Auction,LOW,USD
+6be3921d-86b1-4955-ba8c-625553e18927,01/04/2027 20:30:00,CFTC Gold NC Net Positions,LOW,USD
+854c7b75-1598-4ef5-abd3-66c5b28dda31,01/04/2027 20:30:00,CFTC Oil NC Net Positions,LOW,USD
+48d0b1d0-c4cd-478f-b523-20ad99ccc649,01/04/2027 20:30:00,CFTC S&P 500 NC Net Positions,LOW,USD
 6be96a4a-db03-46f5-90a9-e109805be733,01/04/2027 20:30:00,Total Vehicle Sales,LOW,USD
 93ca2172-954a-4f04-9724-c3dd62b1a47e,01/05/2027 13:30:00,Goods and Services Trade Balance,LOW,USD
 1072b0a8-eab9-4fcf-a96f-c86b37abcc91,01/05/2027 13:30:00,Goods Trade Balance,LOW,USD
@@ -155,6 +149,12 @@ de2032bf-888b-4ad4-af3c-80d28b1f2f15,01/07/2027 13:30:00,Initial Jobless Claims 
 7b0eb077-27ef-44cb-91db-e1a45dc88952,01/07/2027 16:30:00,4-Week Bill Auction,LOW,USD
 51560ab0-b98e-455d-b488-45c90377adbc,01/07/2027 18:00:00,30-Year Bond Auction,LOW,USD
 d6959b80-f699-4ead-a8a3-85c6940c6564,01/07/2027 20:00:00,Consumer Credit Change,LOW,USD
+0652c2ec-abdd-4bf3-8a4e-09ee31fb3ccf,01/08/2027 13:30:00,Average Hourly Earnings (MoM),HIGH,USD
+983aad37-8ae4-43cf-a1d3-08640fd76477,01/08/2027 13:30:00,Average Hourly Earnings (YoY),HIGH,USD
+8f3add65-ca16-4bd7-a4a4-3fe73e0a7fc6,01/08/2027 13:30:00,Labor Force Participation Rate,MEDIUM,USD
+14cabcee-65bb-4584-89f0-c77bf5452f78,01/08/2027 13:30:00,Nonfarm Payrolls,HIGH,USD
+984c1b4b-3f98-4387-afd2-6c2d58d679ad,01/08/2027 13:30:00,U6 Underemployment Rate,MEDIUM,USD
+b9c4d656-c336-4c49-bd86-088615ad9fc0,01/08/2027 13:30:00,Unemployment Rate,MEDIUM,USD
 425d30d6-5fd7-4f03-b51c-c35f18f8dbf0,01/08/2027 15:00:00,Michigan Consumer Expectations Index,MEDIUM,USD
 744ee24d-ad3c-4701-86ec-4965b324a3f2,01/08/2027 15:00:00,Michigan Consumer Sentiment Index,HIGH,USD
 bb085c3f-e76c-468c-8e88-1e4512eca9e1,01/08/2027 15:00:00,UoM 1-year Consumer Inflation Expectations,MEDIUM,USD

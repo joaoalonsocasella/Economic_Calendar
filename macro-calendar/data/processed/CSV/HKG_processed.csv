@@ -1,9 +1,59 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
 362d1758-9066-45b3-bca8-65ea0c65704b,12/17/2026 08:30:00,Unemployment rate,HIGH,HKD,Release,0.18,Labor Market
 38ab566a-a6fe-4399-a3e6-9e62466588b1,12/21/2026 08:30:00,Consumer Price Index,MEDIUM,HKD,Release,0.14,Confidence
-11db0c1b-c8aa-41c0-b1be-ed592871a5ff,01/04/2027 08:30:00,Retail Sales,HIGH,HKD,Release,0.17,Growth
+11db0c1b-c8aa-41c0-b1be-ed592871a5ff,01/05/2027 08:30:00,Retail Sales,HIGH,HKD,Release,0.17,Growth
 be3c3fd5-9fe6-4250-affb-8f10a46cfd29,01/06/2027 00:30:00,S&P Global PMI,HIGH,HKD,Release,0.17,Growth
-5257c1f3-9416-433d-8d1a-e3dc4670edc0,01/18/2027 08:30:00,Unemployment rate,HIGH,HKD,Release,0.18,Labor Market
-db286269-40c9-4df4-9a84-67b12af4821f,01/21/2027 08:30:00,Consumer Price Index,MEDIUM,HKD,Release,0.14,Confidence
-1f64e6a5-bef6-4a18-8abc-17807e2104a9,02/26/2027 08:30:00,Gross Domestic Product (QoQ),HIGH,HKD,Release,0.17,Growth
-04bbeb4c-7f46-4041-a937-9a6da3830a36,02/26/2027 08:30:00,Gross Domestic Product (YoY),HIGH,HKD,Release,0.17,Growth
+db286269-40c9-4df4-9a84-67b12af4821f,01/22/2027 08:30:00,Consumer Price Index,MEDIUM,HKD,Release,0.14,Confidence
+5257c1f3-9416-433d-8d1a-e3dc4670edc0,01/22/2027 08:30:00,Unemployment rate,HIGH,HKD,Release,0.18,Labor Market
+ad42f587-348f-4828-8141-e384c1f59534,02/03/2027 00:30:00,S&P Global PMI,HIGH,HKD,Release,0.17,Growth
+2c107166-377c-43ca-80a0-579de68ee8f4,02/04/2027 08:30:00,Retail Sales,HIGH,HKD,Release,0.17,Growth
+5bdba714-1f44-4724-84c3-acc57f57ec3c,02/18/2027 08:30:00,Unemployment rate,HIGH,HKD,Release,0.18,Labor Market
+1f64e6a5-bef6-4a18-8abc-17807e2104a9,02/24/2027 08:30:00,Gross Domestic Product (QoQ),HIGH,HKD,Release,0.17,Growth
+04bbeb4c-7f46-4041-a937-9a6da3830a36,02/24/2027 08:30:00,Gross Domestic Product (YoY),HIGH,HKD,Release,0.17,Growth
+eb3621d6-6448-426f-b85d-4520837bbcda,02/25/2027 08:30:00,Consumer Price Index,MEDIUM,HKD,Release,0.14,Confidence
+bc0ebaff-8d69-4cb6-8105-e6142f58628e,03/03/2027 00:30:00,S&P Global PMI,HIGH,HKD,Release,0.17,Growth
+c3d9570b-e479-4862-9eb2-53c9ca49b685,03/04/2027 08:30:00,Retail Sales,HIGH,HKD,Release,0.17,Growth
+915d2263-eb27-4fc8-b6c4-8c8dfa16bd5f,03/17/2027 08:30:00,Unemployment rate,HIGH,HKD,Release,0.18,Labor Market
+6bf84066-fc45-4f59-858c-41f2650ec4be,03/24/2027 08:30:00,Consumer Price Index,MEDIUM,HKD,Release,0.14,Confidence
+608617e5-6b1c-4e6d-952a-f9521b5a8710,04/01/2027 08:30:00,Retail Sales,HIGH,HKD,Release,0.17,Growth
+a2e0ac6c-08fe-4d36-9243-b2fee5596349,04/06/2027 00:30:00,S&P Global PMI,HIGH,HKD,Release,0.17,Growth
+315619de-a3e1-4972-8920-4eaff91124e9,04/21/2027 08:30:00,Consumer Price Index,MEDIUM,HKD,Release,0.14,Confidence
+7e80950e-7a4a-454e-a232-a2fa2efa25af,04/21/2027 08:30:00,Unemployment rate,HIGH,HKD,Release,0.18,Labor Market
+94740a7c-b0e4-4fb5-853d-1f1679261043,05/05/2027 00:30:00,S&P Global PMI,HIGH,HKD,Release,0.17,Growth
+b0753fcf-4bba-43a8-8bfa-1c8d61faba23,05/05/2027 08:30:00,Retail Sales,HIGH,HKD,Release,0.17,Growth
+6c4e0fc7-91d7-4846-aaa8-926e0925a384,05/14/2027 08:30:00,Gross Domestic Product (QoQ),HIGH,HKD,Release,0.17,Growth
+a57d9a04-ba87-46fd-950f-bba385451e11,05/14/2027 08:30:00,Gross Domestic Product (YoY),HIGH,HKD,Release,0.17,Growth
+8c7bb9c6-0f40-42c2-8939-d39619e2a3e7,05/20/2027 08:30:00,Consumer Price Index,MEDIUM,HKD,Release,0.14,Confidence
+6b3f6741-379a-4b17-8417-4be439f8eccd,05/20/2027 08:30:00,Unemployment rate,HIGH,HKD,Release,0.18,Labor Market
+2dc92a25-1aac-4052-94a7-daee01a5b0d3,06/02/2027 08:30:00,Retail Sales,HIGH,HKD,Release,0.17,Growth
+f766dc69-0de0-413e-ade0-000f4fa509ec,06/03/2027 00:30:00,S&P Global PMI,HIGH,HKD,Release,0.17,Growth
+b4d31da8-6fda-4f6e-9147-52afa93ba2fd,06/17/2027 08:30:00,Unemployment rate,HIGH,HKD,Release,0.18,Labor Market
+969e6756-7255-42a9-a619-c1180f534e61,06/22/2027 08:30:00,Consumer Price Index,MEDIUM,HKD,Release,0.14,Confidence
+5191ab57-69b0-4d1c-89c3-0109be6224c4,07/06/2027 00:30:00,S&P Global PMI,HIGH,HKD,Release,0.17,Growth
+94b54679-6a41-45a9-b964-1f76551325ab,07/06/2027 08:30:00,Retail Sales,HIGH,HKD,Release,0.17,Growth
+b5839a7a-078f-4c08-b4fa-f25773c15177,07/22/2027 08:30:00,Consumer Price Index,MEDIUM,HKD,Release,0.14,Confidence
+c397fd19-ed78-4343-9acd-329c9e816833,07/22/2027 08:30:00,Unemployment rate,HIGH,HKD,Release,0.18,Labor Market
+2e1e6f83-6a18-4110-84e2-cabcd8ce2dd9,08/03/2027 08:30:00,Retail Sales,HIGH,HKD,Release,0.17,Growth
+fb571795-cced-4290-9aa9-c7e884d0f0e7,08/04/2027 00:30:00,S&P Global PMI,HIGH,HKD,Release,0.17,Growth
+cbd59367-b0a9-4e51-9562-50f8a6fc6849,08/13/2027 08:30:00,Gross Domestic Product (QoQ),HIGH,HKD,Release,0.17,Growth
+5bce9b19-b65d-4386-bb37-d3c99ca36616,08/13/2027 08:30:00,Gross Domestic Product (YoY),HIGH,HKD,Release,0.17,Growth
+f88d6af0-5ffd-4466-ae02-36bd7f3741e3,08/20/2027 08:30:00,Consumer Price Index,MEDIUM,HKD,Release,0.14,Confidence
+e768c27f-b598-4cff-bd11-81ed7b8412f3,08/20/2027 08:30:00,Unemployment rate,HIGH,HKD,Release,0.18,Labor Market
+b80e67ab-e579-4f79-9a28-e483fa6d4c6e,09/01/2027 08:30:00,Retail Sales,HIGH,HKD,Release,0.17,Growth
+453ca302-e931-4639-bb97-ee399c3647e6,09/03/2027 00:30:00,S&P Global PMI,HIGH,HKD,Release,0.17,Growth
+b4ee7630-6278-4a6f-b994-142c0da3020d,09/17/2027 08:30:00,Unemployment rate,HIGH,HKD,Release,0.18,Labor Market
+56275c6c-0208-45ba-8d7b-40ed2e203edd,09/22/2027 08:30:00,Consumer Price Index,MEDIUM,HKD,Release,0.14,Confidence
+ce460a3f-2194-49f8-88a1-131ea3b1ec11,10/06/2027 00:30:00,S&P Global PMI,HIGH,HKD,Release,0.17,Growth
+0d58f188-afa4-4ffd-9c9a-8b24f7a1361c,10/06/2027 08:30:00,Retail Sales,HIGH,HKD,Release,0.17,Growth
+8804aafe-8344-4918-bdda-c1cfb05283dd,10/22/2027 08:30:00,Consumer Price Index,MEDIUM,HKD,Release,0.14,Confidence
+78e844ef-7bbf-409e-b642-ba0533f0b3a3,10/22/2027 08:30:00,Unemployment rate,HIGH,HKD,Release,0.18,Labor Market
+8181e717-a7f8-4695-8515-226cc91de8c9,11/03/2027 00:30:00,S&P Global PMI,HIGH,HKD,Release,0.17,Growth
+98e42f61-ff3d-4c1c-a06f-02c32d3ce6b3,11/03/2027 08:30:00,Retail Sales,HIGH,HKD,Release,0.17,Growth
+12ffbda8-a9cf-4825-8c13-494c021417b1,11/12/2027 08:30:00,Gross Domestic Product (QoQ),HIGH,HKD,Release,0.17,Growth
+c85afc78-ed9a-44e7-bd93-57212ea73beb,11/12/2027 08:30:00,Gross Domestic Product (YoY),HIGH,HKD,Release,0.17,Growth
+3801bf00-80d3-44b6-8a69-49fcccfaaf29,11/16/2027 08:30:00,Unemployment rate,HIGH,HKD,Release,0.18,Labor Market
+26272fb5-fdf9-47d7-9434-9b802e48217e,11/23/2027 08:30:00,Consumer Price Index,MEDIUM,HKD,Release,0.14,Confidence
+6da17af2-c14a-4301-b138-e262c3dba0c2,12/02/2027 08:30:00,Retail Sales,HIGH,HKD,Release,0.17,Growth
+a0d8261f-f424-402e-a251-4045f1c30658,12/03/2027 00:30:00,S&P Global PMI,HIGH,HKD,Release,0.17,Growth
+c568ad42-98d3-4281-ae7b-057123161641,12/21/2027 08:30:00,Consumer Price Index,MEDIUM,HKD,Release,0.14,Confidence
+a3f3485d-0d85-4d09-9dd4-9d1b940d65a6,12/21/2027 08:30:00,Unemployment rate,HIGH,HKD,Release,0.18,Labor Market
