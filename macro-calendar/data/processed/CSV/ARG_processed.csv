@@ -1,5 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-656a7e5a-8812-4eb2-9a40-4f3374af02de,12/15/2026 19:00:00,Consumer Price Index (MoM),HIGH,ARS,Release,0.19,Inflation
 e513640c-8464-497f-b3ce-421cc9a72a6d,12/16/2026 19:00:00,Gross Domestic Product (YoY)	,HIGH,ARS,Release,0.17,Growth
 37240dd7-d152-4ebb-9377-cf060115761e,12/18/2026 19:00:00,Trade Balance (MoM),MEDIUM,ARS,Release,0.11,Trade and External
 60f1fc68-ebeb-4ac3-89ac-13f4bb7022d3,12/18/2026 19:00:00,Unemployment Rate (QoQ)	,HIGH,ARS,Release,0.18,Labor Market
@@ -7,30 +6,55 @@ e513640c-8464-497f-b3ce-421cc9a72a6d,12/16/2026 19:00:00,Gross Domestic Product 
 80c68071-c782-4a78-bda8-e7e30e1afd2f,01/08/2027 19:00:00,Industrial Output n.s.a (YoY),HIGH,ARS,Release,0.17,Growth
 a5192dd6-45a0-49e5-96b5-090b09fdd5d2,01/14/2027 19:00:00,Consumer Price Index (MoM),HIGH,ARS,Release,0.19,Inflation
 2ddcdce1-1419-4cc0-ae40-3bd4ab0ec8c4,01/20/2027 19:00:00,Trade Balance (MoM),MEDIUM,ARS,Release,0.11,Trade and External
+d38c64f3-d0c5-4c8a-8924-074560132bdf,02/02/2027 19:00:00,Tax Revenue (MoM),HIGH,ARS,Release,0.19,Inflation
 452115aa-1e1a-4d37-8dca-294fbb27f78d,02/05/2027 19:00:00,Industrial Output n.s.a (YoY),HIGH,ARS,Release,0.17,Growth
 079a45b7-ddc1-4e57-93ce-629c0c473fc4,02/12/2027 19:00:00,Consumer Price Index (MoM),HIGH,ARS,Release,0.19,Inflation
+05206ff3-6ea2-4edf-8179-6c89c98666d8,02/19/2027 19:00:00,Trade Balance (MoM),MEDIUM,ARS,Release,0.11,Trade and External
+8c4bff71-5f42-46c5-980e-2f7b50609237,03/02/2027 19:00:00,Tax Revenue (MoM),HIGH,ARS,Release,0.19,Inflation
 0d5fbf50-a857-49b9-afce-e8f1a1ddb44f,03/09/2027 19:00:00,Industrial Output n.s.a (YoY),HIGH,ARS,Release,0.17,Growth
 bcce30d5-fef7-447d-b821-393da1f7b34e,03/12/2027 19:00:00,Consumer Price Index (MoM),HIGH,ARS,Release,0.19,Inflation
 cd638b1d-1c46-4f99-8d1a-d875f31e54a8,03/18/2027 19:00:00,Gross Domestic Product (YoY)	,HIGH,ARS,Release,0.17,Growth
 6ffd5f6f-72bd-4cd9-a8a6-b8e372c7ae98,03/18/2027 19:00:00,Unemployment Rate (QoQ)	,HIGH,ARS,Release,0.18,Labor Market
+3e1f319a-3c49-4c4e-b64f-a98b71931980,03/19/2027 19:00:00,Trade Balance (MoM),MEDIUM,ARS,Release,0.11,Trade and External
+0cbee3b4-3274-4c79-918f-b9b82b0ddc09,04/02/2027 19:00:00,Tax Revenue (MoM),HIGH,ARS,Release,0.19,Inflation
 2133425c-1e1d-4244-90bc-52352585e955,04/09/2027 19:00:00,Industrial Output n.s.a (YoY),HIGH,ARS,Release,0.17,Growth
 10b511c6-ddbe-416a-9707-2dc4c945f879,04/15/2027 19:00:00,Consumer Price Index (MoM),HIGH,ARS,Release,0.19,Inflation
+fcda9b76-26a7-4674-977f-e2a0536d719c,04/20/2027 19:00:00,Trade Balance (MoM),MEDIUM,ARS,Release,0.11,Trade and External
+3918634f-9301-4833-a0ca-7b02a4cb8c51,05/03/2027 19:00:00,Tax Revenue (MoM),HIGH,ARS,Release,0.19,Inflation
 da281ef2-60f6-409c-8760-59f33029ece4,05/07/2027 19:00:00,Industrial Output n.s.a (YoY),HIGH,ARS,Release,0.17,Growth
 09b60b93-3676-4dd8-963e-2b22559a803c,05/13/2027 19:00:00,Consumer Price Index (MoM),HIGH,ARS,Release,0.19,Inflation
+80cb0f42-c832-48d9-9210-433f01675777,05/19/2027 19:00:00,Trade Balance (MoM),MEDIUM,ARS,Release,0.11,Trade and External
+5df8ffb1-af1a-4213-9e71-ff6b79c44755,06/01/2027 19:00:00,Tax Revenue (MoM),HIGH,ARS,Release,0.19,Inflation
 c3cbd0eb-100d-4635-9d1a-adc4e9f3b29c,06/09/2027 19:00:00,Industrial Output n.s.a (YoY),HIGH,ARS,Release,0.17,Growth
 182a3ae2-4514-4ec8-b118-489fc4da0db1,06/11/2027 19:00:00,Consumer Price Index (MoM),HIGH,ARS,Release,0.19,Inflation
 eafce4eb-2ce1-4401-922a-18adbca180b9,06/22/2027 19:00:00,Gross Domestic Product (YoY)	,HIGH,ARS,Release,0.17,Growth
+d67b0e43-01f4-4e04-9a67-324b2e29982b,06/22/2027 19:00:00,Trade Balance (MoM),MEDIUM,ARS,Release,0.11,Trade and External
+2ff78940-022e-4f77-8695-2ec4e921b576,06/24/2027 19:00:00,Unemployment Rate (QoQ)	,HIGH,ARS,Release,0.18,Labor Market
+2d37c765-6375-4d1b-afbd-ba6cd5963871,07/01/2027 19:00:00,Tax Revenue (MoM),HIGH,ARS,Release,0.19,Inflation
 8e9f054d-caf5-42ea-805d-cea6a50fbb7d,07/08/2027 19:00:00,Industrial Output n.s.a (YoY),HIGH,ARS,Release,0.17,Growth
 5e2d7c78-b988-4df0-a0bf-b5c432f47ac4,07/14/2027 19:00:00,Consumer Price Index (MoM),HIGH,ARS,Release,0.19,Inflation
+efb800ce-e2eb-4b41-8c13-c3fa12072294,07/20/2027 19:00:00,Trade Balance (MoM),MEDIUM,ARS,Release,0.11,Trade and External
+49e5b26e-9937-4c66-b2f0-173cb528501e,08/02/2027 19:00:00,Tax Revenue (MoM),HIGH,ARS,Release,0.19,Inflation
 e31094a1-4e6f-4670-bef7-ae52b73b47e5,08/06/2027 19:00:00,Industrial Output n.s.a (YoY),HIGH,ARS,Release,0.17,Growth
 78a9294d-099b-4b7e-ac10-bd5c70543c5b,08/12/2027 19:00:00,Consumer Price Index (MoM),HIGH,ARS,Release,0.19,Inflation
+a3ed22bd-8618-42b9-aade-59759a5788a3,08/20/2027 19:00:00,Trade Balance (MoM),MEDIUM,ARS,Release,0.11,Trade and External
+65be0880-8634-4812-b0ed-111b85bf31d7,09/01/2027 19:00:00,Tax Revenue (MoM),HIGH,ARS,Release,0.19,Inflation
 55bcec98-e0f8-4cbd-94f8-9e88a1ad98c6,09/09/2027 19:00:00,Industrial Output n.s.a (YoY),HIGH,ARS,Release,0.17,Growth
 242f8296-e8c3-442e-a161-26d4a310d619,09/14/2027 19:00:00,Consumer Price Index (MoM),HIGH,ARS,Release,0.19,Inflation
 059f54c8-8f7c-4c22-b835-30b599b2598f,09/17/2027 19:00:00,Gross Domestic Product (YoY)	,HIGH,ARS,Release,0.17,Growth
+8277bbe0-952f-4c5b-914c-b8a04572c8d6,09/21/2027 19:00:00,Trade Balance (MoM),MEDIUM,ARS,Release,0.11,Trade and External
+09daca96-7631-445a-a2e1-531377fa13b7,09/21/2027 19:00:00,Unemployment Rate (QoQ)	,HIGH,ARS,Release,0.18,Labor Market
+77cdd058-5a03-42dc-be8a-375bc82a5cf6,10/04/2027 19:00:00,Tax Revenue (MoM),HIGH,ARS,Release,0.19,Inflation
 63f8ae01-f836-4db8-ae7f-989bfdbb4dd8,10/08/2027 19:00:00,Industrial Output n.s.a (YoY),HIGH,ARS,Release,0.17,Growth
 126ecad8-1ce8-4ed0-bde3-4f04cf92edb6,10/14/2027 19:00:00,Consumer Price Index (MoM),HIGH,ARS,Release,0.19,Inflation
+4f681199-6b7f-499e-a3cb-89c303917ae6,10/20/2027 19:00:00,Trade Balance (MoM),MEDIUM,ARS,Release,0.11,Trade and External
+abb5f358-5431-4adc-90e3-2b1474896768,11/01/2027 19:00:00,Tax Revenue (MoM),HIGH,ARS,Release,0.19,Inflation
 2be31c00-78df-4df1-9adc-9f6e33d4c1af,11/09/2027 19:00:00,Industrial Output n.s.a (YoY),HIGH,ARS,Release,0.17,Growth
 8600fea3-173f-4834-a7c7-0781db02f5fa,11/12/2027 19:00:00,Consumer Price Index (MoM),HIGH,ARS,Release,0.19,Inflation
+e5032bcb-890d-4dc0-a218-4fd4c9e46dc9,11/19/2027 19:00:00,Trade Balance (MoM),MEDIUM,ARS,Release,0.11,Trade and External
+a5de146b-03c5-4b16-ba7b-dd686d81959c,12/01/2027 19:00:00,Tax Revenue (MoM),HIGH,ARS,Release,0.19,Inflation
 586ba83f-301f-4e5f-8a17-267edc999ebf,12/09/2027 19:00:00,Industrial Output n.s.a (YoY),HIGH,ARS,Release,0.17,Growth
 3e3c45a7-68d4-4dd7-a41b-f44d5ac9f260,12/14/2027 19:00:00,Consumer Price Index (MoM),HIGH,ARS,Release,0.19,Inflation
 52114583-a8ab-48d0-ace1-7ef34b8c736b,12/17/2027 19:00:00,Gross Domestic Product (YoY)	,HIGH,ARS,Release,0.17,Growth
+cf36ba70-dd79-416e-9c93-7af5d919c666,12/20/2027 19:00:00,Trade Balance (MoM),MEDIUM,ARS,Release,0.11,Trade and External
+cdc9a823-1153-4861-a11c-f3835e0de81e,12/20/2027 19:00:00,Unemployment Rate (QoQ)	,HIGH,ARS,Release,0.18,Labor Market

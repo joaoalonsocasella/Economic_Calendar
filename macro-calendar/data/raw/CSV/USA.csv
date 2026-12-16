@@ -1,17 +1,4 @@
 Id,Start,Name,Impact,Currency
-016395d3-8ca7-4182-a3bd-0148746c5cff,12/15/2026 12:00:00,Fed's Bowman speech,MEDIUM,USD
-8cdeffac-cfe9-4d4c-a958-a041004550b3,12/15/2026 13:15:00,ADP Employment Change 4-week average,MEDIUM,USD
-1c737205-ac27-4e88-8e49-dced43ae357f,12/15/2026 13:30:00,NY Empire State Manufacturing Index,MEDIUM,USD
-65d715f5-b083-44da-a84f-1609380e9a14,12/15/2026 13:30:00,Producer Price Index (MoM),MEDIUM,USD
-f0443842-f093-432b-9d0e-1096859e3d4e,12/15/2026 13:30:00,Producer Price Index (YoY),MEDIUM,USD
-9b5e3fa3-76a8-4228-8b58-d1ec4ae353b7,12/15/2026 13:30:00,Producer Price Index ex Food & Energy (MoM),MEDIUM,USD
-905878e9-2ccd-4c4a-9c76-f2d64513763b,12/15/2026 13:30:00,Producer Price Index ex Food & Energy (YoY),HIGH,USD
-aa7be3a8-241c-4d12-a417-5b4c4e3b29d9,12/15/2026 13:55:00,Redbook Index (YoY),LOW,USD
-9740cbcf-012b-42a3-af9e-12d0b4dfc4c6,12/15/2026 15:00:00,Fed's Bowman speech,MEDIUM,USD
-22619662-f304-46e6-b089-8482b804a832,12/15/2026 18:15:00,Fed's Williams speech,MEDIUM,USD
-7ecc75cb-fc44-47e8-b801-44da972c590e,12/15/2026 21:00:00,Net Long-Term TIC Flows,LOW,USD
-fa1df148-e88b-465b-a061-16a3ae6dbc63,12/15/2026 21:00:00,Total Net TIC Flows,LOW,USD
-8611976b-ade8-4249-97e0-adb50190cb15,12/15/2026 21:30:00,API Weekly Crude Oil Stock,LOW,USD
 d662480b-72d0-496c-888a-0e77f6cb7f07,12/16/2026 12:00:00,MBA Mortgage Applications,LOW,USD
 26b4dab6-2265-454e-8657-ad70efa01fc2,12/16/2026 13:30:00,Retail Sales (MoM),HIGH,USD
 956ec349-c843-4a57-87bd-2916260c10b1,12/16/2026 13:30:00,Retail Sales (YoY),LOW,USD
@@ -109,15 +96,15 @@ c284b768-1462-4025-bb2d-9c2408acc0e4,12/29/2026 15:00:00,Consumer Confidence,MED
 77bb9962-9137-4a9e-b0eb-20c745a0c548,12/29/2026 18:00:00,7-Year Note Auction,LOW,USD
 4ff084fd-1814-4401-88c5-0def12e0d1a4,12/29/2026 21:30:00,API Weekly Crude Oil Stock,LOW,USD
 325856e3-fb8e-497b-ad9f-9afc9dbce72b,12/30/2026 12:00:00,MBA Mortgage Applications,LOW,USD
-c0e1d088-3a3a-4f51-ae8e-40ac7bf9be65,12/30/2026 13:30:00,Continuing Jobless Claims,LOW,USD
-0a3b2a6a-1eb0-45e7-b9eb-60b697859588,12/30/2026 13:30:00,Initial Jobless Claims,MEDIUM,USD
-4385fefc-0eac-4653-b5c0-168033774ab7,12/30/2026 13:30:00,Initial Jobless Claims 4-week average,LOW,USD
 80b60a6c-38b9-4479-a336-a8935ce75f3b,12/30/2026 14:45:00,Chicago PMI,MEDIUM,USD
 3e5fe1b4-c1d6-4b28-bc48-1dafa309b994,12/30/2026 15:30:00,EIA Crude Oil Stocks Change,LOW,USD
 b047c1fc-fba9-4594-a72f-2b0381b1f16c,12/30/2026 15:30:00,EIA Distillate Stocks Change,LOW,USD
 cf674847-fd46-4acb-84d2-f85086648157,12/30/2026 15:30:00,EIA Gasoline Stocks Change,LOW,USD
 26f8ae5c-d889-4d98-9700-b7b0b6738188,12/30/2026 15:30:00,EIA Heating Oil Stocks Change,LOW,USD
 3a229598-1dd9-4d0a-9554-20731c26d9ff,12/30/2026 16:30:00,4-Week Bill Auction,LOW,USD
+c0e1d088-3a3a-4f51-ae8e-40ac7bf9be65,12/31/2026 13:30:00,Continuing Jobless Claims,LOW,USD
+0a3b2a6a-1eb0-45e7-b9eb-60b697859588,12/31/2026 13:30:00,Initial Jobless Claims,MEDIUM,USD
+4385fefc-0eac-4653-b5c0-168033774ab7,12/31/2026 13:30:00,Initial Jobless Claims 4-week average,LOW,USD
 e05a1327-3e9e-4beb-862b-fd71e5b569b9,12/31/2026 15:30:00,EIA Natural Gas Storage Change,LOW,USD
 0652c2ec-abdd-4bf3-8a4e-09ee31fb3ccf,01/01/2027 13:30:00,Average Hourly Earnings (MoM),HIGH,USD
 983aad37-8ae4-43cf-a1d3-08640fd76477,01/01/2027 13:30:00,Average Hourly Earnings (YoY),HIGH,USD

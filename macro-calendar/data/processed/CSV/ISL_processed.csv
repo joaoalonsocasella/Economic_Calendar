@@ -1,7 +1,40 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
 d92384af-44da-4f9f-aa93-a046efefdb0c,12/22/2026 09:00:00,Consumer Price Index (MoM),HIGH,ISK,Release,0.19,Inflation
 bff02e05-3f75-4c0f-8b6b-dda4459fbd90,12/22/2026 09:00:00,Consumer Price Index (YoY),HIGH,ISK,Release,0.19,Inflation
-c9ca35f2-2ea2-4dfc-a805-4aca96db027f,01/29/2027 09:00:00,Consumer Price Index (MoM),HIGH,ISK,Release,0.19,Inflation
-f975e095-1e0e-4cf8-967b-32067692dfb9,01/29/2027 09:00:00,Consumer Price Index (YoY),HIGH,ISK,Release,0.19,Inflation
-6e8444cf-71f4-4a1b-a2c9-f446b82ac0b5,03/02/2027 09:00:00,Gross Domestic Product (QoQ),HIGH,ISK,Release,0.17,Growth
-79ef63f7-43e2-4114-a11b-765c797c6ee6,03/02/2027 09:00:00,Gross Domestic Product (YoY),HIGH,ISK,Release,0.17,Growth
+c9ca35f2-2ea2-4dfc-a805-4aca96db027f,01/28/2027 09:00:00,Consumer Price Index (MoM),HIGH,ISK,Release,0.19,Inflation
+f975e095-1e0e-4cf8-967b-32067692dfb9,01/28/2027 09:00:00,Consumer Price Index (YoY),HIGH,ISK,Release,0.19,Inflation
+53dbe32d-b57c-415d-9673-ac703cd55ead,02/03/2027 08:30:00,CBI Interest Rate Decision,HIGH,ISK,Release,0.2,Monetary Policy
+5dfb3445-36f2-4b39-b981-861b7e977716,02/25/2027 09:00:00,Consumer Price Index (MoM),HIGH,ISK,Release,0.19,Inflation
+298054f8-c620-418d-ac8e-f7095cb2989a,02/25/2027 09:00:00,Consumer Price Index (YoY),HIGH,ISK,Release,0.19,Inflation
+6e8444cf-71f4-4a1b-a2c9-f446b82ac0b5,02/26/2027 09:00:00,Gross Domestic Product (QoQ),HIGH,ISK,Release,0.17,Growth
+79ef63f7-43e2-4114-a11b-765c797c6ee6,02/26/2027 09:00:00,Gross Domestic Product (YoY),HIGH,ISK,Release,0.17,Growth
+4ef9e548-4c64-466c-b2ce-bbcd11f34114,03/17/2027 08:30:00,CBI Interest Rate Decision,HIGH,ISK,Release,0.2,Monetary Policy
+0b7e7866-1ac2-49f8-876c-fe97b39e54b0,03/24/2027 09:00:00,Consumer Price Index (MoM),HIGH,ISK,Release,0.19,Inflation
+99812b0c-019f-43e9-8dab-cfda74dfbabb,03/24/2027 09:00:00,Consumer Price Index (YoY),HIGH,ISK,Release,0.19,Inflation
+ee322f47-d867-4267-a8f9-4494de3ddf4c,04/29/2027 09:00:00,Consumer Price Index (MoM),HIGH,ISK,Release,0.19,Inflation
+5eaadb30-25e9-4e01-9037-f3103b9d8ace,04/29/2027 09:00:00,Consumer Price Index (YoY),HIGH,ISK,Release,0.19,Inflation
+418efad3-ee24-4f93-80ce-321ef7bb6157,05/19/2027 08:30:00,CBI Interest Rate Decision,HIGH,ISK,Release,0.2,Monetary Policy
+1168cdb6-a98f-428f-9d6c-6739c601143d,05/28/2027 09:00:00,Consumer Price Index (MoM),HIGH,ISK,Release,0.19,Inflation
+ea4eac77-2415-4916-a24f-dd2cb6f2b01f,05/28/2027 09:00:00,Consumer Price Index (YoY),HIGH,ISK,Release,0.19,Inflation
+beb3e9f0-95a3-443c-abed-9430ecb1a25f,05/31/2027 09:00:00,Gross Domestic Product (QoQ),HIGH,ISK,Release,0.17,Growth
+c3816fcd-44e4-4013-95ef-98aef91b1f9e,05/31/2027 09:00:00,Gross Domestic Product (YoY),HIGH,ISK,Release,0.17,Growth
+8cf62f46-ded2-4392-be41-11110f6096ec,06/29/2027 09:00:00,Consumer Price Index (MoM),HIGH,ISK,Release,0.19,Inflation
+235285ed-1729-4c1a-9ed8-c5ab497b9d46,06/29/2027 09:00:00,Consumer Price Index (YoY),HIGH,ISK,Release,0.19,Inflation
+2963d104-5140-4fb6-b766-ddcb8316eab1,07/22/2027 09:00:00,Consumer Price Index (MoM),HIGH,ISK,Release,0.19,Inflation
+70e9bdbc-d748-4252-9570-88fdcb2be966,07/22/2027 09:00:00,Consumer Price Index (YoY),HIGH,ISK,Release,0.19,Inflation
+4fb9f85e-a9c8-4974-8f37-9f7b2a3bcb97,08/18/2027 08:30:00,CBI Interest Rate Decision,HIGH,ISK,Release,0.2,Monetary Policy
+a1529e1f-1366-4441-9a54-626bd8b9d225,08/30/2027 09:00:00,Consumer Price Index (MoM),HIGH,ISK,Release,0.19,Inflation
+09903a0c-126d-4564-ab1d-c71910cfa84e,08/30/2027 09:00:00,Consumer Price Index (YoY),HIGH,ISK,Release,0.19,Inflation
+a8f8cf98-f4aa-4437-acb0-9fd0d890999b,08/31/2027 09:00:00,Gross Domestic Product (QoQ),HIGH,ISK,Release,0.17,Growth
+d956ec08-6e15-47d2-8318-e157e11fc3bb,08/31/2027 09:00:00,Gross Domestic Product (YoY),HIGH,ISK,Release,0.17,Growth
+f6743c83-860c-412e-bd1f-18c845a9356e,09/29/2027 09:00:00,Consumer Price Index (MoM),HIGH,ISK,Release,0.19,Inflation
+8e9b7b04-34c6-4c4a-9aa7-e6c91c7b605a,09/29/2027 09:00:00,Consumer Price Index (YoY),HIGH,ISK,Release,0.19,Inflation
+ca2788df-41c2-4fba-b0a0-03e7f0a2acee,10/28/2027 09:00:00,Consumer Price Index (MoM),HIGH,ISK,Release,0.19,Inflation
+e5d373bf-b07c-4aa6-b439-e315351fe4c9,10/28/2027 09:00:00,Consumer Price Index (YoY),HIGH,ISK,Release,0.19,Inflation
+446a9aa3-2191-43a1-854a-93c97a43f88f,11/17/2027 08:30:00,CBI Interest Rate Decision,HIGH,ISK,Release,0.2,Monetary Policy
+76efe673-ab91-4443-bf22-da42b2c018ad,11/26/2027 09:00:00,Consumer Price Index (MoM),HIGH,ISK,Release,0.19,Inflation
+7cba975e-8494-4ea2-a522-212b9e008378,11/26/2027 09:00:00,Consumer Price Index (YoY),HIGH,ISK,Release,0.19,Inflation
+e846699a-cb67-4f75-b822-46b1575b6ecc,11/30/2027 09:00:00,Gross Domestic Product (QoQ),HIGH,ISK,Release,0.17,Growth
+e2b34fa9-61c3-491f-8f24-f13921e9e637,11/30/2027 09:00:00,Gross Domestic Product (YoY),HIGH,ISK,Release,0.17,Growth
+919502a3-52f4-40ba-b95f-a3f8637e6906,12/22/2027 09:00:00,Consumer Price Index (MoM),HIGH,ISK,Release,0.19,Inflation
+b22ffae6-a60c-4bcf-b999-3616fabc335f,12/22/2027 09:00:00,Consumer Price Index (YoY),HIGH,ISK,Release,0.19,Inflation

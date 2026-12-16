@@ -1,8 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-45bf66bb-45dd-4fcc-8f2f-5d10fcb08be2,12/15/2026 00:00:00,G20 Meeting,HIGH,EUR,Speech,0.552,Monetary Policy
-3874bc47-a202-48f1-b2e9-d5aaf5143036,12/15/2026 10:00:00,Industrial Production s.a. (MoM),HIGH,EUR,Release,0.722,Growth
-4ba52647-b91d-4b3a-af2c-caf18aa6959f,12/15/2026 10:00:00,Industrial Production w.d.a. (YoY),HIGH,EUR,Release,0.722,Growth
-0a9fd689-bb3e-4e85-8b51-96060e060656,12/15/2026 10:00:00,ZEW Survey – Economic Sentiment,HIGH,EUR,Release,0.595,Confidence
 f6ea5993-ec34-40d3-b699-9452daf6a1b9,12/16/2026 00:00:00,European Council Meeting,HIGH,EUR,Speech,0.552,Monetary Policy
 64b3e76c-5f82-4f31-92b3-3226c2330628,12/16/2026 09:00:00,HCOB Composite PMI,HIGH,EUR,Release,0.722,Growth
 0f8187a3-d55d-4866-969e-5cd97d513338,12/16/2026 09:00:00,HCOB Manufacturing PMI,HIGH,EUR,Release,0.722,Growth
