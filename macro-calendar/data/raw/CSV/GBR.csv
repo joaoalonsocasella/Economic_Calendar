@@ -1,19 +1,4 @@
 Id,Start,Name,Impact,Currency
-ea09176b-6459-4717-a6f7-e3370c679035,12/16/2026 07:00:00,Consumer Price Index (MoM),HIGH,GBP
-9b076319-97f9-4107-af92-5d8eeec6efcc,12/16/2026 07:00:00,Consumer Price Index (YoY),HIGH,GBP
-0cdc168e-5e6c-4f6a-bdd7-3202d638da38,12/16/2026 07:00:00,Core Consumer Price Index (YoY),HIGH,GBP
-d03c23e3-9812-47ed-b5b7-7e3cea4e01bf,12/16/2026 07:00:00,PPI Core Output (MoM) n.s.a,MEDIUM,GBP
-f9fa3b0f-7292-4fec-8e00-0615ec078dab,12/16/2026 07:00:00,"PPI Core Output (YoY) n.s.a ",MEDIUM,GBP
-8fff9951-2451-4618-8c40-608f83c3b7c3,12/16/2026 07:00:00,Producer Price Index - Input (MoM) n.s.a,LOW,GBP
-8d9598ef-7530-4889-bbcb-f5079087bee4,12/16/2026 07:00:00,Producer Price Index - Input (YoY) n.s.a,LOW,GBP
-af6e4ab4-b346-4bb4-8e1c-ed14b6d88a62,12/16/2026 07:00:00,Producer Price Index - Output (MoM) n.s.a,MEDIUM,GBP
-8c8dd2f4-1c44-4677-9a58-e50e8253c7d7,12/16/2026 07:00:00,Producer Price Index - Output (YoY) n.s.a,LOW,GBP
-5506b73a-b3a8-45bf-8b7d-c56a9a85b67f,12/16/2026 07:00:00,Retail Price Index (MoM),MEDIUM,GBP
-2d3422db-4437-46ed-87dd-89f563f39dba,12/16/2026 07:00:00,Retail Price Index (YoY),MEDIUM,GBP
-d8e8d4e2-ee3c-4354-8534-988f7db6602f,12/16/2026 09:30:00,DCLG House Price Index (YoY),LOW,GBP
-c1fad5b6-2c60-42c6-81b6-225356d50b58,12/16/2026 09:30:00,S&P Global Composite PMI,HIGH,GBP
-a0116d5c-b86f-4110-ae86-af5216e42d06,12/16/2026 09:30:00,S&P Global Manufacturing PMI,HIGH,GBP
-d4e6adc8-b86e-4eb8-9596-b4ee5740b156,12/16/2026 09:30:00,S&P Global Services PMI,HIGH,GBP
 20d0bbdf-40b5-4270-8165-32d9e389fe99,12/17/2026 12:00:00,BoE Interest Rate Decision,HIGH,GBP
 45fd5630-ed13-406b-8dba-b8b189d39470,12/17/2026 12:00:00,BoE Minutes,HIGH,GBP
 88d683db-2eff-4800-8909-cec520543c0c,12/17/2026 12:00:00,BoE Monetary Policy Summary,HIGH,GBP

@@ -1,6 +1,5 @@
 Id,Start,Name,Impact,Currency
-75294d23-64d2-474e-8c0f-80e0ceffdbc4,12/16/2026 11:00:00,Gross Domestic Product (QoQ),LOW,ILS
-4710a20f-79ba-45cc-a6d2-be76289e6ab2,12/17/2026 11:00:00,M1 Money Supply (YoY),LOW,ILS
+4710a20f-79ba-45cc-a6d2-be76289e6ab2,12/18/2026 11:00:00,M1 Money Supply (YoY),LOW,ILS
 0f78f7d7-15f8-43ed-8576-f6b6f054743e,12/27/2026 11:00:00,Industrial Production (MoM),LOW,ILS
 96a3bc65-9d69-408f-9be0-08f1e0899f61,01/04/2027 14:00:00,BoI Interest Rate Decision,LOW,ILS
 f24c7a27-184f-431c-a2d6-dedf64e0e461,01/07/2027 11:00:00,FX Reserves,LOW,ILS
@@ -13,3 +12,21 @@ ae70fae0-0df5-4e66-acba-c2be17a6ddd4,01/15/2027 16:30:00,Consumer Price Index (M
 7e8fef43-24da-4508-a262-ea11ef7177d4,01/15/2027 16:30:00,Consumer Price Index (YoY),LOW,ILS
 c04f1281-046a-4c6e-9816-d85fd63024f0,01/17/2027 11:00:00,Gross Domestic Product (QoQ),LOW,ILS
 c11e7f00-7a0d-491a-8003-f838ee8b2a17,01/21/2027 11:00:00,Industrial Production (MoM),LOW,ILS
+eef4413f-e314-41c8-a601-d0cd1fe985d7,02/11/2027 11:00:00,Budget Balance - ILS,NONE,ILS
+a7e63eb8-0803-4e7d-b4f0-3075f2af9324,02/22/2027 14:00:00,BoI Interest Rate Decision,LOW,ILS
+f035e500-8f97-4420-86e1-d86de6ad2671,03/10/2027 11:00:00,Budget Balance - ILS,NONE,ILS
+6e75a3cf-9023-4749-a658-ef8e7e417a83,04/05/2027 13:00:00,BoI Interest Rate Decision,LOW,ILS
+70e40e7d-a055-4099-8c7c-61b72a07a2c9,04/08/2027 10:00:00,Budget Balance - ILS,NONE,ILS
+2577bf3a-ed41-44c5-aa29-4e62541b8232,05/10/2027 10:00:00,Budget Balance - ILS,NONE,ILS
+6e05ad63-a3ca-461e-be0d-eeb1bc75d0c1,05/24/2027 13:00:00,BoI Interest Rate Decision,LOW,ILS
+4546cb4b-7c55-4fe8-8926-646d1feb4b32,06/08/2027 10:00:00,Budget Balance - ILS,NONE,ILS
+52fd0b83-2df9-45f2-8c0e-931d7b9e32e0,07/05/2027 13:00:00,BoI Interest Rate Decision,LOW,ILS
+239ec558-2813-4987-b293-c38daa7488d8,07/08/2027 10:00:00,Budget Balance - ILS,NONE,ILS
+c17ceab6-50c1-4f55-9df3-263a73b6ac68,08/10/2027 10:00:00,Budget Balance - ILS,NONE,ILS
+221be4ac-71e0-49c6-98bf-5bc0a5e73618,08/18/2027 13:00:00,BoI Interest Rate Decision,LOW,ILS
+1798c1d4-8201-410d-9adb-2f568a6acc1a,09/09/2027 10:00:00,Budget Balance - ILS,NONE,ILS
+a5a7fe6a-99ea-4743-adfd-b802228a30c3,09/27/2027 13:00:00,BoI Interest Rate Decision,LOW,ILS
+debf7ff6-8f4a-4442-879d-242c549d4822,10/08/2027 10:00:00,Budget Balance - ILS,NONE,ILS
+b22ebf0f-56fa-4353-bd4c-51ebd6bdc03e,11/10/2027 11:00:00,Budget Balance - ILS,NONE,ILS
+9762644a-2963-49ee-8bd6-179a02012f73,11/22/2027 14:00:00,BoI Interest Rate Decision,LOW,ILS
+5d090728-e1ee-4583-84cd-c58ed7c8a1a3,12/09/2027 11:00:00,Budget Balance - ILS,NONE,ILS
