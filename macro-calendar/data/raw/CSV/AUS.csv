@@ -1,13 +1,7 @@
 Id,Start,Name,Impact,Currency
-36b639e7-0f6a-469e-9ec2-09e93c390ecf,12/17/2026 00:00:00,Consumer Inflation Expectations,MEDIUM,AUD
-0e0a2a16-b43b-40a6-82e2-389e30491a64,12/17/2026 00:30:00,Employment Change s.a.,HIGH,AUD
-a1f81f60-2bfa-47ee-bdba-d36d03c9ee26,12/17/2026 00:30:00,Full-Time Employment,MEDIUM,AUD
-8933a4be-8c3d-436a-8aa2-e0d2de7f3bb5,12/17/2026 00:30:00,Part-Time Employment,MEDIUM,AUD
-6473702d-d302-43e9-a64e-d4eeeae1b81d,12/17/2026 00:30:00,Participation Rate,MEDIUM,AUD
-6bf86238-07b2-478b-91f8-5d932463a20d,12/17/2026 00:30:00,Unemployment Rate s.a.,HIGH,AUD
-b828bd46-3522-44fa-8474-293fb36745f4,12/18/2026 00:30:00,Private Sector Credit (MoM),LOW,AUD
-fb1fe895-556c-4308-a36a-a179e9348eaf,12/18/2026 00:30:00,Private Sector Credit (YoY),LOW,AUD
 b4c713ef-7d91-4778-81c2-025df72f8035,12/18/2026 20:30:00,CFTC AUD NC Net Positions,LOW,AUD
+b828bd46-3522-44fa-8474-293fb36745f4,12/21/2026 00:30:00,Private Sector Credit (MoM),LOW,AUD
+fb1fe895-556c-4308-a36a-a179e9348eaf,12/21/2026 00:30:00,Private Sector Credit (YoY),LOW,AUD
 9c60847c-41ae-4f9f-8160-04ee3d7a4ea8,12/22/2026 00:30:00,RBA Meeting Minutes,HIGH,AUD
 f7172829-8b51-4a7d-9300-fbcc8c30c5cf,12/28/2026 20:30:00,CFTC AUD NC Net Positions,LOW,AUD
 1790c4db-9df8-4ec8-b816-63602e9d5639,01/03/2027 22:00:00,S&P Global Manufacturing PMI,LOW,AUD

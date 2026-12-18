@@ -1,9 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-d4ac89a3-fd9b-437e-9774-f13cf79a8d87,12/17/2026 21:45:00,Exports,MEDIUM,NZD,Release,0.11,Trade and External
-d94e9750-d132-413e-95e6-7c752524f981,12/17/2026 21:45:00,Food Price Index (MoM),HIGH,NZD,Release,0.19,Inflation
-80a16e8d-0749-48e8-a177-e66e17899137,12/17/2026 21:45:00,Imports,MEDIUM,NZD,Release,0.11,Trade and External
-2a4d2b34-70fc-48e8-ab8a-461ab4372a3c,12/17/2026 21:45:00,Trade Balance NZD (MoM),MEDIUM,NZD,Release,0.11,Trade and External
-55027b05-0e8a-4e31-a486-2091dd648f4d,12/17/2026 21:45:00,Trade Balance NZD (YoY),MEDIUM,NZD,Release,0.11,Trade and External
 9dc34985-bf44-406b-9233-10815326bcc9,12/18/2026 00:00:00,ANZ Activity Outlook,MEDIUM,NZD,Release,0.14,Confidence
 bc6b4dfa-e0b5-4940-bdfb-b131c7cdab50,12/18/2026 00:00:00,ANZ Business Confidence,MEDIUM,NZD,Release,0.14,Confidence
 a940a827-71dc-4b52-9436-12f280d58b41,12/21/2026 02:00:00,Credit Card Spending (YoY),HIGH,NZD,Release,0.17,Growth

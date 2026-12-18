@@ -1,8 +1,6 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-d3b39209-c197-445d-8056-c4f5fa7b1af6,12/17/2026 09:30:00,Producer Price Index (MoM),HIGH,ZAR,Release,0.19,Inflation
-397a1fed-ba91-4161-b5c3-21548d9663a0,12/17/2026 09:30:00,Producer Price Index (YoY),HIGH,ZAR,Release,0.19,Inflation
-f88a0700-82c3-4a08-90cf-6802e955b7b3,12/18/2026 09:30:00,Business Confidence Index,MEDIUM,ZAR,Release,0.14,Confidence
-801cb341-dbf5-4ea0-bfa8-4ec244a972a6,12/18/2026 09:30:05,Business Confidence Index,MEDIUM,ZAR,Release,0.14,Confidence
+f88a0700-82c3-4a08-90cf-6802e955b7b3,12/21/2026 09:30:00,Business Confidence Index,MEDIUM,ZAR,Release,0.14,Confidence
+801cb341-dbf5-4ea0-bfa8-4ec244a972a6,12/21/2026 09:30:05,Business Confidence Index,MEDIUM,ZAR,Release,0.14,Confidence
 e19942b8-a457-4ead-a1a1-ca374724f420,12/31/2026 06:00:00,M3 Money Supply (YoY),HIGH,ZAR,Release,0.19,Inflation
 366fc3d7-2174-4cf6-a3e5-c68ef68cd977,12/31/2026 06:00:00,Private Sector Credit,LOW,ZAR,Release,0.09,Money and Credit
 290061ba-5dde-4f78-983c-a1820fbab796,12/31/2026 12:00:00,Trade Balance (in Rands),MEDIUM,ZAR,Release,0.11,Trade and External
@@ -145,8 +143,8 @@ a5f097ae-4ad8-4022-b47a-1132262560d0,09/30/2027 12:00:00,Trade Balance (in Rands
 d34777b2-6afb-4b94-852a-1079a20faf07,10/11/2027 06:00:00,Gross $Gold & Forex Reserve ,HIGH,ZAR,Release,0.2,Monetary Policy
 3087eade-4ff0-4cd8-bca0-8cc65c4faa29,10/11/2027 06:00:00,Manufacturing Production Index (YoY),HIGH,ZAR,Release,0.17,Growth
 d3359e42-70b3-4fd2-87ed-42dfcdd0b50a,10/11/2027 06:00:00,Net $Gold & Forex Reserve,LOW,ZAR,Release,0.09,Money and Credit
-ddbd77d6-450f-4e54-a89c-edf8cebf6e42,10/13/2027 09:30:00,Business Confidence Index,MEDIUM,ZAR,Release,0.14,Confidence
 41122323-6144-4e59-b60c-e8d75f9b83a7,10/13/2027 09:30:00,Business Confidence Index,MEDIUM,ZAR,Release,0.14,Confidence
+ddbd77d6-450f-4e54-a89c-edf8cebf6e42,10/13/2027 09:30:00,Business Confidence Index,MEDIUM,ZAR,Release,0.14,Confidence
 8386f9b6-353e-4430-8d23-9ce2e99c1c55,10/20/2027 08:00:00,Consumer Price Index (MoM),HIGH,ZAR,Release,0.19,Inflation
 5c806907-5a3d-45c0-9e62-927623ac0316,10/20/2027 08:00:00,Consumer Price Index (YoY),HIGH,ZAR,Release,0.19,Inflation
 251dbf7b-4af8-4fbd-a483-d06224adb6e3,10/20/2027 11:00:00,Retail Sales (YoY),HIGH,ZAR,Release,0.17,Growth

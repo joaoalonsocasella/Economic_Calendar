@@ -1,24 +1,6 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-f6563a62-8d62-45f9-8c72-7d5282a5d9d9,12/17/2026 12:42:49,Fed's Hammack speech,MEDIUM,USD,Speech,0.13,Monetary Policy
-077fbe51-1e33-43f1-b49d-efe6a01ac39b,12/17/2026 13:30:00,Building Permits (MoM),LOW,USD,Release,0.07,Housing
-79d50e1c-3cc8-4b4b-a924-9aec40c1b157,12/17/2026 13:30:00,Building Permits Change,LOW,USD,Release,0.07,Housing
-e1e45b42-d0f3-461f-b367-7cf7a8f7a907,12/17/2026 13:30:00,Continuing Jobless Claims,HIGH,USD,Release,0.18,Labor Market
-eae75e8a-4895-406b-8137-024f2425cf7a,12/17/2026 13:30:00,Export Price Index (MoM),MEDIUM,USD,Release,0.11,Trade and External
-a1e2e30d-3481-408b-888e-6acdc78766c7,12/17/2026 13:30:00,Export Price Index (YoY),MEDIUM,USD,Release,0.11,Trade and External
-935aa3f2-c02f-4977-80df-3dc185789928,12/17/2026 13:30:00,Housing Starts (MoM),LOW,USD,Release,0.07,Housing
-76bd5999-bc29-405e-9588-79cdf4977541,12/17/2026 13:30:00,Housing Starts Change,LOW,USD,Release,0.07,Housing
-b76e69fe-fb8f-42d5-87d8-63415329b93e,12/17/2026 13:30:00,Import Price Index (MoM),MEDIUM,USD,Release,0.11,Trade and External
-480d2ba9-3bed-42b7-bfab-18eb899f40da,12/17/2026 13:30:00,Import Price Index (YoY),MEDIUM,USD,Release,0.11,Trade and External
-84a101d5-6597-4df1-a851-6ece0c4eae8c,12/17/2026 13:30:00,Initial Jobless Claims,HIGH,USD,Release,0.18,Labor Market
-90ba0f0b-8a84-4770-8bf9-9400f15fcebe,12/17/2026 13:30:00,Initial Jobless Claims 4-week average,HIGH,USD,Release,0.18,Labor Market
-036fcf7b-18a1-4d9f-a151-d8886a2fc487,12/17/2026 13:30:00,Philadelphia Fed Manufacturing Survey,HIGH,USD,Release,0.17,Growth
-b2f6068f-7f31-4b4d-b7c6-adfeb4366fa6,12/17/2026 13:45:00,Fed's Goolsbee speech,MEDIUM,USD,Speech,0.13,Monetary Policy
-cad6bab8-4287-4bc8-9961-a73192dad595,12/17/2026 15:00:00,Pending Home Sales (MoM),LOW,USD,Release,0.07,Housing
-dbb23a93-4be4-4cfd-af72-d6aba089a082,12/17/2026 15:00:00,Pending Home Sales (YoY),LOW,USD,Release,0.07,Housing
-009c6672-a398-4d8c-a52a-8342588a31ae,12/17/2026 15:30:00,EIA Natural Gas Storage Change,HIGH,USD,Release,0.18,Labor Market
-084ac8d4-5a88-44a1-809d-6b1a31f43240,12/17/2026 16:00:00,Kansas Fed Manufacturing Activity,HIGH,USD,Release,0.17,Growth
-21382312-6e38-49be-89db-d859f72c4d70,12/17/2026 16:30:00,4-Week Bill Auction,LOW,USD,Release,0.09,Money and Credit
 6a6e300e-c9d5-4c20-98f0-d54eb04eec27,12/18/2026 13:30:00,Current Account,MEDIUM,USD,Release,0.11,Trade and External
+192b6d3c-f2c5-4b67-9ea2-0635c540b6c2,12/18/2026 13:30:00,Fed's Williams speech,HIGH,USD,Release,0.2,Monetary Policy
 2a67d3ce-b38a-4769-9ea7-cb15755b333e,12/18/2026 15:00:00,Michigan Consumer Expectations Index,MEDIUM,USD,Release,0.14,Confidence
 9d9cbe3a-5dc8-4576-926d-29f3e5b823ae,12/18/2026 15:00:00,Michigan Consumer Sentiment Index,MEDIUM,USD,Release,0.14,Confidence
 f77bac40-d21f-44e0-959f-c371a412e380,12/18/2026 15:00:00,UoM 1-year Consumer Inflation Expectations,MEDIUM,USD,Release,0.14,Confidence
