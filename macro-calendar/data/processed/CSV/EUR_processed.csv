@@ -1,10 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-a638339e-4106-4745-adfe-7d9330a0d6c3,12/18/2026 00:00:00,EU leaders summit,HIGH,EUR,Speech,0.552,Monetary Policy
-f30bf53b-f818-4298-91fe-0aaec6228512,12/18/2026 09:00:00,Current Account n.s.a,HIGH,EUR,Release,0.468,Trade and External
-65256e5d-4640-4d68-858d-0ccc81b98f92,12/18/2026 09:00:00,Current Account s.a,HIGH,EUR,Release,0.468,Trade and External
-d6a57e5c-b617-4f7e-a5d9-b58d8ab3107b,12/18/2026 10:00:00,Construction Output  s.a (MoM),HIGH,EUR,Release,0.297,Housing
-47cd6c7d-7114-4f74-8866-454d4bca9741,12/18/2026 10:00:00,Construction Output w.d.a (YoY),HIGH,EUR,Release,0.722,Growth
-1c7b444f-4ec9-4b22-a6f1-70f17a40d491,12/18/2026 20:30:00,CFTC EUR NC Net Positions,HIGH,EUR,Release,0.383,Money and Credit
 c98e6b06-fb71-4125-b00d-7f980e670aed,12/21/2026 15:00:00,Consumer Confidence,HIGH,EUR,Release,0.595,Confidence
 15bb9970-c486-4ab8-8e7f-49a14f79580a,12/28/2026 20:30:00,CFTC EUR NC Net Positions,HIGH,EUR,Release,0.383,Money and Credit
 0273a90e-c963-4cee-bd4c-398cb917eae9,12/30/2026 09:00:00,M3 Money Supply (3m),HIGH,EUR,Release,0.85,Monetary Policy
