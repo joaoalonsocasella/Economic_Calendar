@@ -1,12 +1,12 @@
 Id,Start,Name,Impact,Currency
 b1857c23-0b74-45e4-8f66-5369352a7d7e,12/23/2026 07:00:00,Credit Indicator,LOW,NOK
 22193e3a-2d3d-4f5e-bfbc-d13451b01d4b,12/29/2026 07:00:00,"Retail Sales ",LOW,NOK
-a6d6f117-d372-42bd-b168-44e152b4974b,01/08/2027 07:00:00,Foreign Exchange Reserves,LOW,NOK
 a5efe4aa-ecac-485b-a71f-c5cb95a7316b,01/08/2027 07:00:00,Manufacturing Output,LOW,NOK
 ad27dd15-e191-46d9-8b4b-7fa56f68dc95,01/11/2027 07:00:00,Consumer Price Index (MoM),LOW,NOK
 8e2eb1b8-37e4-430f-9bf4-628c2fbfc3c0,01/11/2027 07:00:00,Consumer Price Index (YoY),LOW,NOK
 fb0a40c3-a6dd-40ac-b792-574f90ebf27d,01/11/2027 07:00:00,Core Inflation (MoM),LOW,NOK
 69741e7a-2105-4141-bb9c-4692678a7d8b,01/11/2027 07:00:00,Core Inflation (YoY),LOW,NOK
+a6d6f117-d372-42bd-b168-44e152b4974b,01/11/2027 07:00:00,Foreign Exchange Reserves,LOW,NOK
 9e9c5fbc-86de-4ad0-a9fa-00468a78904a,01/11/2027 07:00:00,Producer Price Index (YoY),LOW,NOK
 890a5be4-cc67-49e1-adec-3d1aa603e61c,01/15/2027 07:00:00,Trade Balance,LOW,NOK
 2617c405-2d54-4756-8372-c266b92478e8,01/21/2027 09:00:00,Norges Bank Interest Rate Decision,MEDIUM,NOK

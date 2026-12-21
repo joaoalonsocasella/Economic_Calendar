@@ -7,9 +7,12 @@ Id,Start,Name,Impact,Currency
 a15c453e-4388-48ef-a31c-d6f672ef4b51,12/30/2026 08:00:00,Harmonized Index of Consumer Prices (YoY),MEDIUM,EUR
 599ebfc3-b476-4caf-ac0a-ad79646f30b3,12/30/2026 08:00:00,Retail Sales (YoY),LOW,EUR
 00a99f70-ac9e-41b4-96a2-b2bf5e7fe357,12/30/2026 09:00:00,Current Account Balance,LOW,EUR
-7384efca-d66a-4214-907c-d33bb607fa5f,01/04/2027 08:00:00,Unemployment Change,LOW,EUR
 6c3857f1-4140-4620-a35b-788e439732ff,01/04/2027 08:15:00,HCOB Manufacturing PMI,MEDIUM,EUR
+7384efca-d66a-4214-907c-d33bb607fa5f,01/05/2027 08:00:00,Unemployment Change,LOW,EUR
 bd86b1f0-ffce-45ee-8737-d1fb30012d8e,01/06/2027 08:15:00,HCOB Services PMI,MEDIUM,EUR
+b4836aec-fbac-4cc3-98e4-43eb450a8801,01/07/2027 09:40:00,10-y Obligaciones Auction,LOW,EUR
+53ab20dd-e76b-4711-828a-fc2714b811f6,01/07/2027 09:40:00,3-y Bond Auction,LOW,EUR
+f3eaa55a-30c6-4cb4-a894-199698cb5030,01/07/2027 09:40:00,5-y Bond Auction,LOW,EUR
 816aaa26-d27a-45ad-8f9c-8410396460de,01/08/2027 08:00:00,Industrial Output Cal Adjusted (YoY),LOW,EUR
 af85925a-1e79-4300-a05e-9eee6ca024fa,01/15/2027 08:00:00,Consumer Price Index (MoM),LOW,EUR
 39a7b97f-4d3f-4c18-8fc8-0a9599ff9da7,01/15/2027 08:00:00,Consumer Price Index (YoY),LOW,EUR

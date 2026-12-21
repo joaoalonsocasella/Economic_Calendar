@@ -21,17 +21,17 @@ bc010d4b-8500-47f1-8cbd-c44d5743953f,01/05/2027 09:00:00,Saxony CPI (YoY),LOW,EU
 10dccf06-010a-47e0-a6b8-a60f865bfb88,01/05/2027 13:00:00,Consumer Price Index (YoY),HIGH,EUR
 26eaa3c9-91ff-48cf-b3ab-e2494e2cd838,01/05/2027 13:00:00,Harmonized Index of Consumer Prices (MoM),MEDIUM,EUR
 655e730b-ba4d-4a83-a0df-be78d1ebfa5c,01/05/2027 13:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR
-f638c7bf-4e18-4898-9c95-4b3e4802ee2d,01/06/2027 07:00:00,Factory Orders n.s.a. (YoY),MEDIUM,EUR
-bfffaee0-d2da-43ae-a52e-809782020318,01/06/2027 07:00:00,Factory Orders s.a. (MoM),MEDIUM,EUR
 7a4ef25c-dec4-4c44-a9a4-de0168976a4d,01/06/2027 08:55:00,HCOB Composite PMI,MEDIUM,EUR
 fc1489bb-41f5-455f-95f3-38d2aea119fa,01/06/2027 08:55:00,HCOB Services PMI,MEDIUM,EUR
-50652344-d6d1-4b21-8908-11caf03ca8dd,01/07/2027 07:00:00,Exports (MoM),LOW,EUR
-463db334-1d8a-4428-a8c2-6f443936fb2b,01/07/2027 07:00:00,Imports (MoM),LOW,EUR
-161a328f-057c-49d2-b8fb-c70d1eb27a0a,01/07/2027 07:00:00,Industrial Production n.s.a. w.d.a. (YoY),MEDIUM,EUR
-a398db62-a7ba-4b06-91a8-9f9981ecdb54,01/07/2027 07:00:00,Industrial Production s.a. (MoM),MEDIUM,EUR
-677afee0-d17d-4479-8b9b-058ca275c65a,01/07/2027 07:00:00,Trade Balance s.a.,MEDIUM,EUR
-b4935c89-4b61-44d9-baf6-baa33795cd92,01/08/2027 07:00:00,Retail Sales (MoM),MEDIUM,EUR
-5c092882-3f40-476a-acc0-8d1c94d987d8,01/08/2027 07:00:00,Retail Sales (YoY),HIGH,EUR
+b4935c89-4b61-44d9-baf6-baa33795cd92,01/07/2027 07:00:00,Retail Sales (MoM),MEDIUM,EUR
+5c092882-3f40-476a-acc0-8d1c94d987d8,01/07/2027 07:00:00,Retail Sales (YoY),HIGH,EUR
+50652344-d6d1-4b21-8908-11caf03ca8dd,01/08/2027 07:00:00,Exports (MoM),LOW,EUR
+f638c7bf-4e18-4898-9c95-4b3e4802ee2d,01/08/2027 07:00:00,Factory Orders n.s.a. (YoY),MEDIUM,EUR
+bfffaee0-d2da-43ae-a52e-809782020318,01/08/2027 07:00:00,Factory Orders s.a. (MoM),MEDIUM,EUR
+463db334-1d8a-4428-a8c2-6f443936fb2b,01/08/2027 07:00:00,Imports (MoM),LOW,EUR
+677afee0-d17d-4479-8b9b-058ca275c65a,01/08/2027 07:00:00,Trade Balance s.a.,MEDIUM,EUR
+161a328f-057c-49d2-b8fb-c70d1eb27a0a,01/11/2027 07:00:00,Industrial Production n.s.a. w.d.a. (YoY),MEDIUM,EUR
+a398db62-a7ba-4b06-91a8-9f9981ecdb54,01/11/2027 07:00:00,Industrial Production s.a. (MoM),MEDIUM,EUR
 dfcc87d9-8343-48db-a97c-6d0ae5ba84d8,01/14/2027 09:00:00,Real GDP Growth,LOW,EUR
 16f02531-23b3-434d-824f-90d417240558,01/14/2027 13:30:00,Current Account n.s.a.,LOW,EUR
 e0817974-fadf-408b-accc-b5e1720b88df,01/15/2027 07:00:00,Consumer Price Index (MoM),LOW,EUR

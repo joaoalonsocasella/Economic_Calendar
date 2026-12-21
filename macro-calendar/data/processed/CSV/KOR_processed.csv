@@ -1,8 +1,8 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
 f21bb2dd-c767-4129-aa5f-21ae2053b159,12/21/2026 21:00:00,Producer Price Index Growth (MoM),HIGH,KRW,Release,0.19,Inflation
 50fce11a-41c7-4002-b0e1-32dc1ce88ec4,12/21/2026 21:00:00,Producer Price Index Growth (YoY),HIGH,KRW,Release,0.19,Inflation
-1eaa6755-7a83-4e33-8f25-63d404d4ae2e,12/23/2026 21:00:00,BOK Manufacturing BSI,HIGH,KRW,Release,0.17,Growth
 b53bd8d3-5d87-4f90-9775-2ea0b71fa387,12/23/2026 21:00:00,Consumer Sentiment Index,MEDIUM,KRW,Release,0.14,Confidence
+1eaa6755-7a83-4e33-8f25-63d404d4ae2e,12/28/2026 21:00:00,BOK Manufacturing BSI,HIGH,KRW,Release,0.17,Growth
 663a36e3-d4b4-49c6-93cc-9693957d3c5f,12/29/2026 23:00:00,Industrial Output (YoY),HIGH,KRW,Release,0.17,Growth
 b1eb3a83-81f6-4288-9d6e-0cdaf76e91cb,12/29/2026 23:00:00,Industrial Output Growth,HIGH,KRW,Release,0.17,Growth
 ed1d1086-3f79-441c-98aa-917fecbe556d,12/29/2026 23:00:00,Service Sector Output,LOW,KRW,Release,0.09,Money and Credit

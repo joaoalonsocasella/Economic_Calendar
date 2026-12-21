@@ -2,15 +2,15 @@
 6e9eb8f9-7eca-4424-b21a-347430b7f089,12/21/2026 07:00:00,Capacity Utilization,HIGH,TRY,Release,0.2,Monetary Policy
 bf5af18c-69c0-4e00-b909-715d1ae94f69,12/21/2026 07:00:00,Consumer Confidence,MEDIUM,TRY,Release,0.14,Confidence
 97dd6feb-fda8-41a6-94e8-3d772b2155a4,12/21/2026 07:00:00,Manufacturing Confidence,MEDIUM,TRY,Release,0.14,Confidence
-283a082f-82e3-40f9-9afc-2fa235c95252,12/21/2026 08:00:00,Foreign Arrivals,MEDIUM,TRY,Release,0.11,Trade and External
+283a082f-82e3-40f9-9afc-2fa235c95252,12/25/2026 08:00:00,Foreign Arrivals,MEDIUM,TRY,Release,0.11,Trade and External
 33cb9a1c-fb3c-4f3a-97b3-b93f1cfeb8c7,12/30/2026 07:00:00,Economic Confidence Index,MEDIUM,TRY,Release,0.14,Confidence
 89b1cc5b-a963-4c40-92f8-8f25945354ac,12/30/2026 07:00:00,Unemployment Rate,HIGH,TRY,Release,0.18,Labor Market
 d7d23b6b-655a-4666-bf25-ffee236b782b,12/31/2026 07:00:00,Trade Balance,MEDIUM,TRY,Release,0.11,Trade and External
+bdbe5202-6d99-4beb-9a5f-d7a2c57cc250,01/04/2027 07:00:00,Consumer Price Index (MoM),HIGH,TRY,Release,0.19,Inflation
+9b7aee4b-815a-4e90-be69-95eb78283192,01/04/2027 07:00:00,Consumer Price Index (YoY),HIGH,TRY,Release,0.19,Inflation
 b6797811-87e6-4fe1-9cfd-48d1519258b9,01/04/2027 07:00:00,Exports,MEDIUM,TRY,Release,0.11,Trade and External
-bdbe5202-6d99-4beb-9a5f-d7a2c57cc250,01/05/2027 07:00:00,Consumer Price Index (MoM),HIGH,TRY,Release,0.19,Inflation
-9b7aee4b-815a-4e90-be69-95eb78283192,01/05/2027 07:00:00,Consumer Price Index (YoY),HIGH,TRY,Release,0.19,Inflation
-4c98235c-bd69-47ee-895f-ad67369a22b0,01/05/2027 07:00:00,Producer Price Index (MoM),HIGH,TRY,Release,0.19,Inflation
-9eb9ed35-7ef3-4fd6-b0a1-1f293f3b09e1,01/05/2027 07:00:00,Producer Price Index (YoY),HIGH,TRY,Release,0.19,Inflation
+4c98235c-bd69-47ee-895f-ad67369a22b0,01/04/2027 07:00:00,Producer Price Index (MoM),HIGH,TRY,Release,0.19,Inflation
+9eb9ed35-7ef3-4fd6-b0a1-1f293f3b09e1,01/04/2027 07:00:00,Producer Price Index (YoY),HIGH,TRY,Release,0.19,Inflation
 693a7e96-6ea5-43be-a4cc-bd5f7f89e564,01/07/2027 14:30:00,Treasury Cash Balance,MEDIUM,TRY,Release,0.11,Trade and External
 d7a2eca1-0dc7-454b-bfc3-277c225cc461,01/11/2027 07:00:00,Industrial Production (YoY),HIGH,TRY,Release,0.17,Growth
 d60bcb49-cd8f-49bf-954a-fb7666221d74,01/12/2027 07:00:00,Current Account Balance,MEDIUM,TRY,Release,0.11,Trade and External

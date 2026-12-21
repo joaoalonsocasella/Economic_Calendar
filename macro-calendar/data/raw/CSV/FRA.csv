@@ -1,15 +1,16 @@
 Id,Start,Name,Impact,Currency
 88e63bd8-93a6-410e-9a36-403c78aff31d,01/04/2027 08:50:00,HCOB Manufacturing PMI,LOW,EUR
+bab6514d-d518-4812-8f76-86d835fda0b8,01/05/2027 07:45:00,Consumer Price Index (EU norm) (MoM),LOW,EUR
+a6753f8f-7c27-4885-94cd-f693f8521580,01/05/2027 07:45:00,Consumer Price Index (EU norm) (YoY),MEDIUM,EUR
+5bb38a11-7ca0-4d2f-be91-e5045097f3ff,01/05/2027 07:45:00,Consumer Spending (MoM),LOW,EUR
 45bec976-969b-4769-b954-43727de35d38,01/06/2027 08:50:00,HCOB Composite PMI,LOW,EUR
 700b3107-c12d-4906-9f5c-075bb0a5e53b,01/06/2027 08:50:00,HCOB Services PMI,LOW,EUR
 71368e94-d328-424c-a9d3-0dc16db4d830,01/07/2027 07:45:00,Consumer Confidence,LOW,EUR
-bab6514d-d518-4812-8f76-86d835fda0b8,01/07/2027 07:45:00,Consumer Price Index (EU norm) (MoM),LOW,EUR
-a6753f8f-7c27-4885-94cd-f693f8521580,01/07/2027 07:45:00,Consumer Price Index (EU norm) (YoY),MEDIUM,EUR
 0ed9d20f-7f06-49c3-b5a4-d85bd6fb1ab0,01/07/2027 07:45:00,Current Account,LOW,EUR
 4edf9c99-44b5-4763-bddc-7c8f531e8ce8,01/07/2027 07:45:00,"Exports, EUR",LOW,EUR
 50e472c3-fd49-42f2-91ba-eed7b647cdad,01/07/2027 07:45:00,"Imports, EUR",LOW,EUR
 a964a74b-4b72-4563-aa26-11b277c6a766,01/07/2027 07:45:00,Trade Balance EUR,LOW,EUR
-5bb38a11-7ca0-4d2f-be91-e5045097f3ff,01/08/2027 07:45:00,Consumer Spending (MoM),LOW,EUR
+ce7a6d2d-d4f0-45ef-b467-5a76f07575c0,01/07/2027 09:50:00,10-y Bond Auction,LOW,EUR
 d8ddd9db-ee58-44b8-87cb-2818a27aa1f2,01/08/2027 07:45:00,Industrial Output (MoM),LOW,EUR
 dce7114d-bdff-454e-a7fd-85916f411c50,01/14/2027 07:45:00,Budget Balance,LOW,EUR
 bc73fd55-36f3-481d-9ec8-bf2b074a5464,01/15/2027 07:45:00,Consumer Price Index (EU norm) (MoM),LOW,EUR

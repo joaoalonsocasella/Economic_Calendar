@@ -64,34 +64,25 @@ c0e1d088-3a3a-4f51-ae8e-40ac7bf9be65,12/31/2026 13:30:00,Continuing Jobless Clai
 4385fefc-0eac-4653-b5c0-168033774ab7,12/31/2026 13:30:00,Initial Jobless Claims 4-week average,HIGH,USD,Release,0.18,Labor Market
 e05a1327-3e9e-4beb-862b-fd71e5b569b9,12/31/2026 15:30:00,EIA Natural Gas Storage Change,HIGH,USD,Release,0.18,Labor Market
 3a229598-1dd9-4d0a-9554-20731c26d9ff,12/31/2026 16:30:00,4-Week Bill Auction,LOW,USD,Release,0.09,Money and Credit
-17779eea-21c5-474c-a6cf-2cea57f3669d,01/01/2027 13:30:00,Average Weekly Hours,HIGH,USD,Release,0.18,Labor Market
 d2abfbca-47e6-40a1-9d9d-f3349629b4ed,01/04/2027 14:45:00,S&P Global Manufacturing PMI,HIGH,USD,Release,0.17,Growth
 f2600b0e-099f-4c76-a0cb-dea4c44cdacf,01/04/2027 15:00:00,Construction Spending (MoM),HIGH,USD,Release,0.17,Growth
-32059714-d592-49b8-bd74-eb242994f4ce,01/04/2027 15:00:00,ISM Manufacturing Employment Index,HIGH,USD,Release,0.18,Labor Market
-aa5d6a14-d213-4ec0-ba62-f26596db3c2d,01/04/2027 15:00:00,ISM Manufacturing New Orders Index,HIGH,USD,Release,0.17,Growth
-11142892-63d4-4722-993a-052125f49c2a,01/04/2027 15:00:00,ISM Manufacturing PMI,HIGH,USD,Release,0.17,Growth
-01ee7c7e-2e50-40b8-ba5a-52e00f999f98,01/04/2027 15:00:00,ISM Manufacturing Prices Paid,HIGH,USD,Release,0.17,Growth
 a0b06f4e-0950-4012-9219-5ead757d738b,01/04/2027 16:30:00,3-Month Bill Auction,LOW,USD,Release,0.09,Money and Credit
 3b7e7f02-f917-4822-8b52-eb6e7db7fd61,01/04/2027 16:30:00,6-Month Bill Auction,LOW,USD,Release,0.09,Money and Credit
 6be3921d-86b1-4955-ba8c-625553e18927,01/04/2027 20:30:00,CFTC Gold NC Net Positions,LOW,USD,Release,0.09,Money and Credit
 854c7b75-1598-4ef5-abd3-66c5b28dda31,01/04/2027 20:30:00,CFTC Oil NC Net Positions,MEDIUM,USD,Release,0.11,Trade and External
 48d0b1d0-c4cd-478f-b523-20ad99ccc649,01/04/2027 20:30:00,CFTC S&P 500 NC Net Positions,LOW,USD,Release,0.09,Money and Credit
-6be96a4a-db03-46f5-90a9-e109805be733,01/04/2027 20:30:00,Total Vehicle Sales,HIGH,USD,Release,0.17,Growth
-93ca2172-954a-4f04-9724-c3dd62b1a47e,01/05/2027 13:30:00,Goods and Services Trade Balance,MEDIUM,USD,Release,0.11,Trade and External
-1072b0a8-eab9-4fcf-a96f-c86b37abcc91,01/05/2027 13:30:00,Goods Trade Balance,MEDIUM,USD,Release,0.11,Trade and External
 00c80777-b9fb-42e2-86a7-1e120d9d9f27,01/05/2027 13:55:00,Redbook Index (YoY),HIGH,USD,Release,0.17,Growth
+32059714-d592-49b8-bd74-eb242994f4ce,01/05/2027 15:00:00,ISM Manufacturing Employment Index,HIGH,USD,Release,0.18,Labor Market
+aa5d6a14-d213-4ec0-ba62-f26596db3c2d,01/05/2027 15:00:00,ISM Manufacturing New Orders Index,HIGH,USD,Release,0.17,Growth
+11142892-63d4-4722-993a-052125f49c2a,01/05/2027 15:00:00,ISM Manufacturing PMI,HIGH,USD,Release,0.17,Growth
+01ee7c7e-2e50-40b8-ba5a-52e00f999f98,01/05/2027 15:00:00,ISM Manufacturing Prices Paid,HIGH,USD,Release,0.17,Growth
 6acaa0c9-2418-4f73-968e-c6237bfd449c,01/05/2027 15:00:00,JOLTS Job Openings,HIGH,USD,Release,0.18,Labor Market
-1d5276bf-8191-4fb1-8ee3-19508a9d88aa,01/05/2027 18:00:00,3-Year Note Auction,LOW,USD,Release,0.09,Money and Credit
+6be96a4a-db03-46f5-90a9-e109805be733,01/05/2027 20:30:00,Total Vehicle Sales,HIGH,USD,Release,0.17,Growth
 4001bbbe-8fe1-451a-aa50-ee515f4fcc70,01/05/2027 21:30:00,API Weekly Crude Oil Stock,MEDIUM,USD,Release,0.11,Trade and External
 bea0b01f-0356-4f36-9317-0e616c048887,01/06/2027 12:00:00,MBA Mortgage Applications,LOW,USD,Release,0.09,Money and Credit
 124d9773-9579-4afa-8bc1-0ebf0e48c525,01/06/2027 13:15:00,ADP Employment Change,HIGH,USD,Release,0.18,Labor Market
 693858c9-a05e-4208-8353-a6b7ead42782,01/06/2027 14:45:00,S&P Global Composite PMI,HIGH,USD,Release,0.17,Growth
 80c22502-0607-46f6-a10b-55d39aa3c835,01/06/2027 14:45:00,S&P Global Services PMI,HIGH,USD,Release,0.17,Growth
-dfe26632-3fb7-44e4-b2cd-47afc27a9425,01/06/2027 15:00:00,Factory Orders (MoM),HIGH,USD,Release,0.17,Growth
-8e751f99-8136-45bd-820d-9d6f53c7acbf,01/06/2027 15:00:00,ISM Services Employment Index,HIGH,USD,Release,0.18,Labor Market
-e87e46de-8fb1-4569-ae7d-a7e5e6c77e12,01/06/2027 15:00:00,ISM Services New Orders Index,HIGH,USD,Release,0.17,Growth
-da06b4b7-a3cc-40c2-b641-3961b670cba0,01/06/2027 15:00:00,ISM Services PMI,HIGH,USD,Release,0.17,Growth
-8248d600-9194-465f-aa1f-3a66e7ff1751,01/06/2027 15:00:00,ISM Services Prices Paid,MEDIUM,USD,Release,0.14,Confidence
 0e5e5ee4-17af-4263-a4aa-a6a179682bd3,01/06/2027 15:30:00,EIA Crude Oil Stocks Change,MEDIUM,USD,Release,0.11,Trade and External
 9493b928-9383-489c-b888-467fd2096f84,01/06/2027 15:30:00,EIA Distillate Stocks Change,HIGH,USD,Release,0.18,Labor Market
 2fe52b32-5152-41e4-8ec2-c0a04466f99c,01/06/2027 15:30:00,EIA Gasoline Stocks Change,HIGH,USD,Release,0.18,Labor Market
@@ -100,14 +91,21 @@ fad9426e-6077-4413-95f5-7f0ace760136,01/06/2027 15:30:00,EIA Heating Oil Stocks 
 db5befcf-52ee-478b-9e1d-c77775a9eb34,01/06/2027 19:00:00,FOMC Minutes,MEDIUM,USD,Speech,0.13,Monetary Policy
 544e5f99-11b1-4315-be1f-228b1e6a68f5,01/07/2027 10:30:00,Challenger Job Cuts,HIGH,USD,Release,0.18,Labor Market
 7346082b-a6d7-423f-a970-64aa2e87384b,01/07/2027 13:30:00,Continuing Jobless Claims,HIGH,USD,Release,0.18,Labor Market
+93ca2172-954a-4f04-9724-c3dd62b1a47e,01/07/2027 13:30:00,Goods and Services Trade Balance,MEDIUM,USD,Release,0.11,Trade and External
+1072b0a8-eab9-4fcf-a96f-c86b37abcc91,01/07/2027 13:30:00,Goods Trade Balance,MEDIUM,USD,Release,0.11,Trade and External
 e8abc21c-06b7-4bb6-b0e5-98914a5df8c4,01/07/2027 13:30:00,Initial Jobless Claims,HIGH,USD,Release,0.18,Labor Market
 de2032bf-888b-4ad4-af3c-80d28b1f2f15,01/07/2027 13:30:00,Initial Jobless Claims 4-week average,HIGH,USD,Release,0.18,Labor Market
+dfe26632-3fb7-44e4-b2cd-47afc27a9425,01/07/2027 15:00:00,Factory Orders (MoM),HIGH,USD,Release,0.17,Growth
+8e751f99-8136-45bd-820d-9d6f53c7acbf,01/07/2027 15:00:00,ISM Services Employment Index,HIGH,USD,Release,0.18,Labor Market
+e87e46de-8fb1-4569-ae7d-a7e5e6c77e12,01/07/2027 15:00:00,ISM Services New Orders Index,HIGH,USD,Release,0.17,Growth
+da06b4b7-a3cc-40c2-b641-3961b670cba0,01/07/2027 15:00:00,ISM Services PMI,HIGH,USD,Release,0.17,Growth
+8248d600-9194-465f-aa1f-3a66e7ff1751,01/07/2027 15:00:00,ISM Services Prices Paid,MEDIUM,USD,Release,0.14,Confidence
 3a991a68-4799-4905-994f-929ab6e07a88,01/07/2027 15:30:00,EIA Natural Gas Storage Change,HIGH,USD,Release,0.18,Labor Market
 7b0eb077-27ef-44cb-91db-e1a45dc88952,01/07/2027 16:30:00,4-Week Bill Auction,LOW,USD,Release,0.09,Money and Credit
-51560ab0-b98e-455d-b488-45c90377adbc,01/07/2027 18:00:00,30-Year Bond Auction,LOW,USD,Release,0.09,Money and Credit
 d6959b80-f699-4ead-a8a3-85c6940c6564,01/07/2027 20:00:00,Consumer Credit Change,MEDIUM,USD,Release,0.14,Confidence
 0652c2ec-abdd-4bf3-8a4e-09ee31fb3ccf,01/08/2027 13:30:00,Average Hourly Earnings (MoM),HIGH,USD,Release,0.18,Labor Market
 983aad37-8ae4-43cf-a1d3-08640fd76477,01/08/2027 13:30:00,Average Hourly Earnings (YoY),HIGH,USD,Release,0.18,Labor Market
+17779eea-21c5-474c-a6cf-2cea57f3669d,01/08/2027 13:30:00,Average Weekly Hours,HIGH,USD,Release,0.18,Labor Market
 8f3add65-ca16-4bd7-a4a4-3fe73e0a7fc6,01/08/2027 13:30:00,Labor Force Participation Rate,HIGH,USD,Release,0.18,Labor Market
 14cabcee-65bb-4584-89f0-c77bf5452f78,01/08/2027 13:30:00,Nonfarm Payrolls,HIGH,USD,Release,0.18,Labor Market
 984c1b4b-3f98-4387-afd2-6c2d58d679ad,01/08/2027 13:30:00,U6 Underemployment Rate,HIGH,USD,Release,0.2,Monetary Policy
@@ -123,6 +121,7 @@ f30afd9c-03a7-49c4-b42b-5503d1c8c646,01/08/2027 18:00:00,Baker Hughes US Oil Rig
 260ce50c-7bf1-4bf6-86a9-903afc5c6db1,01/08/2027 20:30:00,CFTC S&P 500 NC Net Positions,LOW,USD,Release,0.09,Money and Credit
 35f780fe-19ea-4b7e-83bc-e7786df5f9bf,01/11/2027 16:30:00,3-Month Bill Auction,LOW,USD,Release,0.09,Money and Credit
 874546ac-091a-4af2-972d-a2d686891795,01/11/2027 16:30:00,6-Month Bill Auction,LOW,USD,Release,0.09,Money and Credit
+1d5276bf-8191-4fb1-8ee3-19508a9d88aa,01/11/2027 18:00:00,3-Year Note Auction,LOW,USD,Release,0.09,Money and Credit
 808198ca-b751-4f71-a9f2-5e87169d1525,01/12/2027 11:00:00,NFIB Business Optimism Index,MEDIUM,USD,Release,0.14,Confidence
 ac5333e8-da45-4233-acbd-55374ed50450,01/12/2027 13:15:00,ADP Employment Change 4-week average,HIGH,USD,Release,0.18,Labor Market
 1442a687-00b5-49de-b46f-4c9abe6d7cf7,01/12/2027 13:55:00,Redbook Index (YoY),HIGH,USD,Release,0.17,Growth
@@ -138,6 +137,7 @@ a04de9ad-22da-4a98-8446-c9b350ce3097,01/13/2027 15:30:00,EIA Crude Oil Stocks Ch
 c0c2234c-22e9-476f-81da-03e51ff44353,01/13/2027 15:30:00,EIA Distillate Stocks Change,HIGH,USD,Release,0.18,Labor Market
 e5b92c80-9eb6-402d-9450-32f9bfc371e5,01/13/2027 15:30:00,EIA Gasoline Stocks Change,HIGH,USD,Release,0.18,Labor Market
 5589d1cc-d681-4237-958c-3f227af7cbf3,01/13/2027 15:30:00,EIA Heating Oil Stocks Change,HIGH,USD,Release,0.18,Labor Market
+51560ab0-b98e-455d-b488-45c90377adbc,01/13/2027 18:00:00,30-Year Bond Auction,LOW,USD,Release,0.09,Money and Credit
 8b587f98-a24c-4fb3-9a02-2eac50afc7e2,01/14/2027 13:30:00,Consumer Price Index (MoM),HIGH,USD,Release,0.19,Inflation
 f997a3c2-69c3-4785-b3cf-0fd2365f6cbf,01/14/2027 13:30:00,Consumer Price Index (YoY),HIGH,USD,Release,0.19,Inflation
 f98f0317-666c-4e30-87e4-808460864f99,01/14/2027 13:30:00,Consumer Price Index Core s.a,HIGH,USD,Release,0.19,Inflation
