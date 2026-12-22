@@ -1,6 +1,6 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-74fcd2b8-4d56-4ca7-aaa5-fce80879ab0a,12/22/2026 03:30:00,Customs-Based Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
 76e92c79-7a11-480b-845b-32f3e2a4a391,12/23/2026 07:00:00,BoT Interest Rate Decision,HIGH,THB,Release,0.2,Monetary Policy
+74fcd2b8-4d56-4ca7-aaa5-fce80879ab0a,12/24/2026 03:30:00,Customs-Based Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
 f765e156-ae48-4227-8173-4a6476ee8721,12/29/2026 07:00:00,Current Account,MEDIUM,THB,Release,0.11,Trade and External
 53a42acd-cd76-4bee-9c48-d1969fd2e976,12/29/2026 07:00:00,Private Consumption Index,LOW,THB,Release,0.09,Money and Credit
 a7c694f5-bd25-4b51-a87e-c044ffc92397,12/29/2026 07:00:00,Private Investment Index,HIGH,THB,Release,0.17,Growth
@@ -12,5 +12,94 @@ a86286e8-53d2-4b73-9c71-9fbf3b18089a,01/29/2027 07:00:00,Current Account,MEDIUM,
 8984e3c8-9a08-4a86-8323-505f4c65184c,01/29/2027 07:00:00,Private Consumption Index,LOW,THB,Release,0.09,Money and Credit
 9f695d52-161d-4f44-b2a6-6deed9698399,01/29/2027 07:00:00,Private Investment Index,HIGH,THB,Release,0.17,Growth
 ff75ab40-f3d5-4865-b493-b1b0c10cabdd,01/29/2027 07:00:00,Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+5b3e5b1b-555b-490d-ae4a-dffe894714ba,02/05/2027 03:30:00,Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+d09f0d2d-d778-4333-96cc-211eef185fd4,02/05/2027 03:30:00,Core Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
 ab4df43c-3176-4ecd-814f-486245b66bb1,02/15/2027 02:30:00,Gross Domestic Product (YoY),HIGH,THB,Release,0.17,Growth
 44365a7a-7f73-4e8e-8051-1ab1137f0ce4,02/15/2027 02:30:00,Gross Domestic Product s.a. (QoQ),HIGH,THB,Release,0.17,Growth
+b367b49c-779c-4019-8b28-a4cc94f963bc,02/25/2027 03:30:00,Customs-Based Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+45e21313-64dc-4de6-989e-c0a73ccd36bd,02/26/2027 07:00:00,Current Account,MEDIUM,THB,Release,0.11,Trade and External
+7248de61-707d-4b2c-a170-b3d623e50fbe,02/26/2027 07:00:00,Private Consumption Index,LOW,THB,Release,0.09,Money and Credit
+7e0f7119-a0a1-4fa7-8c0b-5ddc816979f7,02/26/2027 07:00:00,Private Investment Index,HIGH,THB,Release,0.17,Growth
+77990ca0-9b26-4ec2-bd5c-0d5051bcc53d,02/26/2027 07:00:00,Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+dff3d209-49b8-4232-8b27-ca8ca4db467e,03/03/2027 07:00:00,BoT Interest Rate Decision,HIGH,THB,Release,0.2,Monetary Policy
+46b9092b-a7fe-4585-a149-1c6c1cdf1861,03/05/2027 03:30:00,Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+a2cfcdca-46a3-499d-bd44-15bc03d5089b,03/05/2027 03:30:00,Core Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+17d1524b-627f-4353-b820-d224f1d6e688,03/24/2027 03:30:00,Customs-Based Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+a24cc10c-0c07-4cf8-ae25-4abd0e60b96d,03/31/2027 07:00:00,Current Account,MEDIUM,THB,Release,0.11,Trade and External
+f5afc5a6-0f62-431d-90db-a3352c95ad74,03/31/2027 07:00:00,Private Consumption Index,LOW,THB,Release,0.09,Money and Credit
+a1026a1f-2534-44fe-8e1b-e9acfd1d2493,03/31/2027 07:00:00,Private Investment Index,HIGH,THB,Release,0.17,Growth
+2d92ab22-3209-4bae-9919-0937dd5442e9,03/31/2027 07:00:00,Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+ee5f4076-08d4-4774-a3db-0f0fee6fb57f,04/06/2027 03:30:00,Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+0478f613-c138-44fe-be9e-e82fc4780c30,04/06/2027 03:30:00,Core Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+2f126e88-f7ba-4f41-8112-c0725d165058,04/27/2027 03:30:00,Customs-Based Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+12e62e08-628a-4f0a-9cf3-1d8f02e09bd3,04/28/2027 07:00:00,BoT Interest Rate Decision,HIGH,THB,Release,0.2,Monetary Policy
+aa5121b4-c4d2-4c00-a2d6-e90c8c87a03e,04/30/2027 07:00:00,Current Account,MEDIUM,THB,Release,0.11,Trade and External
+aeafd4df-2690-4a6c-9aa8-25eb316ca0c4,04/30/2027 07:00:00,Private Consumption Index,LOW,THB,Release,0.09,Money and Credit
+2a30172b-76db-45a3-ad1d-7396be0a2d31,04/30/2027 07:00:00,Private Investment Index,HIGH,THB,Release,0.17,Growth
+e01a2152-06b2-4c4f-b420-7e37f00a7c52,04/30/2027 07:00:00,Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+5fdf5cc3-b3e2-4d0f-9f05-442b01ad8c9b,05/05/2027 03:30:00,Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+cc7f92cb-5e4c-4ff6-b6ba-02c5d757c21c,05/05/2027 03:30:00,Core Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+7a7d8910-c6c6-4732-bc9a-1215283009af,05/17/2027 02:30:00,Gross Domestic Product (YoY),HIGH,THB,Release,0.17,Growth
+cfb655d3-b842-4314-b13b-63b88df64877,05/17/2027 02:30:00,Gross Domestic Product s.a. (QoQ),HIGH,THB,Release,0.17,Growth
+9a7f1b17-7394-44e9-b978-a8541b7120e5,05/25/2027 03:30:00,Customs-Based Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+79a3554b-d02e-4054-a970-d95d16b5726d,05/31/2027 07:00:00,Current Account,MEDIUM,THB,Release,0.11,Trade and External
+95ef4c9d-89ea-492f-9e65-a804d86f3f0b,05/31/2027 07:00:00,Private Consumption Index,LOW,THB,Release,0.09,Money and Credit
+9740594a-af25-4e8b-b459-65d0cf85995e,05/31/2027 07:00:00,Private Investment Index,HIGH,THB,Release,0.17,Growth
+9852a9dd-079b-4444-86ca-0da5609d207e,05/31/2027 07:00:00,Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+78aef968-a8ea-45ca-b7cc-dfb08a48b244,06/04/2027 03:30:00,Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+dedf9239-5369-476f-ac5e-0197526a2d39,06/04/2027 03:30:00,Core Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+de9c9145-8510-44b5-838c-8e2729653b7d,06/23/2027 07:00:00,BoT Interest Rate Decision,HIGH,THB,Release,0.2,Monetary Policy
+3f0c258b-d9f7-4451-aaf7-c260c2b1c8fc,06/24/2027 03:30:00,Customs-Based Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+7f3914cf-b23a-406a-825b-9ef9076a52fc,06/30/2027 07:00:00,Current Account,MEDIUM,THB,Release,0.11,Trade and External
+4370f5ca-27f1-4d1c-9b39-689c6aeb50b3,06/30/2027 07:00:00,Private Consumption Index,LOW,THB,Release,0.09,Money and Credit
+6c43bffe-fdf7-4fb5-bb01-76d62e355de1,06/30/2027 07:00:00,Private Investment Index,HIGH,THB,Release,0.17,Growth
+64adb9f2-e6f1-490f-bdae-6c92fbe23cc2,06/30/2027 07:00:00,Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+26e853f5-9896-473e-b00b-e00753b52334,07/05/2027 03:30:00,Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+aa8d258e-782c-4da7-abe3-ba4d490bbb65,07/05/2027 03:30:00,Core Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+42f0fb47-1886-4c53-886a-14baa593ba66,07/26/2027 03:30:00,Customs-Based Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+eb6fce03-ca9c-4ac2-9028-bbf72876305a,07/30/2027 07:00:00,Current Account,MEDIUM,THB,Release,0.11,Trade and External
+805924c4-5a94-4e96-84c6-23e4fc90f4eb,07/30/2027 07:00:00,Private Consumption Index,LOW,THB,Release,0.09,Money and Credit
+b8365a71-10ad-4e13-8799-b76d7d74b712,07/30/2027 07:00:00,Private Investment Index,HIGH,THB,Release,0.17,Growth
+1dfd2667-2e4a-470c-95f6-e903203b528e,07/30/2027 07:00:00,Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+e4af2903-e5ad-4550-90af-408b13038633,08/05/2027 03:30:00,Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+b3859ebd-c685-4de8-aec5-8419a28d798f,08/05/2027 03:30:00,Core Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+87a2f836-bf55-4be3-9320-cdacf0b1fd03,08/16/2027 02:30:00,Gross Domestic Product (YoY),HIGH,THB,Release,0.17,Growth
+fe699598-ec8b-44a8-8d78-2215866fc820,08/16/2027 02:30:00,Gross Domestic Product s.a. (QoQ),HIGH,THB,Release,0.17,Growth
+f596ef4e-b128-46e6-9f99-7edce09c2bd5,08/25/2027 07:00:00,BoT Interest Rate Decision,HIGH,THB,Release,0.2,Monetary Policy
+6b79d7b6-675f-4ab4-8f99-3cffa6296fc3,08/26/2027 03:30:00,Customs-Based Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+4497f9cf-94a7-4d6d-a7ba-a34e78ac2820,08/31/2027 07:00:00,Current Account,MEDIUM,THB,Release,0.11,Trade and External
+fc00db7e-59df-4af1-b151-b1ff61fe07c8,08/31/2027 07:00:00,Private Consumption Index,LOW,THB,Release,0.09,Money and Credit
+0589e08b-bcbd-476a-a2e3-3e5cf109739e,08/31/2027 07:00:00,Private Investment Index,HIGH,THB,Release,0.17,Growth
+e6aaa710-2523-4219-8e6f-97b294ca893f,08/31/2027 07:00:00,Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+42558af6-b894-4a10-b197-da10b824caf0,09/07/2027 03:30:00,Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+687660a6-5a3a-4d2c-9c3b-ec99eec6c2da,09/07/2027 03:30:00,Core Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+ab3cff28-24a0-43d4-8e77-7ce313c59c78,09/24/2027 03:30:00,Customs-Based Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+9a632321-443d-4c71-ba49-290c988f0f4f,09/30/2027 07:00:00,Current Account,MEDIUM,THB,Release,0.11,Trade and External
+cc6fb1a3-95f6-422a-b390-08885cb6f4cc,09/30/2027 07:00:00,Private Consumption Index,LOW,THB,Release,0.09,Money and Credit
+d713e33b-8a23-460d-a167-82b954e81cb3,09/30/2027 07:00:00,Private Investment Index,HIGH,THB,Release,0.17,Growth
+13940cd9-4b50-461d-9a81-2e7417540a0e,09/30/2027 07:00:00,Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+b2f653ed-d124-4950-aca2-96ec12cabae4,10/06/2027 03:30:00,Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+eeb4674b-1883-4c27-91d4-798461649ced,10/06/2027 03:30:00,Core Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+200c6bfe-ca0a-4ea2-9e14-bbbc8b669d75,10/27/2027 03:30:00,Customs-Based Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+2b7f2518-741b-46af-b099-2da78b235599,10/27/2027 07:00:00,BoT Interest Rate Decision,HIGH,THB,Release,0.2,Monetary Policy
+b81e98a8-2ca4-4e40-8f68-43e9058e71a9,10/29/2027 07:00:00,Current Account,MEDIUM,THB,Release,0.11,Trade and External
+02ba773e-9ca4-4774-8006-f476b026c8d7,10/29/2027 07:00:00,Private Consumption Index,LOW,THB,Release,0.09,Money and Credit
+f93c3704-9075-4239-9d4f-d4c0c8d8b7ed,10/29/2027 07:00:00,Private Investment Index,HIGH,THB,Release,0.17,Growth
+20f28058-a5ce-490f-98a5-8c5dbd969b8a,10/29/2027 07:00:00,Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+cf98653c-8299-453f-9edb-41b8e7f8441c,11/05/2027 03:30:00,Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+baf89dc0-a6d3-4a28-8765-0bb632206dbb,11/05/2027 03:30:00,Core Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+b73594d4-bbbf-4974-a55b-b2693dfad953,11/15/2027 02:30:00,Gross Domestic Product (YoY),HIGH,THB,Release,0.17,Growth
+b8151b28-a1c0-474d-9b65-a4a4ee5e885a,11/15/2027 02:30:00,Gross Domestic Product s.a. (QoQ),HIGH,THB,Release,0.17,Growth
+050e5ced-6564-47d9-bb5b-0d5a2f4f7436,11/25/2027 03:30:00,Customs-Based Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+57d523de-4ae7-4b24-ba13-97a676fcc410,11/30/2027 07:00:00,Current Account,MEDIUM,THB,Release,0.11,Trade and External
+2b4dbfab-dbc5-4ba3-8a30-753626a78955,11/30/2027 07:00:00,Private Consumption Index,LOW,THB,Release,0.09,Money and Credit
+bbb0f721-af2a-41d1-925d-0c576819cbd0,11/30/2027 07:00:00,Private Investment Index,HIGH,THB,Release,0.17,Growth
+eea6ebc8-5153-4e38-ba46-03c44a17ee80,11/30/2027 07:00:00,Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+24b93968-13d6-4eb9-9686-e3eec2138b68,12/07/2027 03:30:00,Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+c217ce95-e9be-420c-9499-923d862a9751,12/07/2027 03:30:00,Core Consumer Price Index (YoY),HIGH,THB,Release,0.19,Inflation
+3b747dc8-6e96-4c60-a9da-d011d660ba0b,12/22/2027 07:00:00,BoT Interest Rate Decision,HIGH,THB,Release,0.2,Monetary Policy
+a118b3d3-b816-4d08-b225-bc90799c6319,12/27/2027 03:30:00,Customs-Based Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
+e407d67b-a4b6-4b0a-8ca3-f611861a3756,12/31/2027 07:00:00,Current Account,MEDIUM,THB,Release,0.11,Trade and External
+965cb2b9-d5d9-438e-ad57-d5ba6d9210a8,12/31/2027 07:00:00,Private Consumption Index,LOW,THB,Release,0.09,Money and Credit
+3676f2a9-0545-47f2-8240-15cf51dbae65,12/31/2027 07:00:00,Private Investment Index,HIGH,THB,Release,0.17,Growth
+9fd39a32-bc43-494a-b38d-581c1282c7cd,12/31/2027 07:00:00,Trade Balance,MEDIUM,THB,Release,0.11,Trade and External
