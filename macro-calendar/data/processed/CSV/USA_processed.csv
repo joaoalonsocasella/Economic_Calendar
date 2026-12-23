@@ -1,10 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-c4f609ba-96bd-42c3-ba91-2888f6f6b777,12/22/2026 13:15:00,ADP Employment Change 4-week average,HIGH,USD,Release,0.18,Labor Market
-fd67f8a6-001f-4fa8-a9f9-b200f40c026a,12/22/2026 13:55:00,Redbook Index (YoY),HIGH,USD,Release,0.17,Growth
-f53c4fae-f230-42c9-9a4f-923634a9fa83,12/22/2026 15:00:00,Richmond Fed Manufacturing Index,HIGH,USD,Release,0.17,Growth
-2a6ea0f4-3f81-4643-9dda-b5363c234a3d,12/22/2026 16:30:00,52-Week Bill Auction,LOW,USD,Release,0.09,Money and Credit
-e848f502-e72a-4c19-829b-5c8388026f00,12/22/2026 18:00:00,5-year TIPS Auction,LOW,USD,Release,0.09,Money and Credit
-f1746494-08b5-46af-a38b-1cac0fb09954,12/22/2026 21:30:00,API Weekly Crude Oil Stock,MEDIUM,USD,Release,0.11,Trade and External
 8d6be8ff-ddc3-42e9-966c-de29d94a0a08,12/23/2026 12:00:00,MBA Mortgage Applications,LOW,USD,Release,0.09,Money and Credit
 9d4f728e-3549-4cc4-9c64-a3abe7dcf231,12/23/2026 13:30:00,Continuing Jobless Claims,HIGH,USD,Release,0.18,Labor Market
 bd94bae2-28e0-4140-8fc9-19bee4ac9692,12/23/2026 13:30:00,Core Personal Consumption Expenditures - Price Index (MoM),HIGH,USD,Release,0.19,Inflation
@@ -30,6 +24,7 @@ cb4eae3a-6dfc-41f4-98b2-42bb28e2f663,12/23/2026 15:30:00,EIA Distillate Stocks C
 f4a707b7-c87c-4b0a-b112-b21329dd2b05,12/23/2026 15:30:00,EIA Gasoline Stocks Change,HIGH,USD,Release,0.18,Labor Market
 4eb0e847-d939-4fb5-95e6-d8e4f5147566,12/23/2026 15:30:00,EIA Heating Oil Stocks Change,HIGH,USD,Release,0.18,Labor Market
 cba09b8d-9c27-4cea-9c92-18fab5057394,12/23/2026 18:00:00,20-Year Bond Auction,LOW,USD,Release,0.09,Money and Credit
+e848f502-e72a-4c19-829b-5c8388026f00,12/23/2026 18:00:00,5-year TIPS Auction,LOW,USD,Release,0.09,Money and Credit
 d1e546be-0734-45f0-b9cb-e11a2bedc79c,12/23/2026 18:00:00,Baker Hughes US Oil Rig Count,MEDIUM,USD,Release,0.11,Trade and External
 0cce440a-270e-44b4-8dd3-772e5cfa2d7d,12/24/2026 15:30:00,EIA Natural Gas Storage Change,HIGH,USD,Release,0.18,Labor Market
 68296ca4-2eea-4505-ba99-f1021b927247,12/24/2026 16:30:00,4-Week Bill Auction,LOW,USD,Release,0.09,Money and Credit
