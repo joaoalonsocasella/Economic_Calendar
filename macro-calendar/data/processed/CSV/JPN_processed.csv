@@ -1,10 +1,7 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-ec52750d-878b-403b-9c23-575d7f07b77c,12/23/2026 23:50:00,Corporate Service Price Index (YoY),HIGH,JPY,Release,0.19,Inflation
-9d93b22a-d793-4e55-9c1f-05b84a686972,12/23/2026 23:50:00,Foreign Bond Investment,HIGH,JPY,Release,0.17,Growth
-fa3adea9-d5aa-4f22-b158-2f296f8a76a1,12/23/2026 23:50:00,Foreign Investment in Japan Stocks,HIGH,JPY,Release,0.17,Growth
+f78e4046-819e-4add-9fd6-c2561aaaff16,12/24/2026 03:30:00,BoJ Governor Ueda speech,MEDIUM,JPY,Speech,0.13,Monetary Policy
 8cadaf39-18ea-450f-814a-a5190637d054,12/24/2026 05:00:00,Coincident Index,MEDIUM,JPY,Release,0.11,Trade and External
 365d0dc0-318f-47a0-a5a2-74b3e98cec9c,12/24/2026 05:00:00,Leading Economic Index,MEDIUM,JPY,Release,0.14,Confidence
-f78e4046-819e-4add-9fd6-c2561aaaff16,12/24/2026 06:00:00,BoJ Governor Ueda speech,MEDIUM,JPY,Speech,0.13,Monetary Policy
 e7bd1158-4dac-4d16-bb65-dcc2ce902794,12/24/2026 23:30:00,Jobs / Applicants Ratio,HIGH,JPY,Release,0.18,Labor Market
 f841777e-c6d7-4363-82fe-fe47222c5773,12/24/2026 23:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY,Release,0.19,Inflation
 bcc0c66a-9096-4ce6-af63-09339aa3b722,12/24/2026 23:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY,Release,0.19,Inflation
@@ -28,8 +25,8 @@ dc5f7779-3dba-43a1-ab4b-2cdcc88f381f,01/04/2027 23:50:00,Monetary Base (YoY),HIG
 336a5856-bcae-477d-aeb2-9f028c9d6047,01/06/2027 23:30:00,Labor Cash Earnings (YoY),HIGH,JPY,Release,0.18,Labor Market
 9a2a4091-6ec0-43b5-8255-dfa1725c8db1,01/06/2027 23:50:00,Foreign Bond Investment,HIGH,JPY,Release,0.17,Growth
 332004c8-404a-43d1-8968-fddb729044c6,01/06/2027 23:50:00,Foreign Bond Investment,HIGH,JPY,Release,0.17,Growth
-5bf148fa-1b3d-4aae-ba2c-6d1117b56886,01/06/2027 23:50:00,Foreign Investment in Japan Stocks,HIGH,JPY,Release,0.17,Growth
 d5103a77-0598-4074-8574-20346c5b8128,01/06/2027 23:50:00,Foreign Investment in Japan Stocks,HIGH,JPY,Release,0.17,Growth
+5bf148fa-1b3d-4aae-ba2c-6d1117b56886,01/06/2027 23:50:00,Foreign Investment in Japan Stocks,HIGH,JPY,Release,0.17,Growth
 9db52dc6-6e24-48e0-a6fb-369b2abd8e1d,01/07/2027 00:30:00,Jibun Bank Services PMI,HIGH,JPY,Release,0.17,Growth
 6a6524dd-6e47-4610-a383-f1a1271c735a,01/07/2027 23:30:00,Overall Household Spending (YoY),HIGH,JPY,Release,0.17,Growth
 b3f10eb1-f297-4747-a3dd-db5205c0f72b,01/07/2027 23:50:00,JP Foreign Reserves,LOW,JPY,Release,0.09,Money and Credit
