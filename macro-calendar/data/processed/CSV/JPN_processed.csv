@@ -1,12 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-f78e4046-819e-4add-9fd6-c2561aaaff16,12/24/2026 03:30:00,BoJ Governor Ueda speech,MEDIUM,JPY,Speech,0.13,Monetary Policy
-8cadaf39-18ea-450f-814a-a5190637d054,12/24/2026 05:00:00,Coincident Index,MEDIUM,JPY,Release,0.11,Trade and External
-365d0dc0-318f-47a0-a5a2-74b3e98cec9c,12/24/2026 05:00:00,Leading Economic Index,MEDIUM,JPY,Release,0.14,Confidence
-e7bd1158-4dac-4d16-bb65-dcc2ce902794,12/24/2026 23:30:00,Jobs / Applicants Ratio,HIGH,JPY,Release,0.18,Labor Market
-f841777e-c6d7-4363-82fe-fe47222c5773,12/24/2026 23:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY,Release,0.19,Inflation
-bcc0c66a-9096-4ce6-af63-09339aa3b722,12/24/2026 23:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY,Release,0.19,Inflation
-312b5837-57d5-43bb-9310-57674cdb025c,12/24/2026 23:30:00,Tokyo CPI ex Fresh Food (YoY),HIGH,JPY,Release,0.19,Inflation
-3053aaa5-7ec9-4ec4-98cd-b977fc9f8fb6,12/24/2026 23:30:00,Unemployment Rate,HIGH,JPY,Release,0.18,Labor Market
 b7b39695-8c2c-40e9-a9e9-8fe73561c3b2,12/25/2026 05:00:00,Annualized Housing Starts,LOW,JPY,Release,0.07,Housing
 d0a5cf7e-7b29-4dc4-8a58-606a671fadc1,12/25/2026 05:00:00,Construction Orders (YoY),HIGH,JPY,Release,0.17,Growth
 fceea8be-2a86-4c39-b0a9-a658affaabb3,12/25/2026 05:00:00,Housing Starts (YoY),LOW,JPY,Release,0.07,Housing
