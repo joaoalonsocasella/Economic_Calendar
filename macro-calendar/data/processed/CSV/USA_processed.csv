@@ -22,6 +22,7 @@ b047c1fc-fba9-4594-a72f-2b0381b1f16c,12/30/2026 15:30:00,EIA Distillate Stocks C
 cf674847-fd46-4acb-84d2-f85086648157,12/30/2026 15:30:00,EIA Gasoline Stocks Change,HIGH,USD,Release,0.18,Labor Market
 26f8ae5c-d889-4d98-9700-b7b0b6738188,12/30/2026 15:30:00,EIA Heating Oil Stocks Change,HIGH,USD,Release,0.18,Labor Market
 ae1dd4fc-da7f-47ac-939d-5b40c342bb9f,12/30/2026 18:00:00,Baker Hughes US Oil Rig Count,MEDIUM,USD,Release,0.11,Trade and External
+6c64cbb4-5d70-4064-a298-5880763fe0b5,12/30/2026 19:00:00,FOMC Minutes,MEDIUM,USD,Speech,0.13,Monetary Policy
 c0e1d088-3a3a-4f51-ae8e-40ac7bf9be65,12/31/2026 13:30:00,Continuing Jobless Claims,HIGH,USD,Release,0.18,Labor Market
 0a3b2a6a-1eb0-45e7-b9eb-60b697859588,12/31/2026 13:30:00,Initial Jobless Claims,HIGH,USD,Release,0.18,Labor Market
 4385fefc-0eac-4653-b5c0-168033774ab7,12/31/2026 13:30:00,Initial Jobless Claims 4-week average,HIGH,USD,Release,0.18,Labor Market
@@ -50,8 +51,7 @@ bea0b01f-0356-4f36-9317-0e616c048887,01/06/2027 12:00:00,MBA Mortgage Applicatio
 9493b928-9383-489c-b888-467fd2096f84,01/06/2027 15:30:00,EIA Distillate Stocks Change,HIGH,USD,Release,0.18,Labor Market
 2fe52b32-5152-41e4-8ec2-c0a04466f99c,01/06/2027 15:30:00,EIA Gasoline Stocks Change,HIGH,USD,Release,0.18,Labor Market
 fad9426e-6077-4413-95f5-7f0ace760136,01/06/2027 15:30:00,EIA Heating Oil Stocks Change,HIGH,USD,Release,0.18,Labor Market
-30f82e10-536e-44ab-92d3-870f745bb483,01/06/2027 18:00:00,10-Year Note Auction,LOW,USD,Release,0.09,Money and Credit
-db5befcf-52ee-478b-9e1d-c77775a9eb34,01/06/2027 19:00:00,FOMC Minutes,MEDIUM,USD,Speech,0.13,Monetary Policy
+80d49a52-6a74-4a5a-a0c5-45c456f52274,01/06/2027 18:00:00,Fed's Daly speech,MEDIUM,USD,Speech,0.13,Monetary Policy
 544e5f99-11b1-4315-be1f-228b1e6a68f5,01/07/2027 10:30:00,Challenger Job Cuts,HIGH,USD,Release,0.18,Labor Market
 7346082b-a6d7-423f-a970-64aa2e87384b,01/07/2027 13:30:00,Continuing Jobless Claims,HIGH,USD,Release,0.18,Labor Market
 93ca2172-954a-4f04-9724-c3dd62b1a47e,01/07/2027 13:30:00,Goods and Services Trade Balance,MEDIUM,USD,Release,0.11,Trade and External
@@ -65,7 +65,6 @@ da06b4b7-a3cc-40c2-b641-3961b670cba0,01/07/2027 15:00:00,ISM Services PMI,HIGH,U
 8248d600-9194-465f-aa1f-3a66e7ff1751,01/07/2027 15:00:00,ISM Services Prices Paid,MEDIUM,USD,Release,0.14,Confidence
 3a991a68-4799-4905-994f-929ab6e07a88,01/07/2027 15:30:00,EIA Natural Gas Storage Change,HIGH,USD,Release,0.18,Labor Market
 7b0eb077-27ef-44cb-91db-e1a45dc88952,01/07/2027 16:30:00,4-Week Bill Auction,LOW,USD,Release,0.09,Money and Credit
-d6959b80-f699-4ead-a8a3-85c6940c6564,01/07/2027 20:00:00,Consumer Credit Change,MEDIUM,USD,Release,0.14,Confidence
 0652c2ec-abdd-4bf3-8a4e-09ee31fb3ccf,01/08/2027 13:30:00,Average Hourly Earnings (MoM),HIGH,USD,Release,0.18,Labor Market
 983aad37-8ae4-43cf-a1d3-08640fd76477,01/08/2027 13:30:00,Average Hourly Earnings (YoY),HIGH,USD,Release,0.18,Labor Market
 17779eea-21c5-474c-a6cf-2cea57f3669d,01/08/2027 13:30:00,Average Weekly Hours,HIGH,USD,Release,0.18,Labor Market
@@ -79,6 +78,7 @@ bb085c3f-e76c-468c-8e88-1e4512eca9e1,01/08/2027 15:00:00,UoM 1-year Consumer Inf
 0f94da05-4206-45a8-8ecf-18c168a5c79e,01/08/2027 15:00:00,UoM 5-year Consumer Inflation Expectation,MEDIUM,USD,Release,0.14,Confidence
 536986db-be7d-4d8f-a07d-77b7db434df3,01/08/2027 15:00:00,Wholesale Inventories,MEDIUM,USD,Release,0.11,Trade and External
 f30afd9c-03a7-49c4-b42b-5503d1c8c646,01/08/2027 18:00:00,Baker Hughes US Oil Rig Count,MEDIUM,USD,Release,0.11,Trade and External
+d6959b80-f699-4ead-a8a3-85c6940c6564,01/08/2027 20:00:00,Consumer Credit Change,MEDIUM,USD,Release,0.14,Confidence
 22b88b9a-7ef7-4e81-ad56-b6dfb62309c6,01/08/2027 20:30:00,CFTC Gold NC Net Positions,LOW,USD,Release,0.09,Money and Credit
 72019245-f962-4e85-ae05-cacc0b2d8021,01/08/2027 20:30:00,CFTC Oil NC Net Positions,MEDIUM,USD,Release,0.11,Trade and External
 260ce50c-7bf1-4bf6-86a9-903afc5c6db1,01/08/2027 20:30:00,CFTC S&P 500 NC Net Positions,LOW,USD,Release,0.09,Money and Credit
@@ -89,24 +89,22 @@ f30afd9c-03a7-49c4-b42b-5503d1c8c646,01/08/2027 18:00:00,Baker Hughes US Oil Rig
 ac5333e8-da45-4233-acbd-55374ed50450,01/12/2027 13:15:00,ADP Employment Change 4-week average,HIGH,USD,Release,0.18,Labor Market
 1442a687-00b5-49de-b46f-4c9abe6d7cf7,01/12/2027 13:55:00,Redbook Index (YoY),HIGH,USD,Release,0.17,Growth
 08041b3d-d564-4b20-917c-03c83db4361d,01/12/2027 15:00:00,RealClearMarkets/TIPP Economic Optimism (MoM),HIGH,USD,Release,0.19,Inflation
+22c092f1-44ee-407c-a203-aed590c51122,01/12/2027 17:00:00,USDA WASDE Report,HIGH,USD,Release,0.2,Monetary Policy
+30f82e10-536e-44ab-92d3-870f745bb483,01/12/2027 18:00:00,10-Year Note Auction,LOW,USD,Release,0.09,Money and Credit
 6c56ddc7-1167-429d-890b-93f6082dd75a,01/12/2027 19:00:00,Monthly Budget Statement,HIGH,USD,Release,0.2,Monetary Policy
 0982e0c6-cdf8-43d0-8604-b71a194b5e23,01/12/2027 21:30:00,API Weekly Crude Oil Stock,MEDIUM,USD,Release,0.11,Trade and External
 d714d231-a054-47bc-ab3b-7e0d5423f182,01/13/2027 12:00:00,MBA Mortgage Applications,LOW,USD,Release,0.09,Money and Credit
-135822a9-bd43-403d-ac36-649bcb51e21b,01/13/2027 13:30:00,Producer Price Index (MoM),HIGH,USD,Release,0.19,Inflation
-fd6f7695-63a9-4d3b-96e3-86386cdc70ce,01/13/2027 13:30:00,Producer Price Index (YoY),HIGH,USD,Release,0.19,Inflation
-e6799b19-9dc8-4760-b966-683d1b5c5b8d,01/13/2027 13:30:00,Producer Price Index ex Food & Energy (MoM),HIGH,USD,Release,0.19,Inflation
-72d17361-91b6-424a-ac84-b02edfa0eaa5,01/13/2027 13:30:00,Producer Price Index ex Food & Energy (YoY),MEDIUM,USD,Release,0.11,Trade and External
+8b587f98-a24c-4fb3-9a02-2eac50afc7e2,01/13/2027 13:30:00,Consumer Price Index (MoM),HIGH,USD,Release,0.19,Inflation
+f997a3c2-69c3-4785-b3cf-0fd2365f6cbf,01/13/2027 13:30:00,Consumer Price Index (YoY),HIGH,USD,Release,0.19,Inflation
+f98f0317-666c-4e30-87e4-808460864f99,01/13/2027 13:30:00,Consumer Price Index Core s.a,HIGH,USD,Release,0.19,Inflation
+02c6975e-eef6-43d8-8b6a-c2f2ef1f3c4b,01/13/2027 13:30:00,Consumer Price Index ex Food & Energy (MoM),HIGH,USD,Release,0.19,Inflation
+d7916369-143f-4fc8-9ecd-a5a7cefb90c2,01/13/2027 13:30:00,Consumer Price Index ex Food & Energy (YoY),MEDIUM,USD,Release,0.11,Trade and External
+e3887aca-7a99-4036-96c3-896c58390926,01/13/2027 13:30:00,Consumer Price Index n.s.a (MoM),HIGH,USD,Release,0.19,Inflation
 a04de9ad-22da-4a98-8446-c9b350ce3097,01/13/2027 15:30:00,EIA Crude Oil Stocks Change,MEDIUM,USD,Release,0.11,Trade and External
 c0c2234c-22e9-476f-81da-03e51ff44353,01/13/2027 15:30:00,EIA Distillate Stocks Change,HIGH,USD,Release,0.18,Labor Market
 e5b92c80-9eb6-402d-9450-32f9bfc371e5,01/13/2027 15:30:00,EIA Gasoline Stocks Change,HIGH,USD,Release,0.18,Labor Market
 5589d1cc-d681-4237-958c-3f227af7cbf3,01/13/2027 15:30:00,EIA Heating Oil Stocks Change,HIGH,USD,Release,0.18,Labor Market
 51560ab0-b98e-455d-b488-45c90377adbc,01/13/2027 18:00:00,30-Year Bond Auction,LOW,USD,Release,0.09,Money and Credit
-8b587f98-a24c-4fb3-9a02-2eac50afc7e2,01/14/2027 13:30:00,Consumer Price Index (MoM),HIGH,USD,Release,0.19,Inflation
-f997a3c2-69c3-4785-b3cf-0fd2365f6cbf,01/14/2027 13:30:00,Consumer Price Index (YoY),HIGH,USD,Release,0.19,Inflation
-f98f0317-666c-4e30-87e4-808460864f99,01/14/2027 13:30:00,Consumer Price Index Core s.a,HIGH,USD,Release,0.19,Inflation
-02c6975e-eef6-43d8-8b6a-c2f2ef1f3c4b,01/14/2027 13:30:00,Consumer Price Index ex Food & Energy (MoM),HIGH,USD,Release,0.19,Inflation
-d7916369-143f-4fc8-9ecd-a5a7cefb90c2,01/14/2027 13:30:00,Consumer Price Index ex Food & Energy (YoY),MEDIUM,USD,Release,0.11,Trade and External
-e3887aca-7a99-4036-96c3-896c58390926,01/14/2027 13:30:00,Consumer Price Index n.s.a (MoM),HIGH,USD,Release,0.19,Inflation
 e3cc6793-b740-4273-90ad-550b4c639e03,01/14/2027 13:30:00,Continuing Jobless Claims,HIGH,USD,Release,0.18,Labor Market
 5d05fa87-054f-4edd-8c8d-17a383d0c04a,01/14/2027 13:30:00,Export Price Index (MoM),MEDIUM,USD,Release,0.11,Trade and External
 78a6a420-8d61-4e71-8046-6651c346869c,01/14/2027 13:30:00,Export Price Index (YoY),MEDIUM,USD,Release,0.11,Trade and External
@@ -114,6 +112,10 @@ e3cc6793-b740-4273-90ad-550b4c639e03,01/14/2027 13:30:00,Continuing Jobless Clai
 06f89bea-e902-42a3-9a8f-411a11a284b5,01/14/2027 13:30:00,Import Price Index (YoY),MEDIUM,USD,Release,0.11,Trade and External
 5d24f77b-6de2-4790-b0a6-421e3c7041ae,01/14/2027 13:30:00,Initial Jobless Claims,HIGH,USD,Release,0.18,Labor Market
 3e5f9bd8-8454-4ea2-a2f3-beb29c8d9400,01/14/2027 13:30:00,Initial Jobless Claims 4-week average,HIGH,USD,Release,0.18,Labor Market
+135822a9-bd43-403d-ac36-649bcb51e21b,01/14/2027 13:30:00,Producer Price Index (MoM),HIGH,USD,Release,0.19,Inflation
+fd6f7695-63a9-4d3b-96e3-86386cdc70ce,01/14/2027 13:30:00,Producer Price Index (YoY),HIGH,USD,Release,0.19,Inflation
+e6799b19-9dc8-4760-b966-683d1b5c5b8d,01/14/2027 13:30:00,Producer Price Index ex Food & Energy (MoM),HIGH,USD,Release,0.19,Inflation
+72d17361-91b6-424a-ac84-b02edfa0eaa5,01/14/2027 13:30:00,Producer Price Index ex Food & Energy (YoY),MEDIUM,USD,Release,0.11,Trade and External
 d996ee37-1162-4bc5-a45e-cd23eb3312b8,01/14/2027 15:30:00,EIA Natural Gas Storage Change,HIGH,USD,Release,0.18,Labor Market
 d12ffba5-25f4-4b80-adc6-dee3ede6317d,01/14/2027 16:30:00,4-Week Bill Auction,LOW,USD,Release,0.09,Money and Credit
 121f2acd-118c-424c-a7eb-06803fceec6d,01/15/2027 13:30:00,NY Empire State Manufacturing Index,HIGH,USD,Release,0.17,Growth
@@ -283,6 +285,7 @@ c5df3857-71e0-43f4-8718-a2c4b360cf95,02/10/2027 15:00:00,Business Inventories,HI
 49aa4d72-3e6c-48b1-be05-fd2a1fe70b8b,02/10/2027 15:30:00,EIA Distillate Stocks Change,HIGH,USD,Release,0.18,Labor Market
 c930dffa-2a47-4fda-9981-fe01e4d1beb8,02/10/2027 15:30:00,EIA Gasoline Stocks Change,HIGH,USD,Release,0.18,Labor Market
 b9763f11-8df0-44cc-afd6-ef93dae5f77d,02/10/2027 15:30:00,EIA Heating Oil Stocks Change,HIGH,USD,Release,0.18,Labor Market
+4d3138ce-e4a1-4a0e-9abd-17c03f5b01a7,02/10/2027 17:00:00,USDA WASDE Report,HIGH,USD,Release,0.2,Monetary Policy
 a3f05b05-dbd2-4956-b12f-08c0e929c6d0,02/10/2027 18:00:00,10-Year Note Auction,LOW,USD,Release,0.09,Money and Credit
 51d66c91-5359-4583-82a4-6400f9463f30,02/11/2027 13:30:00,Consumer Price Index (MoM),HIGH,USD,Release,0.19,Inflation
 3a3d2bb2-1ffa-41f2-9689-21a7a871b85d,02/11/2027 13:30:00,Consumer Price Index (YoY),HIGH,USD,Release,0.19,Inflation
@@ -472,6 +475,7 @@ dd9e132f-eefc-4538-b684-7d182b9bedc5,03/10/2027 15:30:00,EIA Crude Oil Stocks Ch
 40ddf090-fd9c-4003-bd62-4239d445cf66,03/10/2027 15:30:00,EIA Distillate Stocks Change,HIGH,USD,Release,0.18,Labor Market
 b43e1fa8-e1f7-405c-a99b-16ce9a9b5806,03/10/2027 15:30:00,EIA Gasoline Stocks Change,HIGH,USD,Release,0.18,Labor Market
 7a0d1c71-05cd-4cc0-a3b4-6acc18beaa3c,03/10/2027 15:30:00,EIA Heating Oil Stocks Change,HIGH,USD,Release,0.18,Labor Market
+a570f8ea-8610-4df7-9dd1-6bd803faaeb6,03/10/2027 17:00:00,USDA WASDE Report,HIGH,USD,Release,0.2,Monetary Policy
 16144ca7-079c-4116-a3da-9312a114812b,03/10/2027 18:00:00,10-Year Note Auction,LOW,USD,Release,0.09,Money and Credit
 6208c036-3009-4686-bf83-9d9bd765c343,03/11/2027 13:30:00,Consumer Price Index (MoM),HIGH,USD,Release,0.19,Inflation
 2f332c01-d972-4c54-aeb1-e6eef67e5d9d,03/11/2027 13:30:00,Consumer Price Index (YoY),HIGH,USD,Release,0.19,Inflation
@@ -678,6 +682,7 @@ f2d06de5-f9f3-408b-afb4-cb1093ec6cd0,04/08/2027 12:30:00,Continuing Jobless Clai
 063ac140-749b-4774-b1db-82c207098a3c,04/09/2027 14:00:00,UoM 1-year Consumer Inflation Expectations,MEDIUM,USD,Release,0.14,Confidence
 5b0578ce-b7e4-47c5-9b1e-107040a73286,04/09/2027 14:00:00,UoM 5-year Consumer Inflation Expectation,MEDIUM,USD,Release,0.14,Confidence
 28c715de-4c84-4c71-b390-491addd0b0ef,04/09/2027 14:00:00,Wholesale Inventories,MEDIUM,USD,Release,0.11,Trade and External
+789db231-a61a-4591-9db2-dc3667b27b81,04/09/2027 16:00:00,USDA WASDE Report,HIGH,USD,Release,0.2,Monetary Policy
 9d392290-8796-4f22-9c71-adc125825d1e,04/09/2027 17:00:00,Baker Hughes US Oil Rig Count,MEDIUM,USD,Release,0.11,Trade and External
 0b552089-d283-4faf-a509-17efaead523c,04/09/2027 19:30:00,CFTC Gold NC Net Positions,LOW,USD,Release,0.09,Money and Credit
 493296a0-9e7e-4c8d-bda9-551140d276ae,04/09/2027 19:30:00,CFTC Oil NC Net Positions,MEDIUM,USD,Release,0.11,Trade and External
@@ -888,6 +893,7 @@ ea72cdc1-94b3-4e8a-a101-dbdeab817d42,05/12/2027 12:30:00,Consumer Price Index ex
 7b1ed986-2876-4dce-87e7-60528770057c,05/12/2027 14:30:00,EIA Distillate Stocks Change,HIGH,USD,Release,0.18,Labor Market
 deff8f17-aac0-4492-acc4-ece11720082e,05/12/2027 14:30:00,EIA Gasoline Stocks Change,HIGH,USD,Release,0.18,Labor Market
 7b33f864-bf48-4c6f-bb89-806b8635ee8e,05/12/2027 14:30:00,EIA Heating Oil Stocks Change,HIGH,USD,Release,0.18,Labor Market
+4edb4830-cadd-4c2c-b176-1db6a94ea2a7,05/12/2027 16:00:00,USDA WASDE Report,HIGH,USD,Release,0.2,Monetary Policy
 6a217521-ef5a-4e28-996b-ad432ebc750e,05/12/2027 17:00:00,10-Year Note Auction,LOW,USD,Release,0.09,Money and Credit
 e821491e-e135-4e13-8b56-8a908103e300,05/13/2027 12:30:00,Continuing Jobless Claims,HIGH,USD,Release,0.18,Labor Market
 7bb627fa-f2ca-46b5-bf09-9a09f62dcfa1,05/13/2027 12:30:00,Export Price Index (MoM),MEDIUM,USD,Release,0.11,Trade and External
@@ -1098,6 +1104,7 @@ aff136d4-e99a-477e-ac8d-c0321de14745,06/10/2027 18:00:00,Monthly Budget Statemen
 0505805d-bd9a-446e-b219-6ccbbab8a284,06/11/2027 14:00:00,Michigan Consumer Sentiment Index,MEDIUM,USD,Release,0.14,Confidence
 b1af97fc-fc25-4834-982b-91b4372a6aba,06/11/2027 14:00:00,UoM 1-year Consumer Inflation Expectations,MEDIUM,USD,Release,0.14,Confidence
 bbb8b1f0-184e-4942-bbe7-504ca9104985,06/11/2027 14:00:00,UoM 5-year Consumer Inflation Expectation,MEDIUM,USD,Release,0.14,Confidence
+e7481d4c-b547-4dae-874e-d1cd72da9798,06/11/2027 16:00:00,USDA WASDE Report,HIGH,USD,Release,0.2,Monetary Policy
 b541fab3-82fa-49a7-a269-0416bfd58181,06/11/2027 17:00:00,Baker Hughes US Oil Rig Count,MEDIUM,USD,Release,0.11,Trade and External
 45eec099-a9bc-4642-a52e-12cd9402422b,06/11/2027 19:30:00,CFTC Gold NC Net Positions,LOW,USD,Release,0.09,Money and Credit
 c7368ec7-46fb-4b7a-a783-1f0fb3471a95,06/11/2027 19:30:00,CFTC Oil NC Net Positions,MEDIUM,USD,Release,0.11,Trade and External
@@ -1277,6 +1284,7 @@ b775c3f7-2413-4b4d-8162-0cbcc265f6d8,07/08/2027 17:00:00,30-Year Bond Auction,LO
 48147bdf-d397-441d-92aa-c15856c91419,07/09/2027 14:00:00,Michigan Consumer Sentiment Index,MEDIUM,USD,Release,0.14,Confidence
 186ee62e-c398-4e83-954d-f8bd3d08a0e7,07/09/2027 14:00:00,UoM 1-year Consumer Inflation Expectations,MEDIUM,USD,Release,0.14,Confidence
 f2dc507e-9d83-4a12-977a-97b0109de5a6,07/09/2027 14:00:00,UoM 5-year Consumer Inflation Expectation,MEDIUM,USD,Release,0.14,Confidence
+ceeea0c9-243f-48fe-93cf-8292e8336dc6,07/09/2027 16:00:00,USDA WASDE Report,HIGH,USD,Release,0.2,Monetary Policy
 8c3d4c98-d5bc-4d12-8db1-646a51338680,07/09/2027 17:00:00,Baker Hughes US Oil Rig Count,MEDIUM,USD,Release,0.11,Trade and External
 ad59d41b-3d75-418e-b9ea-b06eb8940f0e,07/09/2027 19:30:00,CFTC Gold NC Net Positions,LOW,USD,Release,0.09,Money and Credit
 00adabfd-7564-414c-975b-ba1d951e339e,07/09/2027 19:30:00,CFTC Oil NC Net Positions,MEDIUM,USD,Release,0.11,Trade and External
@@ -1495,6 +1503,7 @@ c452af6f-2501-40e9-a0fb-baa9a7334358,08/12/2027 14:00:00,Existing Home Sales Cha
 a1d254e2-f1c2-4561-b322-55090ab023d3,08/12/2027 14:00:00,Wholesale Inventories,MEDIUM,USD,Release,0.11,Trade and External
 4bdf1777-1869-4725-a9e3-bfc2cfd92317,08/12/2027 14:30:00,EIA Natural Gas Storage Change,HIGH,USD,Release,0.18,Labor Market
 4efe9c1f-2a63-4191-92f4-a9dc75c28101,08/12/2027 15:30:00,4-Week Bill Auction,LOW,USD,Release,0.09,Money and Credit
+66e5b46b-48ea-4314-96ee-dce38ca4fc1e,08/12/2027 16:00:00,USDA WASDE Report,HIGH,USD,Release,0.2,Monetary Policy
 30d4aad4-ebe5-4471-8c9d-4d891059bcd7,08/12/2027 17:00:00,30-Year Bond Auction,LOW,USD,Release,0.09,Money and Credit
 24eb4c65-9325-4e41-98e1-7d0d86ecfac3,08/13/2027 12:30:00,Export Price Index (MoM),MEDIUM,USD,Release,0.11,Trade and External
 9094af66-aee1-4fa1-b1b0-d4370aa7c9be,08/13/2027 12:30:00,Export Price Index (YoY),MEDIUM,USD,Release,0.11,Trade and External
@@ -1684,6 +1693,7 @@ be301c66-be0e-4105-acb1-eeef2ed5a7ec,09/10/2027 14:00:00,Michigan Consumer Expec
 49c7651f-873c-48db-9615-a4efaa7f5128,09/10/2027 14:00:00,Michigan Consumer Sentiment Index,MEDIUM,USD,Release,0.14,Confidence
 34c20dd2-5143-4a3e-98cc-0d10458f2bdf,09/10/2027 14:00:00,UoM 1-year Consumer Inflation Expectations,MEDIUM,USD,Release,0.14,Confidence
 9d1ed382-7730-4dd3-a13c-c7af4e5ebf50,09/10/2027 14:00:00,UoM 5-year Consumer Inflation Expectation,MEDIUM,USD,Release,0.14,Confidence
+959e521e-e77f-4c69-bad3-f0f152e801b4,09/10/2027 16:00:00,USDA WASDE Report,HIGH,USD,Release,0.2,Monetary Policy
 0eace80c-9091-4a89-b233-d0a46c26ed19,09/10/2027 17:00:00,Baker Hughes US Oil Rig Count,MEDIUM,USD,Release,0.11,Trade and External
 bdb07bee-d9cc-4a6b-ba02-c6401371ef15,09/10/2027 18:00:00,Monthly Budget Statement,HIGH,USD,Release,0.2,Monetary Policy
 a1b1f723-9e5a-4284-b03c-491dc7a31996,09/10/2027 19:30:00,CFTC Gold NC Net Positions,LOW,USD,Release,0.09,Money and Credit
@@ -1875,6 +1885,7 @@ d6fe360a-7926-4455-b777-290314ad789d,10/07/2027 19:00:00,Consumer Credit Change,
 d7a88cbd-d48d-45eb-9c04-57dca39a039a,10/08/2027 14:00:00,UoM 1-year Consumer Inflation Expectations,MEDIUM,USD,Release,0.14,Confidence
 c540ce04-72b6-438f-a301-90e4dcda4f46,10/08/2027 14:00:00,UoM 5-year Consumer Inflation Expectation,MEDIUM,USD,Release,0.14,Confidence
 36aa5737-9d9f-419f-982a-d27f31643fa6,10/08/2027 14:00:00,Wholesale Inventories,MEDIUM,USD,Release,0.11,Trade and External
+980b7a35-3b6d-451c-9899-a5135e350907,10/08/2027 16:00:00,USDA WASDE Report,HIGH,USD,Release,0.2,Monetary Policy
 a56d9638-11fb-4583-bd16-35614c228e3e,10/08/2027 17:00:00,Baker Hughes US Oil Rig Count,MEDIUM,USD,Release,0.11,Trade and External
 8f2337cd-36cf-4fd1-9013-bf3c6b9eb2c5,10/08/2027 19:30:00,CFTC Gold NC Net Positions,LOW,USD,Release,0.09,Money and Credit
 dd820f32-b016-4ad1-9bd1-7e2fdac8508b,10/08/2027 19:30:00,CFTC Oil NC Net Positions,MEDIUM,USD,Release,0.11,Trade and External
@@ -2078,6 +2089,7 @@ b11f0023-8c52-4b2a-b39b-81c8adefc8d7,11/09/2027 21:30:00,API Weekly Crude Oil St
 a0f7af49-34a5-4083-a081-c559c4e773ee,11/10/2027 15:30:00,EIA Gasoline Stocks Change,HIGH,USD,Release,0.18,Labor Market
 191b77a5-b639-4af0-b8c9-fc94f7ced4a3,11/10/2027 15:30:00,EIA Heating Oil Stocks Change,HIGH,USD,Release,0.18,Labor Market
 eb3f7e60-fec2-4fc9-9e3f-3b46c8118bd1,11/10/2027 17:00:00,EIA Natural Gas Storage Change,HIGH,USD,Release,0.18,Labor Market
+4569a257-c819-4d66-9cc7-52e638128f64,11/10/2027 17:00:00,USDA WASDE Report,HIGH,USD,Release,0.2,Monetary Policy
 6896047b-665d-4390-aa5e-fd25e02b4003,11/10/2027 18:00:00,10-Year Note Auction,LOW,USD,Release,0.09,Money and Credit
 b971e5f0-d10c-4e68-9416-c17fe73c47ed,11/11/2027 13:30:00,Consumer Price Index (MoM),HIGH,USD,Release,0.19,Inflation
 4dc044bb-f81f-4d2b-9b22-59f823bc12ac,11/11/2027 13:30:00,Consumer Price Index (YoY),HIGH,USD,Release,0.19,Inflation
@@ -2292,6 +2304,7 @@ d239ec6e-faad-4427-81be-e988ef4a0221,12/10/2027 13:30:00,Consumer Price Index Co
 5cf2158d-d8d0-4421-a559-a71ed81d4c02,12/10/2027 13:30:00,Consumer Price Index ex Food & Energy (MoM),HIGH,USD,Release,0.19,Inflation
 ec04cf50-1172-4794-95a5-027f38286778,12/10/2027 13:30:00,Consumer Price Index ex Food & Energy (YoY),MEDIUM,USD,Release,0.11,Trade and External
 aebfef74-6397-4f7a-8384-ba3988f26cc2,12/10/2027 13:30:00,Consumer Price Index n.s.a (MoM),HIGH,USD,Release,0.19,Inflation
+eafe38fe-c57e-42e6-809d-78f873dfc31f,12/10/2027 17:00:00,USDA WASDE Report,HIGH,USD,Release,0.2,Monetary Policy
 581a8aa7-f398-4c00-b4ad-d4d9223dde46,12/10/2027 18:00:00,Baker Hughes US Oil Rig Count,MEDIUM,USD,Release,0.11,Trade and External
 32a776b5-d3f3-4e99-af46-5c9ec587ecdb,12/10/2027 19:00:00,Monthly Budget Statement,HIGH,USD,Release,0.2,Monetary Policy
 841aac74-73a4-45b1-822a-60dc2d40a1ad,12/10/2027 20:30:00,CFTC Gold NC Net Positions,LOW,USD,Release,0.09,Money and Credit
