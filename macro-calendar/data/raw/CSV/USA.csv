@@ -1,18 +1,7 @@
 Id,Start,Name,Impact,Currency
-61ada45f-92fc-479c-bec0-6a161ba472f9,12/28/2026 13:30:00,Goods Trade Balance,LOW,USD
-94893656-545f-479e-b475-1a36f05cd3c0,12/28/2026 13:30:00,Wholesale Inventories,LOW,USD
-a3d052fb-2495-47fd-8775-871a121fa26f,12/28/2026 15:30:00,Dallas Fed Manufacturing Business Index,LOW,USD
-5d241340-5500-4c6b-b933-0ac9023f5504,12/28/2026 16:30:00,3-Month Bill Auction,LOW,USD
-7f1d8626-73c9-4ac7-abc5-3e9fb2d08c6a,12/28/2026 16:30:00,6-Month Bill Auction,LOW,USD
-8edd5b5d-4593-4212-9938-8a2ebdba6d78,12/28/2026 18:00:00,2-Year Note Auction,LOW,USD
-c6c4e68f-a915-4646-a3d1-a63bdfa5fe5d,12/28/2026 18:00:00,5-Year Note Auction,LOW,USD
-db19dc43-ecbf-408e-993e-20b8bd110d14,12/28/2026 20:30:00,CFTC Gold NC Net Positions,LOW,USD
-755de4ed-c75a-4270-843e-9813a9c8eed7,12/28/2026 20:30:00,CFTC Oil NC Net Positions,LOW,USD
-67c320ce-9f47-4112-8c81-c25cfb5e58b1,12/28/2026 20:30:00,CFTC S&P 500 NC Net Positions,LOW,USD
-90f77d6c-b275-4a23-a5e6-3c624ab8a679,12/29/2026 13:55:00,Redbook Index (YoY),LOW,USD
 2cd9a1db-94c0-49cf-aa1c-75f2af145270,12/29/2026 14:00:00,Housing Price Index (MoM),MEDIUM,USD
 3b3e4fe9-88bb-449b-90cf-d2b16cf2209e,12/29/2026 14:00:00,S&P/Case-Shiller Home Price Indices (YoY),LOW,USD
-c284b768-1462-4025-bb2d-9c2408acc0e4,12/29/2026 15:00:00,Consumer Confidence,MEDIUM,USD
+90f77d6c-b275-4a23-a5e6-3c624ab8a679,12/29/2026 14:05:00,Redbook Index (YoY),LOW,USD
 77bb9962-9137-4a9e-b0eb-20c745a0c548,12/29/2026 18:00:00,7-Year Note Auction,LOW,USD
 4ff084fd-1814-4401-88c5-0def12e0d1a4,12/29/2026 21:30:00,API Weekly Crude Oil Stock,LOW,USD
 325856e3-fb8e-497b-ad9f-9afc9dbce72b,12/30/2026 12:00:00,MBA Mortgage Applications,LOW,USD
@@ -45,6 +34,7 @@ aa5d6a14-d213-4ec0-ba62-f26596db3c2d,01/05/2027 15:00:00,ISM Manufacturing New O
 4001bbbe-8fe1-451a-aa50-ee515f4fcc70,01/05/2027 21:30:00,API Weekly Crude Oil Stock,LOW,USD
 bea0b01f-0356-4f36-9317-0e616c048887,01/06/2027 12:00:00,MBA Mortgage Applications,LOW,USD
 124d9773-9579-4afa-8bc1-0ebf0e48c525,01/06/2027 13:15:00,ADP Employment Change,HIGH,USD
+48002cb4-4d76-4408-a455-75c9a138e04d,01/06/2027 13:30:00,Fed's Barkin speech,MEDIUM,USD
 693858c9-a05e-4208-8353-a6b7ead42782,01/06/2027 14:45:00,S&P Global Composite PMI,MEDIUM,USD
 80c22502-0607-46f6-a10b-55d39aa3c835,01/06/2027 14:45:00,S&P Global Services PMI,LOW,USD
 0e5e5ee4-17af-4263-a4aa-a6a179682bd3,01/06/2027 15:30:00,EIA Crude Oil Stocks Change,LOW,USD
@@ -72,6 +62,7 @@ da06b4b7-a3cc-40c2-b641-3961b670cba0,01/07/2027 15:00:00,ISM Services PMI,HIGH,U
 14cabcee-65bb-4584-89f0-c77bf5452f78,01/08/2027 13:30:00,Nonfarm Payrolls,HIGH,USD
 984c1b4b-3f98-4387-afd2-6c2d58d679ad,01/08/2027 13:30:00,U6 Underemployment Rate,MEDIUM,USD
 b9c4d656-c336-4c49-bd86-088615ad9fc0,01/08/2027 13:30:00,Unemployment Rate,MEDIUM,USD
+c284b768-1462-4025-bb2d-9c2408acc0e4,01/08/2027 15:00:00,Consumer Confidence,MEDIUM,USD
 425d30d6-5fd7-4f03-b51c-c35f18f8dbf0,01/08/2027 15:00:00,Michigan Consumer Expectations Index,MEDIUM,USD
 744ee24d-ad3c-4701-86ec-4965b324a3f2,01/08/2027 15:00:00,Michigan Consumer Sentiment Index,HIGH,USD
 bb085c3f-e76c-468c-8e88-1e4512eca9e1,01/08/2027 15:00:00,UoM 1-year Consumer Inflation Expectations,MEDIUM,USD
@@ -104,12 +95,9 @@ a04de9ad-22da-4a98-8446-c9b350ce3097,01/13/2027 15:30:00,EIA Crude Oil Stocks Ch
 c0c2234c-22e9-476f-81da-03e51ff44353,01/13/2027 15:30:00,EIA Distillate Stocks Change,LOW,USD
 e5b92c80-9eb6-402d-9450-32f9bfc371e5,01/13/2027 15:30:00,EIA Gasoline Stocks Change,LOW,USD
 5589d1cc-d681-4237-958c-3f227af7cbf3,01/13/2027 15:30:00,EIA Heating Oil Stocks Change,LOW,USD
+e952d6e5-283d-4094-8389-aa4dc539a07a,01/13/2027 16:00:00,Fed's Goolsbee speech,MEDIUM,USD
 51560ab0-b98e-455d-b488-45c90377adbc,01/13/2027 18:00:00,30-Year Bond Auction,LOW,USD
 e3cc6793-b740-4273-90ad-550b4c639e03,01/14/2027 13:30:00,Continuing Jobless Claims,LOW,USD
-5d05fa87-054f-4edd-8c8d-17a383d0c04a,01/14/2027 13:30:00,Export Price Index (MoM),LOW,USD
-78a6a420-8d61-4e71-8046-6651c346869c,01/14/2027 13:30:00,Export Price Index (YoY),LOW,USD
-2b019fae-3ab8-41b4-815e-614a4b94fc72,01/14/2027 13:30:00,Import Price Index (MoM),LOW,USD
-06f89bea-e902-42a3-9a8f-411a11a284b5,01/14/2027 13:30:00,Import Price Index (YoY),LOW,USD
 5d24f77b-6de2-4790-b0a6-421e3c7041ae,01/14/2027 13:30:00,Initial Jobless Claims,MEDIUM,USD
 3e5f9bd8-8454-4ea2-a2f3-beb29c8d9400,01/14/2027 13:30:00,Initial Jobless Claims 4-week average,LOW,USD
 135822a9-bd43-403d-ac36-649bcb51e21b,01/14/2027 13:30:00,Producer Price Index (MoM),MEDIUM,USD
@@ -118,6 +106,10 @@ e6799b19-9dc8-4760-b966-683d1b5c5b8d,01/14/2027 13:30:00,Producer Price Index ex
 72d17361-91b6-424a-ac84-b02edfa0eaa5,01/14/2027 13:30:00,Producer Price Index ex Food & Energy (YoY),HIGH,USD
 d996ee37-1162-4bc5-a45e-cd23eb3312b8,01/14/2027 15:30:00,EIA Natural Gas Storage Change,LOW,USD
 d12ffba5-25f4-4b80-adc6-dee3ede6317d,01/14/2027 16:30:00,4-Week Bill Auction,LOW,USD
+5d05fa87-054f-4edd-8c8d-17a383d0c04a,01/15/2027 13:30:00,Export Price Index (MoM),LOW,USD
+78a6a420-8d61-4e71-8046-6651c346869c,01/15/2027 13:30:00,Export Price Index (YoY),LOW,USD
+2b019fae-3ab8-41b4-815e-614a4b94fc72,01/15/2027 13:30:00,Import Price Index (MoM),LOW,USD
+06f89bea-e902-42a3-9a8f-411a11a284b5,01/15/2027 13:30:00,Import Price Index (YoY),LOW,USD
 121f2acd-118c-424c-a7eb-06803fceec6d,01/15/2027 13:30:00,NY Empire State Manufacturing Index,MEDIUM,USD
 2d3c413c-3bbb-4eba-9564-829cece732c8,01/15/2027 13:30:00,Retail Sales (MoM),HIGH,USD
 b087325a-8f33-4118-99e2-bcb4dfffb82a,01/15/2027 13:30:00,Retail Sales (YoY),LOW,USD

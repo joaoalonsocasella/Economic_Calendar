@@ -1,5 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-f7172829-8b51-4a7d-9300-fbcc8c30c5cf,12/28/2026 20:30:00,CFTC AUD NC Net Positions,LOW,AUD,Release,0.09,Money and Credit
 1790c4db-9df8-4ec8-b816-63602e9d5639,01/03/2027 22:00:00,S&P Global Manufacturing PMI,HIGH,AUD,Release,0.17,Growth
 8d3fd9a3-597e-40b0-bd21-10ea8db87393,01/04/2027 05:30:00,RBA Commodity Index SDR (YoY),HIGH,AUD,Release,0.19,Inflation
 c944fa52-dd45-4528-8cb8-086fdcf29752,01/04/2027 20:30:00,CFTC AUD NC Net Positions,LOW,AUD,Release,0.09,Money and Credit
@@ -20,13 +19,13 @@ ce259526-bebd-4549-a2bc-fc6a5a0358e3,01/11/2027 00:30:00,Exports (MoM),MEDIUM,AU
 8afe888b-97f4-4c7a-a2d7-b5f9ab988f71,01/11/2027 00:30:00,Trade Balance (MoM),MEDIUM,AUD,Release,0.11,Trade and External
 c30d988b-257b-4a94-a721-3f679290f00f,01/11/2027 23:30:00,Westpac Consumer Confidence,MEDIUM,AUD,Release,0.14,Confidence
 4443dfe5-a1f5-41a4-873f-7597333b9a9b,01/14/2027 00:00:00,Consumer Inflation Expectations,MEDIUM,AUD,Release,0.14,Confidence
-6a70bc4e-0c10-44ef-ab1a-de8d0c43dc71,01/14/2027 00:30:00,Employment Change s.a.,HIGH,AUD,Release,0.18,Labor Market
-78a42937-7610-4749-a236-9bec7573e916,01/14/2027 00:30:00,Full-Time Employment,HIGH,AUD,Release,0.18,Labor Market
 dfdad8b4-129c-4f76-ad5f-a1c265de3c20,01/14/2027 00:30:00,Part-Time Employment,HIGH,AUD,Release,0.18,Labor Market
-2b74f7ab-b503-4dce-91b8-eeff4cb4c75f,01/14/2027 00:30:00,Participation Rate,HIGH,AUD,Release,0.18,Labor Market
-5cf0828e-3aad-4d30-bc6e-2f54015d69ae,01/14/2027 00:30:00,Unemployment Rate s.a.,HIGH,AUD,Release,0.18,Labor Market
 4ed1e06e-b765-4e01-868d-e5d2ea5c8f7e,01/15/2027 20:30:00,CFTC AUD NC Net Positions,LOW,AUD,Release,0.09,Money and Credit
 1d7e1468-f771-4729-8e33-c5490aaf9dee,01/20/2027 00:00:00,Westpac Leading Index (MoM),MEDIUM,AUD,Release,0.14,Confidence
+6a70bc4e-0c10-44ef-ab1a-de8d0c43dc71,01/21/2027 00:30:00,Employment Change s.a.,HIGH,AUD,Release,0.18,Labor Market
+78a42937-7610-4749-a236-9bec7573e916,01/21/2027 00:30:00,Full-Time Employment,HIGH,AUD,Release,0.18,Labor Market
+2b74f7ab-b503-4dce-91b8-eeff4cb4c75f,01/21/2027 00:30:00,Participation Rate,HIGH,AUD,Release,0.18,Labor Market
+5cf0828e-3aad-4d30-bc6e-2f54015d69ae,01/21/2027 00:30:00,Unemployment Rate s.a.,HIGH,AUD,Release,0.18,Labor Market
 f0c33123-3617-4b30-9e08-a9db1e2cd8fe,01/22/2027 20:30:00,CFTC AUD NC Net Positions,LOW,AUD,Release,0.09,Money and Credit
 2408366f-aeb1-457f-8f4e-8ad50d3515ea,01/24/2027 22:00:00,S&P Global Composite PMI,HIGH,AUD,Release,0.17,Growth
 7de1af87-81c7-4edf-a454-7e3c852914c2,01/24/2027 22:00:00,S&P Global Manufacturing PMI,HIGH,AUD,Release,0.17,Growth

@@ -1,5 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-01c8da33-5e3a-4b8a-a91d-308ea6b73677,12/28/2026 20:30:00,CFTC JPY NC Net Positions,LOW,JPY,Release,0.09,Money and Credit
 b354051d-b80a-4356-92ce-c0daf518df46,01/04/2027 00:30:00,Jibun Bank Manufacturing PMI,HIGH,JPY,Release,0.17,Growth
 577a059f-f58a-4779-ae8f-dea272b718e5,01/04/2027 20:30:00,CFTC JPY NC Net Positions,LOW,JPY,Release,0.09,Money and Credit
 dc5f7779-3dba-43a1-ab4b-2cdcc88f381f,01/04/2027 23:50:00,Monetary Base (YoY),HIGH,JPY,Release,0.2,Monetary Policy
@@ -19,14 +18,15 @@ cf28ae4b-3674-4c1b-8402-4000c098781e,01/08/2027 05:00:00,Leading Economic Index,
 ba16b146-361a-40a5-98de-86860b101c6c,01/11/2027 23:50:00,Bank Lending (YoY),HIGH,JPY,Release,0.19,Inflation
 a834defa-796c-4108-be84-f610ab6e6268,01/11/2027 23:50:00,Current Account n.s.a.,MEDIUM,JPY,Release,0.11,Trade and External
 fb09c7f9-ab2c-4ba4-ad83-b084007d9d21,01/11/2027 23:50:00,Trade Balance - BOP Basis,MEDIUM,JPY,Release,0.11,Trade and External
+6905d94c-3083-409b-9290-3109bab7d6fc,01/12/2027 01:30:00,BoJ's Uchida speech,MEDIUM,JPY,Speech,0.13,Monetary Policy
 c4bd0c09-ac91-4a82-9758-d8145419036e,01/12/2027 05:00:00,Eco Watchers Survey: Current,MEDIUM,JPY,Release,0.14,Confidence
 ee1ffab6-6cd1-4c42-a8ec-bf75cf853481,01/12/2027 05:00:00,Eco Watchers Survey: Outlook,MEDIUM,JPY,Release,0.14,Confidence
 660a76c1-3b69-4e66-95cc-14b129572632,01/12/2027 23:50:00,Money Supply M2+CD (YoY),HIGH,JPY,Release,0.19,Inflation
 1999cb48-b363-48d6-b75c-81ee7db6ead8,01/13/2027 06:00:00,Machine Tool Orders (YoY),HIGH,JPY,Release,0.17,Growth
-2ba5653e-4cd9-4721-9193-3f481328cf61,01/13/2027 23:50:00,Foreign Bond Investment,HIGH,JPY,Release,0.17,Growth
-96c501fe-21f6-4d22-bd0c-1b88ec1d2ebd,01/13/2027 23:50:00,Foreign Investment in Japan Stocks,HIGH,JPY,Release,0.17,Growth
 7ec3278e-0037-4946-9ebe-ed2dbd084403,01/13/2027 23:50:00,Producer Price Index (MoM),HIGH,JPY,Release,0.19,Inflation
 1cf5640f-cb70-48ed-a0cd-e4d5fdd1b085,01/13/2027 23:50:00,Producer Price Index (YoY),HIGH,JPY,Release,0.19,Inflation
+2ba5653e-4cd9-4721-9193-3f481328cf61,01/14/2027 23:50:00,Foreign Bond Investment,HIGH,JPY,Release,0.17,Growth
+96c501fe-21f6-4d22-bd0c-1b88ec1d2ebd,01/14/2027 23:50:00,Foreign Investment in Japan Stocks,HIGH,JPY,Release,0.17,Growth
 c0ab69c4-3153-4bcb-b5c4-ef620dda098d,01/15/2027 04:30:00,Capacity Utilization,HIGH,JPY,Release,0.2,Monetary Policy
 9fc649ce-1915-4b61-93e7-d8df21644cf4,01/15/2027 04:30:00,Industrial Production (MoM),HIGH,JPY,Release,0.17,Growth
 1ffc57df-f752-465a-9c6e-79da002385b6,01/15/2027 04:30:00,Industrial Production (YoY),HIGH,JPY,Release,0.17,Growth
