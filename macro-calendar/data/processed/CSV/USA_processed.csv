@@ -1,11 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-80b60a6c-38b9-4479-a336-a8935ce75f3b,12/30/2026 14:45:00,Chicago PMI,MEDIUM,USD,Release,0.14,Confidence
-3e5fe1b4-c1d6-4b28-bc48-1dafa309b994,12/30/2026 15:30:00,EIA Crude Oil Stocks Change,MEDIUM,USD,Release,0.11,Trade and External
-b047c1fc-fba9-4594-a72f-2b0381b1f16c,12/30/2026 15:30:00,EIA Distillate Stocks Change,HIGH,USD,Release,0.18,Labor Market
-cf674847-fd46-4acb-84d2-f85086648157,12/30/2026 15:30:00,EIA Gasoline Stocks Change,HIGH,USD,Release,0.18,Labor Market
-26f8ae5c-d889-4d98-9700-b7b0b6738188,12/30/2026 15:30:00,EIA Heating Oil Stocks Change,HIGH,USD,Release,0.18,Labor Market
-ae1dd4fc-da7f-47ac-939d-5b40c342bb9f,12/30/2026 18:00:00,Baker Hughes US Oil Rig Count,MEDIUM,USD,Release,0.11,Trade and External
-6c64cbb4-5d70-4064-a298-5880763fe0b5,12/30/2026 19:00:00,FOMC Minutes,MEDIUM,USD,Speech,0.13,Monetary Policy
 c0e1d088-3a3a-4f51-ae8e-40ac7bf9be65,12/31/2026 13:30:00,Continuing Jobless Claims,HIGH,USD,Release,0.18,Labor Market
 0a3b2a6a-1eb0-45e7-b9eb-60b697859588,12/31/2026 13:30:00,Initial Jobless Claims,HIGH,USD,Release,0.18,Labor Market
 4385fefc-0eac-4653-b5c0-168033774ab7,12/31/2026 13:30:00,Initial Jobless Claims 4-week average,HIGH,USD,Release,0.18,Labor Market

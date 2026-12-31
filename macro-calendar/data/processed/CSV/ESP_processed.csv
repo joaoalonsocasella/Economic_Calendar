@@ -1,10 +1,4 @@
 ﻿Id,Start,Name,Impact,Currency,Event_Type,Impact_score,MacroCateg
-7f93b600-a998-412b-96ea-ed2f65a8828b,12/30/2026 08:00:00,Consumer Price Index (MoM),HIGH,EUR,Release,0.807,Inflation
-847d07c8-c041-4d0d-9599-603010277191,12/30/2026 08:00:00,Consumer Price Index (YoY),HIGH,EUR,Release,0.807,Inflation
-744cb029-e08e-4cba-8f6d-ae170a890457,12/30/2026 08:00:00,Harmonized Index of Consumer Prices (MoM),HIGH,EUR,Release,0.595,Confidence
-a15c453e-4388-48ef-a31c-d6f672ef4b51,12/30/2026 08:00:00,Harmonized Index of Consumer Prices (YoY),HIGH,EUR,Release,0.595,Confidence
-599ebfc3-b476-4caf-ac0a-ad79646f30b3,12/30/2026 08:00:00,Retail Sales (YoY),HIGH,EUR,Release,0.722,Growth
-00a99f70-ac9e-41b4-96a2-b2bf5e7fe357,12/30/2026 09:00:00,Current Account Balance,HIGH,EUR,Release,0.468,Trade and External
 6c3857f1-4140-4620-a35b-788e439732ff,01/04/2027 08:15:00,HCOB Manufacturing PMI,HIGH,EUR,Release,0.722,Growth
 7384efca-d66a-4214-907c-d33bb607fa5f,01/05/2027 08:00:00,Unemployment Change,HIGH,EUR,Release,0.765,Labor Market
 bd86b1f0-ffce-45ee-8737-d1fb30012d8e,01/06/2027 08:15:00,HCOB Services PMI,HIGH,EUR,Release,0.722,Growth
