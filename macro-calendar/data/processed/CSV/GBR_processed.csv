@@ -59,3 +59,816 @@ ac250319-a873-4235-a174-e664a78704ee,01/22/2027 07:00:00,Retail Sales ex-Fuel (Y
 6bab712e-8faa-434e-9c1d-58cf10fe7b65,01/22/2027 20:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
 dd472d73-ce16-4577-8592-cd5fa35142f3,01/28/2027 00:01:00,BRC Shop Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
 acdfebaf-a153-44e8-83a1-5392182f8769,01/29/2027 20:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+14570c4d-a441-4c37-887c-30aab87c69c8,02/01/2027 09:30:00,Consumer Credit,MEDIUM,GBP,Release,0.14,Confidence
+8b0be8ee-abde-4985-befd-f52e993b008c,02/01/2027 09:30:00,M4 Money Supply (MoM),HIGH,GBP,Release,0.19,Inflation
+a5861b85-0e2d-40e4-bc38-a72b15cf2471,02/01/2027 09:30:00,M4 Money Supply (YoY),HIGH,GBP,Release,0.19,Inflation
+7901eb62-9549-4ecc-8ae8-d25cc87bc6e2,02/01/2027 09:30:00,Mortgage Approvals,LOW,GBP,Release,0.07,Housing
+db4d99b0-86df-4e1a-b124-6f9c1c4271cb,02/01/2027 09:30:00,Net Lending to Individuals (MoM),MEDIUM,GBP,Release,0.11,Trade and External
+2b631847-3544-4f5c-817e-f2aa35f18e20,02/01/2027 09:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+83ce52f0-284e-40fa-8018-88b9a0ae377e,02/02/2027 07:00:00,Nationwide Housing Prices n.s.a (YoY),LOW,GBP,Release,0.07,Housing
+256712db-2a80-4e75-98ff-4e9fcd945c6b,02/02/2027 07:00:00,Nationwide Housing Prices s.a (MoM),LOW,GBP,Release,0.07,Housing
+577ed472-a7e4-4244-b7ad-03af8ee84def,02/03/2027 09:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+b4ff2019-4de8-437d-91f8-605c8fce8c25,02/03/2027 09:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+af67edc9-3d9e-49f6-ba44-baefd1d9b348,02/04/2027 09:30:00,S&P Global Construction PMI,HIGH,GBP,Release,0.17,Growth
+be8055fe-36c5-4635-be55-5c59be57a70a,02/04/2027 12:00:00,BoE Interest Rate Decision,MEDIUM,GBP,Speech,0.13,Monetary Policy
+5c7214fc-a926-408a-9589-ff616423957e,02/04/2027 12:00:00,BoE Minutes,HIGH,GBP,Release,0.2,Monetary Policy
+02aa2b77-620e-437b-a840-4d5a175fab07,02/04/2027 12:00:00,BoE Monetary Policy Report,MEDIUM,GBP,Speech,0.13,Monetary Policy
+e967eceb-04ae-46e6-a29a-5010d492a6cf,02/04/2027 12:00:00,BoE Monetary Policy Summary,MEDIUM,GBP,Speech,0.13,Monetary Policy
+8f5dd0e9-4d1e-461e-ad2c-b2c9d34f940a,02/04/2027 12:00:00,BoE MPC Vote Rate Cut,MEDIUM,GBP,Speech,0.13,Monetary Policy
+9cc1e8c7-ad2c-4613-91f5-8afa42bf8469,02/04/2027 12:00:00,BoE MPC Vote Rate Hike,MEDIUM,GBP,Speech,0.13,Monetary Policy
+6b9ce634-7441-4f6e-9f8b-917f22c57dc6,02/04/2027 12:00:00,BoE MPC Vote Rate Unchanged,MEDIUM,GBP,Speech,0.13,Monetary Policy
+dee8cafc-54cb-4e1e-a56f-419451151a71,02/04/2027 12:30:00,BoE's Governor Bailey speech,MEDIUM,GBP,Speech,0.13,Monetary Policy
+4f2c7e84-e522-4726-a894-c4074b14ad44,02/05/2027 20:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+9cd94f82-7c5e-4179-be3b-705e85593b0a,02/08/2027 07:00:00,Lloyds House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+ba5f1a88-40c4-4cd8-99d9-73680513029f,02/08/2027 07:00:00,Lloyds House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+604201a3-ebf5-4892-a113-b9ee8774a35c,02/09/2027 00:01:00,BRC Like-For-Like Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+cc8fe149-61dc-4076-93b1-a09e3d79c11b,02/11/2027 00:01:00,RICS Housing Price Balance,LOW,GBP,Release,0.07,Housing
+d4bcb077-7ae2-4748-803c-deb2b7796cc7,02/11/2027 13:00:00,NIESR GDP Estimate (3M),HIGH,GBP,Release,0.17,Growth
+3bb2f94b-9734-4f80-bb28-16cdfd9c3b79,02/12/2027 07:00:00,Goods Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+3a9aa4e8-7652-4d1a-8f9d-b8b91579ff26,02/12/2027 07:00:00,Gross Domestic Product (MoM),LOW,GBP,Release,0.07,Housing
+380da470-7338-4037-a6d7-60bc2faa58ea,02/12/2027 07:00:00,Gross Domestic Product (QoQ),HIGH,GBP,Release,0.17,Growth
+b5b21913-6711-4cec-b4a2-526c30a802ed,02/12/2027 07:00:00,Gross Domestic Product (YoY),HIGH,GBP,Release,0.17,Growth
+764f3832-f2dc-40e2-96fe-47e3405ee608,02/12/2027 07:00:00,Index of Services (3M/3M),MEDIUM,GBP,Release,0.14,Confidence
+4ab3929b-2d4a-4654-9398-951342385e79,02/12/2027 07:00:00,Industrial Production (MoM),HIGH,GBP,Release,0.17,Growth
+5d6efb14-0844-4b4e-8e90-8db3cd89b0a3,02/12/2027 07:00:00,Industrial Production (YoY),HIGH,GBP,Release,0.17,Growth
+70798b6e-78e0-48bd-bdc5-7ea79935bdbd,02/12/2027 07:00:00,Manufacturing Production (MoM),HIGH,GBP,Release,0.17,Growth
+625e7c30-be86-4438-876c-032a051a5174,02/12/2027 07:00:00,Manufacturing Production (YoY),HIGH,GBP,Release,0.17,Growth
+3061aeaa-589a-4131-b4fe-ff9dfcf0f849,02/12/2027 07:00:00,Total Business Investment (QoQ),HIGH,GBP,Release,0.17,Growth
+e0664be1-398d-4851-a80f-140f2a211fd3,02/12/2027 07:00:00,Total Business Investment (YoY),HIGH,GBP,Release,0.17,Growth
+166ac8b1-21b5-4446-9f26-393c415cc12d,02/12/2027 07:00:00,Total Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+5d3c41f6-5a3a-4d9d-b5fc-d56ded24bd94,02/12/2027 07:00:00,Trade Balance; non-EU,MEDIUM,GBP,Release,0.11,Trade and External
+d6f83fcc-c465-4fce-b251-b831d7b6c4e3,02/12/2027 20:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+b1688de0-f380-4d0d-8e6e-4a0885ed95cf,02/15/2027 00:01:00,Rightmove House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+29fc7eab-cec9-4802-8dd3-26196281c7a4,02/15/2027 00:01:00,Rightmove House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+ebd61de3-4f00-41fe-99b2-9bc73008ee8c,02/16/2027 07:00:00,Average Earnings Excluding Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+4f813b1f-6b92-4c69-8328-5c135c35c3a2,02/16/2027 07:00:00,Average Earnings Including Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+626fd38c-c894-476e-9a42-97c373e2a16d,02/16/2027 07:00:00,Claimant Count Change,HIGH,GBP,Release,0.18,Labor Market
+7fc5180f-7d69-47ef-9cce-c3a86fddf7c1,02/16/2027 07:00:00,Claimant Count Rate,HIGH,GBP,Release,0.18,Labor Market
+9e680387-207a-48cd-b725-2e6bcb8e3813,02/16/2027 07:00:00,Employment Change (3M),HIGH,GBP,Release,0.18,Labor Market
+7df30158-d535-4e7d-b31f-434cd396640c,02/16/2027 07:00:00,ILO Unemployment Rate (3M),HIGH,GBP,Release,0.18,Labor Market
+c153f3f5-ba05-4172-9d6c-10dfdf1b91a3,02/17/2027 07:00:00,Consumer Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+2ca507f5-7c22-4334-82d3-532e8d3461ab,02/17/2027 07:00:00,Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+7f12df2f-a5e3-44fd-b05e-5e4afa6b9c53,02/17/2027 07:00:00,Core Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+47843197-6bca-4dc9-b8e8-9a61c71c2d52,02/17/2027 07:00:00,PPI Core Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+fe196fdc-aa46-4614-9ef1-2389837eedb1,02/17/2027 07:00:00,PPI Core Output (YoY) n.s.a ,HIGH,GBP,Release,0.19,Inflation
+2cdc63cc-89ef-4481-bb9d-b6a0e80db201,02/17/2027 07:00:00,Producer Price Index - Input (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+09cf7430-65c4-4fa2-9434-4b6408ca1a6d,02/17/2027 07:00:00,Producer Price Index - Input (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+5b323779-c6d0-4179-b3b5-3e2009802231,02/17/2027 07:00:00,Producer Price Index - Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+36556caa-229a-476a-9f54-bfbc4cdc624d,02/17/2027 07:00:00,Producer Price Index - Output (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+89cc61c1-9d5f-42b8-942d-5742a4714608,02/17/2027 07:00:00,Retail Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+36ff7274-72a4-4f64-878b-34fd5988a3e9,02/17/2027 07:00:00,Retail Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+4b1b0966-696e-40f0-83af-a5b6beb7eff6,02/17/2027 09:30:00,DCLG House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+0f30bc33-ad96-4fcc-9f89-64eda6ff5de3,02/19/2027 00:01:00,GfK Consumer Confidence,MEDIUM,GBP,Release,0.14,Confidence
+2bda3b33-4c78-44a2-ab1c-cc67e2e0d7c6,02/19/2027 07:00:00,Public Sector Net Borrowing,LOW,GBP,Release,0.09,Money and Credit
+c4c13121-5fd4-434a-8929-b58bb8e8e3a8,02/19/2027 07:00:00,Retail Sales (MoM),HIGH,GBP,Release,0.17,Growth
+4a18c232-31f4-40c4-a5bb-79653efb86f7,02/19/2027 07:00:00,Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+6968e73b-8af1-4645-a7e0-db10ab390543,02/19/2027 07:00:00,Retail Sales ex-Fuel (MoM),HIGH,GBP,Release,0.17,Growth
+5237e05a-b55b-4a2a-8936-933c52850a83,02/19/2027 07:00:00,Retail Sales ex-Fuel (YoY),HIGH,GBP,Release,0.17,Growth
+30c391a7-45c4-4616-b8d5-e0844cea2fd0,02/19/2027 20:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+728840af-601a-4125-8ef5-07f671b7d3c7,02/23/2027 09:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+3e0d6f1d-7524-4607-9c18-ae424eabcbf5,02/23/2027 09:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+005c6d43-f296-49b7-899a-191d8f4464eb,02/23/2027 09:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+b88402a4-87b9-43a5-a69b-2c69866a4996,02/26/2027 20:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+5c6730ce-4626-4525-99df-73ea21efc805,03/01/2027 00:01:00,BRC Shop Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+d606a5d2-a3f9-47e2-9517-841bfaecbd31,03/01/2027 09:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+5faa5538-65cb-41e4-9a5e-d593f815d98a,03/02/2027 07:00:00,Nationwide Housing Prices n.s.a (YoY),LOW,GBP,Release,0.07,Housing
+50a7660f-4c06-43e6-97d2-c80e5f55fc86,03/02/2027 07:00:00,Nationwide Housing Prices s.a (MoM),LOW,GBP,Release,0.07,Housing
+5165a0b8-656d-442d-96e3-f438219be58b,03/02/2027 09:30:00,Consumer Credit,MEDIUM,GBP,Release,0.14,Confidence
+f7c5a67d-f6bd-4e08-a27d-82ce0536c4ff,03/02/2027 09:30:00,M4 Money Supply (MoM),HIGH,GBP,Release,0.19,Inflation
+a31fff2d-b22e-4ff3-b5cc-57f35f7cefe3,03/02/2027 09:30:00,M4 Money Supply (YoY),HIGH,GBP,Release,0.19,Inflation
+9db1c743-af9c-485f-9a54-f5eefcad94e4,03/02/2027 09:30:00,Mortgage Approvals,LOW,GBP,Release,0.07,Housing
+c18d96a6-2d70-4683-9221-45c703e2319b,03/02/2027 09:30:00,Net Lending to Individuals (MoM),MEDIUM,GBP,Release,0.11,Trade and External
+cd232a34-6b78-407e-a683-548eb559ddc4,03/03/2027 09:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+1527a7c0-cd23-468c-bc3a-82042166b22d,03/03/2027 09:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+01069b8d-2e65-4b91-b756-58a0929b1a6c,03/04/2027 09:30:00,S&P Global Construction PMI,HIGH,GBP,Release,0.17,Growth
+45194e94-23cd-4fc5-bce3-586fc2f85474,03/05/2027 20:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+1eefc396-9f13-45ec-818d-ba74a3d86884,03/08/2027 07:00:00,Lloyds House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+b2f7f7fa-f56c-436c-954f-6e2c59c3db0f,03/08/2027 07:00:00,Lloyds House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+64c8792f-df03-479f-a955-9732c8866055,03/09/2027 00:01:00,BRC Like-For-Like Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+78f76903-4ce1-425a-a546-b9412508f80d,03/11/2027 00:01:00,RICS Housing Price Balance,LOW,GBP,Release,0.07,Housing
+97561721-b077-4686-ae32-6b61323375af,03/11/2027 13:00:00,NIESR GDP Estimate (3M),HIGH,GBP,Release,0.17,Growth
+bcf90d94-d273-4dfe-ad26-50528338b56a,03/12/2027 07:00:00,Goods Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+5093966f-7023-4cac-a56d-7f78be294e09,03/12/2027 07:00:00,Gross Domestic Product (MoM),LOW,GBP,Release,0.07,Housing
+65d23a12-0d29-4b1f-8769-e9f25938ecbf,03/12/2027 07:00:00,Index of Services (3M/3M),MEDIUM,GBP,Release,0.14,Confidence
+3f6e26fc-f15a-4338-bb99-4d59151fed2a,03/12/2027 07:00:00,Industrial Production (MoM),HIGH,GBP,Release,0.17,Growth
+cc329422-3136-4435-8098-787d4d661f63,03/12/2027 07:00:00,Industrial Production (YoY),HIGH,GBP,Release,0.17,Growth
+4a112cca-c51e-4143-b0fe-4d8c1802828e,03/12/2027 07:00:00,Manufacturing Production (MoM),HIGH,GBP,Release,0.17,Growth
+cdef38a6-d7f9-4c71-8e98-a2a4c2dd7876,03/12/2027 07:00:00,Manufacturing Production (YoY),HIGH,GBP,Release,0.17,Growth
+ede80371-d92d-4025-833a-f8e994369cfa,03/12/2027 07:00:00,Total Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+7e7ac3f9-5a0e-40c7-a03f-c7fbfe825f24,03/12/2027 07:00:00,Trade Balance; non-EU,MEDIUM,GBP,Release,0.11,Trade and External
+cd8a1c42-7821-4d59-905b-5fc73cab440e,03/12/2027 09:30:00,Consumer Inflation Expectations,MEDIUM,GBP,Release,0.14,Confidence
+fc413685-6e74-4a2e-8a72-2175766ea548,03/12/2027 20:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+29aaf15d-f82d-4a8c-be0b-03b91acd5796,03/14/2027 23:01:00,Rightmove House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+371a6fd4-efa9-40b0-90b0-4daf3982783e,03/14/2027 23:01:00,Rightmove House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+7e8ea661-7876-4e26-b504-566528899d1c,03/16/2027 07:00:00,Average Earnings Excluding Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+ee1e03ae-a697-40b1-b52e-acc5e850d5f3,03/16/2027 07:00:00,Average Earnings Including Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+23d2f9c9-c71a-4b9d-b1b2-faee958beeb4,03/16/2027 07:00:00,Claimant Count Change,HIGH,GBP,Release,0.18,Labor Market
+115708a3-8277-42d2-9909-4c529625abae,03/16/2027 07:00:00,Claimant Count Rate,HIGH,GBP,Release,0.18,Labor Market
+342d518e-d168-4d31-8e3e-7277f15ad2e3,03/16/2027 07:00:00,Employment Change (3M),HIGH,GBP,Release,0.18,Labor Market
+5f639373-cfdb-4b0c-a6fa-fd4d4955456d,03/16/2027 07:00:00,ILO Unemployment Rate (3M),HIGH,GBP,Release,0.18,Labor Market
+b8fbab9b-4037-4026-907b-685bd184620e,03/17/2027 07:00:00,Consumer Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+72d232d7-f72b-4567-b542-58af0cdca145,03/17/2027 07:00:00,Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+b6257f69-d686-4388-9bd8-c73f8cf91ba1,03/17/2027 07:00:00,Core Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+d844b1e8-46b2-483f-aa40-ef1e0f596191,03/17/2027 07:00:00,PPI Core Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+bac8446e-de1c-46ef-8a51-a6fb8e57c9cf,03/17/2027 07:00:00,PPI Core Output (YoY) n.s.a ,HIGH,GBP,Release,0.19,Inflation
+ed6ba542-1407-47de-94f2-34500d0b0088,03/17/2027 07:00:00,Producer Price Index - Input (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+aa8dccab-6535-4d11-9f7b-8b2dfa2a2c7c,03/17/2027 07:00:00,Producer Price Index - Input (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+35f37f1d-c69f-4a10-95e7-416ec294ff78,03/17/2027 07:00:00,Producer Price Index - Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+2dcdbc96-70f3-49e6-8fd7-2776696e4ce8,03/17/2027 07:00:00,Producer Price Index - Output (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+128d7704-1702-47ba-895a-8e353337fe6f,03/17/2027 07:00:00,Retail Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+b2108210-fd42-4604-8eca-a5967b8bf7f4,03/17/2027 07:00:00,Retail Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+553f3226-fbed-4928-850a-9a33b299640d,03/17/2027 09:30:00,DCLG House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+59ebac49-defc-4d6d-95ed-5b37ce3bcbb1,03/18/2027 11:00:00,BoE Interest Rate Decision,MEDIUM,GBP,Speech,0.13,Monetary Policy
+c73bca6e-7b5e-437f-a05e-98474bb8427a,03/18/2027 11:00:00,BoE Minutes,HIGH,GBP,Release,0.2,Monetary Policy
+afc75d9e-e53e-4026-a89f-da5aa97ae63a,03/18/2027 11:00:00,BoE Monetary Policy Summary,MEDIUM,GBP,Speech,0.13,Monetary Policy
+53647db7-f008-416b-9727-313d77ce135b,03/18/2027 11:00:00,BoE MPC Vote Rate Cut,MEDIUM,GBP,Speech,0.13,Monetary Policy
+7116a2a8-0999-42b9-9758-4b4480c88143,03/18/2027 11:00:00,BoE MPC Vote Rate Hike,MEDIUM,GBP,Speech,0.13,Monetary Policy
+f71fbe50-84a4-4d9f-8b2f-0d2e78171b9c,03/18/2027 11:00:00,BoE MPC Vote Rate Unchanged,MEDIUM,GBP,Speech,0.13,Monetary Policy
+868dcc0a-245f-4463-b3ad-bacc73c00a80,03/18/2027 23:01:00,GfK Consumer Confidence,MEDIUM,GBP,Release,0.14,Confidence
+a2a44dc6-8f2d-4b5f-bdc8-75393849764c,03/19/2027 06:00:00,Public Sector Net Borrowing,LOW,GBP,Release,0.09,Money and Credit
+28cb015a-7ce0-47b0-84f2-72a2acf50b5b,03/19/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+508b1d41-aa65-4785-a146-e1129e5ac978,03/23/2027 09:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+020f5ae7-bb86-4e1d-960d-8025e4a6a4c3,03/23/2027 09:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+1c500b01-b191-49a3-8f00-b8eb72b468f1,03/23/2027 09:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+874025ee-abc0-42d6-a7a4-371f8456d52b,03/25/2027 07:00:00,Retail Sales (MoM),HIGH,GBP,Release,0.17,Growth
+2df629fa-b89e-4ac9-8b75-5017b2040893,03/25/2027 07:00:00,Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+4f7a3877-b9f7-4e50-b079-4c4399de1fc8,03/25/2027 07:00:00,Retail Sales ex-Fuel (MoM),HIGH,GBP,Release,0.17,Growth
+ad3ea79c-79a3-46a3-961e-e960a1f91aca,03/25/2027 07:00:00,Retail Sales ex-Fuel (YoY),HIGH,GBP,Release,0.17,Growth
+ac281493-8901-4f4b-adee-486ef1c1f9bd,03/26/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+f52d4572-e92f-4da1-8e57-6644a38349eb,03/28/2027 01:00:00,Daylight Saving Time,HIGH,GBP,Release,0.2,Monetary Policy
+23d454a3-f130-456a-a04f-ad9e51ec5e04,03/30/2027 06:00:00,Gross Domestic Product (QoQ),HIGH,GBP,Release,0.17,Growth
+28eb99d1-d31d-406d-836f-eb6361a63cda,03/30/2027 06:00:00,Gross Domestic Product (YoY),HIGH,GBP,Release,0.17,Growth
+1e4cb826-f51c-4161-98b6-b724e8f056b4,03/30/2027 06:00:00,Total Business Investment (QoQ),HIGH,GBP,Release,0.17,Growth
+a9e6a478-303f-4685-8611-a550016bcad0,03/30/2027 06:00:00,Total Business Investment (YoY),HIGH,GBP,Release,0.17,Growth
+99e94810-5726-4a9d-bd4e-f0240a74413e,03/30/2027 08:30:00,Consumer Credit,MEDIUM,GBP,Release,0.14,Confidence
+fa206e32-96cd-41e0-b799-64e0df29d912,03/30/2027 08:30:00,M4 Money Supply (MoM),HIGH,GBP,Release,0.19,Inflation
+c2965474-55da-41b8-98a9-56e8b1cf7993,03/30/2027 08:30:00,M4 Money Supply (YoY),HIGH,GBP,Release,0.19,Inflation
+effdeb49-ab09-42df-96c6-e52ca0bd7887,03/30/2027 08:30:00,Mortgage Approvals,LOW,GBP,Release,0.07,Housing
+4b7f3266-f9b7-4fa3-96f2-13f6f6be898b,03/30/2027 08:30:00,Net Lending to Individuals (MoM),MEDIUM,GBP,Release,0.11,Trade and External
+94e2390b-d711-4c52-889a-67e8f81ac042,03/30/2027 23:01:00,BRC Shop Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+1f927683-f0cd-4e79-b2d7-c1c054c54b66,03/31/2027 06:00:00,Current Account,MEDIUM,GBP,Release,0.11,Trade and External
+0683195e-5928-4544-8398-4353f6d6c6db,04/01/2027 08:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+cc70fe06-ae59-4fe0-8100-917913cd2da6,04/02/2027 06:00:00,Nationwide Housing Prices n.s.a (YoY),LOW,GBP,Release,0.07,Housing
+6e094c10-48cb-4109-a778-8a8adc39a267,04/02/2027 06:00:00,Nationwide Housing Prices s.a (MoM),LOW,GBP,Release,0.07,Housing
+655b020a-0c8c-4339-a46f-b687f7994e8b,04/02/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+dc66d645-0d1d-4044-afb6-1a97d4d2445a,04/05/2027 08:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+658f1df0-2039-44dc-bd9c-53b8190e71c0,04/05/2027 08:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+f1a681fc-5cb6-461c-a4cb-7502432fafd7,04/05/2027 23:01:00,BRC Like-For-Like Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+bf07a7ce-9c18-4ddf-aa79-7b53ec3d62be,04/06/2027 06:00:00,Lloyds House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+1c557f7c-2242-4b04-985e-fb9dd44f6ba2,04/06/2027 06:00:00,Lloyds House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+f875c96d-f54b-4a17-9c45-97ec19e3914e,04/06/2027 08:30:00,S&P Global Construction PMI,HIGH,GBP,Release,0.17,Growth
+3d29775d-88b3-4897-9014-8f133b7ae62e,04/07/2027 23:01:00,RICS Housing Price Balance,LOW,GBP,Release,0.07,Housing
+de24206f-6e93-4eec-a8b8-07446651db99,04/08/2027 08:30:00,BoE Credit Conditions Survey,HIGH,GBP,Release,0.2,Monetary Policy
+9d82267e-2bba-429a-8843-f8374e3bbee0,04/09/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+80c84c65-cc1c-41b2-9480-bde842b3d40d,04/15/2027 06:00:00,Goods Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+c1c07edd-1fa3-4db0-8b52-21a624c8d103,04/15/2027 06:00:00,Gross Domestic Product (MoM),LOW,GBP,Release,0.07,Housing
+d2ef0413-9c62-4339-82cf-985c583a2f98,04/15/2027 06:00:00,Index of Services (3M/3M),MEDIUM,GBP,Release,0.14,Confidence
+b0c58690-757f-4dfc-970f-d87c6468a058,04/15/2027 06:00:00,Industrial Production (MoM),HIGH,GBP,Release,0.17,Growth
+f9c7022d-408b-402d-a5d1-795ccf9c6b46,04/15/2027 06:00:00,Industrial Production (YoY),HIGH,GBP,Release,0.17,Growth
+afb72cba-e9ad-4570-af69-c499770c3a01,04/15/2027 06:00:00,Manufacturing Production (MoM),HIGH,GBP,Release,0.17,Growth
+206ab442-4820-46f4-b05d-008c80194f51,04/15/2027 06:00:00,Manufacturing Production (YoY),HIGH,GBP,Release,0.17,Growth
+6a4114c9-938b-4236-867d-fcab64fca745,04/15/2027 06:00:00,Total Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+88e3f402-2123-426b-a4eb-08f7d7d2854a,04/15/2027 06:00:00,Trade Balance; non-EU,MEDIUM,GBP,Release,0.11,Trade and External
+39583067-6998-488a-b348-28b863072f12,04/15/2027 12:00:00,NIESR GDP Estimate (3M),HIGH,GBP,Release,0.17,Growth
+950d25d8-4ed0-4ad6-8659-c9efa69b7a4c,04/16/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+dac42bc8-239b-48e0-8b5b-f13b89121078,04/18/2027 23:01:00,Rightmove House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+f6813afa-77ff-43d2-9020-7d95c7250bbc,04/18/2027 23:01:00,Rightmove House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+5b6a8c0b-7b2b-462c-88a6-a81f5ce6f8f1,04/20/2027 06:00:00,Average Earnings Excluding Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+a3a0c5f7-01b9-4d4a-a493-8f16377d36a6,04/20/2027 06:00:00,Average Earnings Including Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+c80cbe06-3295-4289-b5e0-08b2deeb82e2,04/20/2027 06:00:00,Claimant Count Change,HIGH,GBP,Release,0.18,Labor Market
+2618477c-53e7-4d1d-a756-4794077afb05,04/20/2027 06:00:00,Claimant Count Rate,HIGH,GBP,Release,0.18,Labor Market
+dfb9ee82-c90e-4e3c-aca8-159d62a1e9d2,04/20/2027 06:00:00,Employment Change (3M),HIGH,GBP,Release,0.18,Labor Market
+994e40df-58d5-46ee-93d8-fc07e6b70a36,04/20/2027 06:00:00,ILO Unemployment Rate (3M),HIGH,GBP,Release,0.18,Labor Market
+7bb5e5a4-7438-43a6-bf9c-f3b8c0806832,04/21/2027 06:00:00,Consumer Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+27e03b16-10f8-4d03-940e-b79783f1c174,04/21/2027 06:00:00,Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+ba555ab7-e2be-45af-80b1-4699448d9dd3,04/21/2027 06:00:00,Core Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+0906ede9-7950-4ecb-924f-0dabba92982f,04/21/2027 06:00:00,PPI Core Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+43e3bada-1ffa-4a9c-8d0b-d85065cbe9cc,04/21/2027 06:00:00,PPI Core Output (YoY) n.s.a ,HIGH,GBP,Release,0.19,Inflation
+e34dc253-c07d-4c52-b968-bec943f35e0c,04/21/2027 06:00:00,Producer Price Index - Input (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+646bf027-96ba-4ce9-81a6-f7ffe5e209ba,04/21/2027 06:00:00,Producer Price Index - Input (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+eee19b23-bc74-415b-9834-b80daa1f702f,04/21/2027 06:00:00,Producer Price Index - Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+f98c6690-44e0-48e0-abfc-96f2865e1465,04/21/2027 06:00:00,Producer Price Index - Output (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+f5c4f58f-aa52-43e0-88f3-a171c8fe40dc,04/21/2027 06:00:00,Retail Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+2611ec8a-f678-4e13-81ce-da927497e69e,04/21/2027 06:00:00,Retail Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+cca183ff-5c88-49c8-9107-c95d69b90175,04/21/2027 08:30:00,DCLG House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+aa9f4d49-24f1-424c-a6c0-64ab17b3e96b,04/21/2027 08:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+512f1c92-db45-4c63-89a8-b0b6f9754ac2,04/21/2027 08:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+7a096571-84da-47d4-9bc3-3081f1adb20a,04/21/2027 08:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+82572e16-6e54-421f-b9b0-7e56a4fedda8,04/22/2027 06:00:00,Public Sector Net Borrowing,LOW,GBP,Release,0.09,Money and Credit
+d0c47d37-0609-400e-8912-1c11744ef413,04/22/2027 23:01:00,GfK Consumer Confidence,MEDIUM,GBP,Release,0.14,Confidence
+f39cc033-e800-417c-8d64-7aa7c1185a98,04/23/2027 06:00:00,Retail Sales (MoM),HIGH,GBP,Release,0.17,Growth
+3bea2bb5-5902-42e7-82c7-4ff51f01d85d,04/23/2027 06:00:00,Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+9e7ec517-4d89-4ca4-9f75-bea5b193c816,04/23/2027 06:00:00,Retail Sales ex-Fuel (MoM),HIGH,GBP,Release,0.17,Growth
+ef2f880b-6a59-4cfe-977f-9e87f6ead0a9,04/23/2027 06:00:00,Retail Sales ex-Fuel (YoY),HIGH,GBP,Release,0.17,Growth
+bf80ea10-f1e5-4c55-ba93-a039d7e44a35,04/23/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+a545741e-feb3-407f-9640-5294408bd242,04/26/2027 23:01:00,BRC Shop Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+1713c607-f8de-4369-96b2-a48df794e8a1,04/29/2027 11:00:00,BoE Interest Rate Decision,MEDIUM,GBP,Speech,0.13,Monetary Policy
+52f53a24-b367-4118-8232-d1baf9a07d0e,04/29/2027 11:00:00,BoE Minutes,HIGH,GBP,Release,0.2,Monetary Policy
+9792a794-c0ff-403e-9eb6-dea8cd908bd4,04/29/2027 11:00:00,BoE Monetary Policy Report,MEDIUM,GBP,Speech,0.13,Monetary Policy
+19e75cb0-84c3-46fa-888c-6afc2b115d73,04/29/2027 11:00:00,BoE Monetary Policy Summary,MEDIUM,GBP,Speech,0.13,Monetary Policy
+d4a98f85-599a-42c8-ae66-0d7b4634d339,04/29/2027 11:00:00,BoE MPC Vote Rate Cut,MEDIUM,GBP,Speech,0.13,Monetary Policy
+c241c9fd-0980-471a-b421-d6f134740552,04/29/2027 11:00:00,BoE MPC Vote Rate Hike,MEDIUM,GBP,Speech,0.13,Monetary Policy
+d4eb22e5-7824-4c60-844d-f5ed5e212699,04/29/2027 11:00:00,BoE MPC Vote Rate Unchanged,MEDIUM,GBP,Speech,0.13,Monetary Policy
+6364c397-716d-447b-baf5-9c0bcb578dae,04/29/2027 11:30:00,BoE's Governor Bailey speech,MEDIUM,GBP,Speech,0.13,Monetary Policy
+745f51e1-58b5-414d-ad16-8e122765dc1e,04/30/2027 06:00:00,Nationwide Housing Prices n.s.a (YoY),LOW,GBP,Release,0.07,Housing
+abe36513-f024-4ca0-a491-b8524e5e0d6c,04/30/2027 06:00:00,Nationwide Housing Prices s.a (MoM),LOW,GBP,Release,0.07,Housing
+955359fd-381e-4ccc-a69e-3196c615a775,04/30/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+3b31a719-2b6a-42aa-acc8-7b3115e03969,05/03/2027 08:30:00,Consumer Credit,MEDIUM,GBP,Release,0.14,Confidence
+60eecd0b-7a1d-4cb2-83e1-4accc966a86f,05/03/2027 08:30:00,M4 Money Supply (MoM),HIGH,GBP,Release,0.19,Inflation
+b19b1b10-5ed3-46f6-9ed7-ccf28a1b48ed,05/03/2027 08:30:00,M4 Money Supply (YoY),HIGH,GBP,Release,0.19,Inflation
+5ebb9de9-9d17-4802-b573-089ee7b0a6c2,05/03/2027 08:30:00,Mortgage Approvals,LOW,GBP,Release,0.07,Housing
+b0c20032-61d1-4ac3-8eac-b14e14c00478,05/03/2027 08:30:00,Net Lending to Individuals (MoM),MEDIUM,GBP,Release,0.11,Trade and External
+514dbf67-60bc-4678-8828-6a3eeb2a7611,05/03/2027 08:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+05fd91fc-5bee-4e95-a2b0-9fec1e91b7fd,05/05/2027 08:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+f8aabf16-362a-451e-885c-2a6da0431111,05/05/2027 08:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+50b833d9-b362-4bc1-afbd-244f9e61d59b,05/06/2027 08:30:00,S&P Global Construction PMI,HIGH,GBP,Release,0.17,Growth
+925a03bc-8e8c-490d-98d2-3dce7df426e9,05/07/2027 06:00:00,Lloyds House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+78004557-0551-45f7-8fe5-6e218f88c994,05/07/2027 06:00:00,Lloyds House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+182a6d6a-860c-456b-86c4-580ca1f6dfa1,05/07/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+2e82dca2-eae6-4e4f-9274-4c43265b3a70,05/10/2027 23:01:00,BRC Like-For-Like Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+f4967544-5e2a-4557-ad19-290da5559ca4,05/12/2027 23:01:00,RICS Housing Price Balance,LOW,GBP,Release,0.07,Housing
+8674c182-67bd-407b-8ae7-9479286a84fd,05/13/2027 06:00:00,Goods Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+2af74529-c1f1-41eb-9c0c-1f4c3b01c530,05/13/2027 06:00:00,Gross Domestic Product (MoM),LOW,GBP,Release,0.07,Housing
+dc888493-0c0f-4438-8bf0-13eeb7dd6167,05/13/2027 06:00:00,Gross Domestic Product (QoQ),HIGH,GBP,Release,0.17,Growth
+1fd4a120-ffa4-4959-a065-0486cec426b2,05/13/2027 06:00:00,Gross Domestic Product (YoY),HIGH,GBP,Release,0.17,Growth
+f01c8a6a-a431-49c2-8dc5-1d0e8532c3ca,05/13/2027 06:00:00,Index of Services (3M/3M),MEDIUM,GBP,Release,0.14,Confidence
+a1320de5-9949-45db-9e7b-1d400319dc10,05/13/2027 06:00:00,Industrial Production (MoM),HIGH,GBP,Release,0.17,Growth
+ee70a2e3-e978-4ede-8ee3-5320fb83cc41,05/13/2027 06:00:00,Industrial Production (YoY),HIGH,GBP,Release,0.17,Growth
+06112a56-a181-44a2-8388-ed4262950114,05/13/2027 06:00:00,Manufacturing Production (MoM),HIGH,GBP,Release,0.17,Growth
+94b19f92-3e3e-4280-be04-2f5bf6e81943,05/13/2027 06:00:00,Manufacturing Production (YoY),HIGH,GBP,Release,0.17,Growth
+f24faf4b-efba-40a7-8bf9-0d24187ba9bd,05/13/2027 06:00:00,Total Business Investment (QoQ),HIGH,GBP,Release,0.17,Growth
+b336674a-fdc5-4cc5-827f-7a3064fe64f2,05/13/2027 06:00:00,Total Business Investment (YoY),HIGH,GBP,Release,0.17,Growth
+67f12ad0-7aaa-4d26-8d8a-679747c293a9,05/13/2027 06:00:00,Total Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+04ed5d44-d902-49ce-839d-524ce3aa8958,05/13/2027 06:00:00,Trade Balance; non-EU,MEDIUM,GBP,Release,0.11,Trade and External
+cacec280-2452-4f56-a68d-33a2c6cae565,05/14/2027 12:00:00,NIESR GDP Estimate (3M),HIGH,GBP,Release,0.17,Growth
+dc8c0c53-7d98-454c-941b-81fe2b364663,05/14/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+1da6328f-4aa5-41e5-b923-ea353ccd97f4,05/16/2027 23:01:00,Rightmove House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+56d94b6f-ae3a-4013-a662-e1e562bf9262,05/16/2027 23:01:00,Rightmove House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+c27d8cb3-658c-42fb-bdae-b9225048ece0,05/18/2027 06:00:00,Average Earnings Excluding Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+798c834f-4c6e-42fc-af6e-06dcbb3d7f1f,05/18/2027 06:00:00,Average Earnings Including Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+7e45f27a-8360-4f05-bde4-7bd7a3e4782b,05/18/2027 06:00:00,Claimant Count Change,HIGH,GBP,Release,0.18,Labor Market
+5fcc40ae-42e5-48b7-80a9-d24cadb2aa61,05/18/2027 06:00:00,Claimant Count Rate,HIGH,GBP,Release,0.18,Labor Market
+10d67d70-e793-496f-ae83-ba17905f8a71,05/18/2027 06:00:00,Employment Change (3M),HIGH,GBP,Release,0.18,Labor Market
+9c99a2b3-5d27-44f7-9873-0f763217044d,05/18/2027 06:00:00,ILO Unemployment Rate (3M),HIGH,GBP,Release,0.18,Labor Market
+d47dbdb1-bfd2-4fc6-a580-4ba7de107668,05/19/2027 06:00:00,Consumer Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+85cf3af1-a3aa-4aab-81ff-e36a0c693d34,05/19/2027 06:00:00,Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+2ad9a8fc-e471-4343-aade-241e6671b852,05/19/2027 06:00:00,Core Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+9e6f1116-7437-40d0-8d6b-848342278043,05/19/2027 06:00:00,PPI Core Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+77754552-9ae3-4086-ab00-02caceffbfd5,05/19/2027 06:00:00,PPI Core Output (YoY) n.s.a ,HIGH,GBP,Release,0.19,Inflation
+0d835d36-e08b-48ea-9ed5-4e72104d5ebc,05/19/2027 06:00:00,Producer Price Index - Input (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+e6a4033e-aa59-47a7-861e-28c9fe3676d0,05/19/2027 06:00:00,Producer Price Index - Input (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+4e5ad420-07a4-4c91-9cbf-eca64bbf4c65,05/19/2027 06:00:00,Producer Price Index - Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+746023cd-74e7-490f-a584-c27ab445e4ea,05/19/2027 06:00:00,Producer Price Index - Output (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+c411c865-c2e0-48c9-ba20-79a6c976552d,05/19/2027 06:00:00,Retail Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+374ae0b7-cfba-4439-b7a0-b156b9c52cec,05/19/2027 06:00:00,Retail Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+f214453d-1780-456f-b757-597a0e6becaa,05/19/2027 08:30:00,DCLG House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+34dab84f-839f-4e83-88ee-305524e6343d,05/20/2027 23:01:00,GfK Consumer Confidence,MEDIUM,GBP,Release,0.14,Confidence
+cfd8e0a4-fb7a-4597-bb06-538bfc1b7472,05/21/2027 06:00:00,Public Sector Net Borrowing,LOW,GBP,Release,0.09,Money and Credit
+e27f5a5b-27c5-438c-b7d6-5ef158efed28,05/21/2027 06:00:00,Retail Sales (MoM),HIGH,GBP,Release,0.17,Growth
+4afa9485-ff8f-4b71-8afc-d8d626643f22,05/21/2027 06:00:00,Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+2e8df8ee-35ec-441c-ae5b-f633cbec3162,05/21/2027 06:00:00,Retail Sales ex-Fuel (MoM),HIGH,GBP,Release,0.17,Growth
+b808abcb-409e-47df-8289-4633b6e275fc,05/21/2027 06:00:00,Retail Sales ex-Fuel (YoY),HIGH,GBP,Release,0.17,Growth
+452d31dd-f4cd-4ba1-941b-bb7ddb964793,05/21/2027 08:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+b93f650b-9fc1-40b5-b61c-24826ac9072a,05/21/2027 08:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+147cce1e-8ad5-435b-b786-aa70d91e37e2,05/21/2027 08:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+43780365-a1e4-4c76-917c-f5717246dc3a,05/21/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+92230cfa-8897-432c-9954-0827beaeda13,05/28/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+a3f83bf9-00aa-487e-be84-a67e7f008933,05/31/2027 23:01:00,BRC Shop Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+029061ce-2df5-47ac-ac6d-107c64ecde93,06/01/2027 06:00:00,Nationwide Housing Prices n.s.a (YoY),LOW,GBP,Release,0.07,Housing
+2ccad0e1-df7e-4f81-bbea-4c20ecfcf49b,06/01/2027 06:00:00,Nationwide Housing Prices s.a (MoM),LOW,GBP,Release,0.07,Housing
+2dfb769a-8d64-46d0-afa2-9b6012d3b952,06/01/2027 08:30:00,Consumer Credit,MEDIUM,GBP,Release,0.14,Confidence
+d263cff7-837c-491c-bf01-a6e28a6e3ee5,06/01/2027 08:30:00,M4 Money Supply (MoM),HIGH,GBP,Release,0.19,Inflation
+607ff567-cb26-4e77-8070-69359ee388e8,06/01/2027 08:30:00,M4 Money Supply (YoY),HIGH,GBP,Release,0.19,Inflation
+55e95d53-376d-49df-851a-06de68466ae6,06/01/2027 08:30:00,Mortgage Approvals,LOW,GBP,Release,0.07,Housing
+5ab3ebc3-3044-4050-a6aa-5dcd25be87cf,06/01/2027 08:30:00,Net Lending to Individuals (MoM),MEDIUM,GBP,Release,0.11,Trade and External
+843d490e-eebe-407c-bcfb-c3b9f29593e5,06/01/2027 08:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+3217cdb6-bf63-4e79-a9a6-26bf65cc5d75,06/03/2027 08:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+36e646a4-79fd-4fff-97f6-5e2f14e6dab6,06/03/2027 08:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+35d35947-ac77-4bef-b1cb-e4e21c352405,06/04/2027 08:30:00,S&P Global Construction PMI,HIGH,GBP,Release,0.17,Growth
+dc7f2c03-8ae2-41a8-9a33-b6335dccce1e,06/04/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+098fd905-1fac-4251-913d-cff53ffe7a28,06/07/2027 23:01:00,BRC Like-For-Like Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+9dddad1e-1479-423f-a648-f17f1fd9d6bc,06/08/2027 06:00:00,Lloyds House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+81924cb6-22e4-49e2-88e2-602203428a8c,06/08/2027 06:00:00,Lloyds House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+e1e2afd7-8057-4013-89da-f7bb66075d8c,06/09/2027 23:01:00,RICS Housing Price Balance,LOW,GBP,Release,0.07,Housing
+ae3efd59-0161-4794-a217-b74994ad5a17,06/11/2027 08:30:00,Consumer Inflation Expectations,MEDIUM,GBP,Release,0.14,Confidence
+c20c02ab-66d6-458e-bd28-38ca47082812,06/11/2027 12:00:00,NIESR GDP Estimate (3M),HIGH,GBP,Release,0.17,Growth
+98690c4c-8e0b-4e92-9506-096d9c8dcd89,06/11/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+505ec6c6-73be-4cd6-851c-9280c36e4384,06/15/2027 06:00:00,Average Earnings Excluding Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+0df3eb39-b69e-4cfa-b301-9cb19804250c,06/15/2027 06:00:00,Average Earnings Including Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+afc3ecba-50c5-4a1d-bef6-34d0846b8474,06/15/2027 06:00:00,Claimant Count Change,HIGH,GBP,Release,0.18,Labor Market
+bd64e94a-707c-4be0-8da1-5f150fe1a584,06/15/2027 06:00:00,Claimant Count Rate,HIGH,GBP,Release,0.18,Labor Market
+30be271a-3e16-4f97-b48a-eff726f61df5,06/15/2027 06:00:00,Employment Change (3M),HIGH,GBP,Release,0.18,Labor Market
+aaf07b2f-0554-43ab-99fc-1349383f1bb5,06/15/2027 06:00:00,ILO Unemployment Rate (3M),HIGH,GBP,Release,0.18,Labor Market
+e6babe55-e688-4858-b0df-7c8204d552a4,06/16/2027 06:00:00,Consumer Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+7d8cdb6a-81bd-4a36-9468-128fcc3407eb,06/16/2027 06:00:00,Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+171c5fce-4e0c-44cc-8641-011de94f5a7b,06/16/2027 06:00:00,Core Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+8d19611a-cea4-4fae-9264-d0862e4423cd,06/16/2027 06:00:00,Goods Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+0734e1a3-3d6c-421d-98a1-e21c8336bde2,06/16/2027 06:00:00,Gross Domestic Product (MoM),LOW,GBP,Release,0.07,Housing
+b8d25cd4-510c-4e14-9f00-99ef3e1d01b6,06/16/2027 06:00:00,Index of Services (3M/3M),MEDIUM,GBP,Release,0.14,Confidence
+ecf0d78d-a51f-422d-9248-836c88fbe246,06/16/2027 06:00:00,Industrial Production (MoM),HIGH,GBP,Release,0.17,Growth
+ee4a119f-6559-427e-bb0e-0468f44bba0c,06/16/2027 06:00:00,Industrial Production (YoY),HIGH,GBP,Release,0.17,Growth
+2c99d988-70f4-465a-8a1d-a4507c27e721,06/16/2027 06:00:00,Manufacturing Production (MoM),HIGH,GBP,Release,0.17,Growth
+8e2f623d-f781-4f73-997a-4b73457a6c0b,06/16/2027 06:00:00,Manufacturing Production (YoY),HIGH,GBP,Release,0.17,Growth
+7a901ebc-ba90-4c02-83c0-6d59dde04d98,06/16/2027 06:00:00,PPI Core Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+0b29e879-8f8b-4aa9-994f-7988ecf47627,06/16/2027 06:00:00,PPI Core Output (YoY) n.s.a ,HIGH,GBP,Release,0.19,Inflation
+792f8126-441d-41c2-928c-be3aae77ac3d,06/16/2027 06:00:00,Producer Price Index - Input (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+bcfbed3b-5961-4c5e-81d6-e8ac17779836,06/16/2027 06:00:00,Producer Price Index - Input (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+fa74269f-8ff2-4e6d-805e-c643030ec5a6,06/16/2027 06:00:00,Producer Price Index - Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+8f9cc790-55ff-4687-92b3-a6b6a584aa39,06/16/2027 06:00:00,Producer Price Index - Output (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+b076c6e8-9b1a-4604-91e3-afacee9610eb,06/16/2027 06:00:00,Retail Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+58e0e2bf-2b3b-4425-b853-8d5b13826456,06/16/2027 06:00:00,Retail Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+faccb0a3-ed64-4b23-8cec-5654165752f8,06/16/2027 06:00:00,Total Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+6444f53e-eadd-4283-9d96-9a278f51f0ad,06/16/2027 06:00:00,Trade Balance; non-EU,MEDIUM,GBP,Release,0.11,Trade and External
+1d191d94-ed2d-4ca5-abda-38d27703db1d,06/16/2027 08:30:00,DCLG House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+b1fe99fa-a783-4be4-a33a-dda35271c811,06/17/2027 11:00:00,BoE Interest Rate Decision,MEDIUM,GBP,Speech,0.13,Monetary Policy
+826918b2-a15d-4b4a-a937-edff69e3048c,06/17/2027 11:00:00,BoE Minutes,HIGH,GBP,Release,0.2,Monetary Policy
+9b803795-f7b4-44a7-ab11-c2bca0a9c810,06/17/2027 11:00:00,BoE Monetary Policy Summary,MEDIUM,GBP,Speech,0.13,Monetary Policy
+1a86fe9d-0453-4c66-a4cc-ce5be11b412f,06/17/2027 11:00:00,BoE MPC Vote Rate Cut,MEDIUM,GBP,Speech,0.13,Monetary Policy
+2ab3853d-edd6-4f60-80e8-fce4d21da7aa,06/17/2027 11:00:00,BoE MPC Vote Rate Hike,MEDIUM,GBP,Speech,0.13,Monetary Policy
+0962fcd3-5576-456a-ad41-436fc84830b4,06/17/2027 11:00:00,BoE MPC Vote Rate Unchanged,MEDIUM,GBP,Speech,0.13,Monetary Policy
+c81c3f5a-0f85-448d-967c-6c19c46f5a99,06/18/2027 06:00:00,Retail Sales (MoM),HIGH,GBP,Release,0.17,Growth
+2a074bc5-7861-425f-b7a6-14c6bb5e7e01,06/18/2027 06:00:00,Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+aa147256-6ab5-4e96-a066-65527c247635,06/18/2027 06:00:00,Retail Sales ex-Fuel (MoM),HIGH,GBP,Release,0.17,Growth
+ba5ab732-9e81-45d6-8519-016a87bc4ab2,06/18/2027 06:00:00,Retail Sales ex-Fuel (YoY),HIGH,GBP,Release,0.17,Growth
+3db83c9e-2d5c-4f4a-9490-c8885b1899ae,06/18/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+34a4ec0e-291c-4cfa-b03e-6ceb972d5445,06/20/2027 23:01:00,Rightmove House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+91f2463d-6757-451f-9453-af9dceb34535,06/20/2027 23:01:00,Rightmove House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+ca3cfc13-8ddb-4b59-8b20-1b38ccad6a1d,06/22/2027 06:00:00,Public Sector Net Borrowing,LOW,GBP,Release,0.09,Money and Credit
+df9d1242-d514-41bd-a211-e13d831d1a87,06/23/2027 08:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+8ad9d058-50a0-4efc-a984-0fe7a41e05bf,06/23/2027 08:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+85e0ceb3-7642-4e89-933f-a24bb27d1f57,06/23/2027 08:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+58b8c016-8b58-456f-8c9b-9ac91043b781,06/24/2027 23:01:00,GfK Consumer Confidence,MEDIUM,GBP,Release,0.14,Confidence
+bf63dcdc-2932-4d4d-a2ce-e426d785b012,06/25/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+32516652-7e09-4579-86bb-059ee5418e34,06/29/2027 23:01:00,BRC Shop Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+434b6e46-3548-4746-aef5-72dc5cb130a2,06/30/2027 06:00:00,Current Account,MEDIUM,GBP,Release,0.11,Trade and External
+fa7bf7d8-1e3f-484a-bcf7-862f5136ba4b,06/30/2027 06:00:00,Gross Domestic Product (QoQ),HIGH,GBP,Release,0.17,Growth
+864f9b94-4a95-489d-9000-07adff14efd6,06/30/2027 06:00:00,Gross Domestic Product (YoY),HIGH,GBP,Release,0.17,Growth
+1cd333f9-46fb-4a91-a2dc-a96a54398706,06/30/2027 06:00:00,Nationwide Housing Prices n.s.a (YoY),LOW,GBP,Release,0.07,Housing
+12497444-2507-4a44-9d5d-261d910d8691,06/30/2027 06:00:00,Nationwide Housing Prices s.a (MoM),LOW,GBP,Release,0.07,Housing
+525ebad7-7130-4029-b93a-423480e653a2,06/30/2027 06:00:00,Total Business Investment (QoQ),HIGH,GBP,Release,0.17,Growth
+a061e337-4185-42bd-90a4-f9d6895ca3dd,06/30/2027 06:00:00,Total Business Investment (YoY),HIGH,GBP,Release,0.17,Growth
+a4da928b-0a5b-41a4-a65a-c2e3c3ff59a6,06/30/2027 08:30:00,Consumer Credit,MEDIUM,GBP,Release,0.14,Confidence
+a5a5cf1a-cabb-4dc5-9082-fe8fe52f78eb,06/30/2027 08:30:00,M4 Money Supply (MoM),HIGH,GBP,Release,0.19,Inflation
+453026b9-1e6a-495b-b6b9-025190054983,06/30/2027 08:30:00,M4 Money Supply (YoY),HIGH,GBP,Release,0.19,Inflation
+c143dca7-109b-469a-a236-8c8614793839,06/30/2027 08:30:00,Mortgage Approvals,LOW,GBP,Release,0.07,Housing
+ab2f8fec-c341-4baa-93f3-745317a73f7c,06/30/2027 08:30:00,Net Lending to Individuals (MoM),MEDIUM,GBP,Release,0.11,Trade and External
+7dd94fe8-a66f-405e-8eae-09c2f9f38ff2,07/01/2027 08:30:00,BoE Credit Conditions Survey,HIGH,GBP,Release,0.2,Monetary Policy
+bd287d32-663b-4277-96a3-b8c1bd65f8aa,07/01/2027 08:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+2b68d834-8930-4dbe-b6f0-e869f656f9c4,07/02/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+462a5ac2-e04f-4465-9faf-1009260a9929,07/05/2027 08:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+206818ee-93e7-4a5b-9f7d-3df8fd5e81bf,07/05/2027 08:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+5c089cde-b837-4c0d-8491-ea1b0148c60a,07/05/2027 23:01:00,BRC Like-For-Like Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+97f46391-84e5-4df3-9046-0b0139984684,07/06/2027 08:30:00,S&P Global Construction PMI,HIGH,GBP,Release,0.17,Growth
+f89414c3-182d-4126-84c5-aefec48eca04,07/07/2027 23:01:00,RICS Housing Price Balance,LOW,GBP,Release,0.07,Housing
+1d8e9dae-4d8a-4ff6-b148-eeaa8b9cc149,07/08/2027 06:00:00,Lloyds House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+41c507d2-7428-4a32-a8e8-e3053b1afa6e,07/08/2027 06:00:00,Lloyds House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+30a24480-8696-4d20-9871-8fc13f0a775e,07/09/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+04f2f3cb-eb14-4dd3-87a7-bbc8b8ac21fb,07/15/2027 06:00:00,Goods Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+f7496c2c-ceb2-4bb7-a206-6cf6953b5ddd,07/15/2027 06:00:00,Gross Domestic Product (MoM),LOW,GBP,Release,0.07,Housing
+8ff7d652-53b3-41a4-990d-0c9945befd10,07/15/2027 06:00:00,Index of Services (3M/3M),MEDIUM,GBP,Release,0.14,Confidence
+b60c991a-80b4-498a-9dc8-3dfe4ab19f83,07/15/2027 06:00:00,Industrial Production (MoM),HIGH,GBP,Release,0.17,Growth
+8a66d74b-ed3f-42d8-8705-3095bb2f9aeb,07/15/2027 06:00:00,Industrial Production (YoY),HIGH,GBP,Release,0.17,Growth
+4f356aec-6886-4dd2-9829-22866462be3f,07/15/2027 06:00:00,Manufacturing Production (MoM),HIGH,GBP,Release,0.17,Growth
+c389638c-5176-4b1b-b963-e10a1bc3e948,07/15/2027 06:00:00,Manufacturing Production (YoY),HIGH,GBP,Release,0.17,Growth
+6d4744f2-333b-4ebd-89c7-f68135059b70,07/15/2027 06:00:00,Total Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+617396ed-57e4-4515-bcdf-4f9a69878807,07/15/2027 06:00:00,Trade Balance; non-EU,MEDIUM,GBP,Release,0.11,Trade and External
+a38e11b2-04f6-44a5-b9da-a1191503f4a7,07/15/2027 12:00:00,NIESR GDP Estimate (3M),HIGH,GBP,Release,0.17,Growth
+de8b5cff-c579-4455-b92b-108d2a9122bd,07/16/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+5574029c-b884-4960-888d-2a2f5be9439f,07/18/2027 23:01:00,Rightmove House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+533228b5-d30c-47f4-8e9e-83bee5d187c8,07/18/2027 23:01:00,Rightmove House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+633c06da-032d-4726-88f7-90b0dc815883,07/20/2027 06:00:00,Average Earnings Excluding Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+80abcd84-e04f-46ab-a6d7-22967acdf32b,07/20/2027 06:00:00,Average Earnings Including Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+850774c5-11be-44e6-8f53-745588de9dee,07/20/2027 06:00:00,Claimant Count Change,HIGH,GBP,Release,0.18,Labor Market
+f08cde49-dd81-4818-b8f4-c3fbba190c95,07/20/2027 06:00:00,Claimant Count Rate,HIGH,GBP,Release,0.18,Labor Market
+67254d6b-e75f-44c5-b65d-b51fe0c54d6e,07/20/2027 06:00:00,Employment Change (3M),HIGH,GBP,Release,0.18,Labor Market
+7424f942-c8a9-4ebf-93b6-d2dc7244889f,07/20/2027 06:00:00,ILO Unemployment Rate (3M),HIGH,GBP,Release,0.18,Labor Market
+7c232d97-34bb-48d8-96c2-2bdf155bb8e9,07/21/2027 06:00:00,Consumer Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+25ead549-4240-4149-84ce-047ca3ddf6fe,07/21/2027 06:00:00,Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+1415e13c-db35-4805-a303-5dd7a1452345,07/21/2027 06:00:00,Core Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+78e586be-5d10-412b-874f-3d17a34b723f,07/21/2027 06:00:00,PPI Core Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+935cc4ee-21fe-4615-aff8-1483393a8156,07/21/2027 06:00:00,PPI Core Output (YoY) n.s.a ,HIGH,GBP,Release,0.19,Inflation
+232f6377-e08b-4818-ade1-b4db19c7b2e9,07/21/2027 06:00:00,Producer Price Index - Input (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+9571e9be-eaa3-4097-b7c6-453b594f53e7,07/21/2027 06:00:00,Producer Price Index - Input (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+c0684d23-b94c-4bd4-ad52-d557f8024674,07/21/2027 06:00:00,Producer Price Index - Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+b8093b15-74ac-4f10-8202-9e11bbd1157d,07/21/2027 06:00:00,Producer Price Index - Output (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+7e7f49f7-926c-40ac-8567-45ec80686c8a,07/21/2027 06:00:00,Retail Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+db20da36-a248-491d-841c-2345dd5297ef,07/21/2027 06:00:00,Retail Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+b3e95b8c-0b05-4967-a8b5-b085afb98e9c,07/21/2027 08:30:00,DCLG House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+1070be08-4025-47ce-8231-cb9c6d7b8b6d,07/22/2027 06:00:00,Public Sector Net Borrowing,LOW,GBP,Release,0.09,Money and Credit
+883e155e-4d04-4415-97a3-9ba403a25843,07/22/2027 08:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+fe3a9005-1bff-4bba-8a1d-89551218fc8e,07/22/2027 08:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+85d9c2a2-daf6-45d3-8320-2c132bf93477,07/22/2027 08:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+cbe7830c-a3c4-41e3-b910-cc01570190e7,07/22/2027 23:01:00,GfK Consumer Confidence,MEDIUM,GBP,Release,0.14,Confidence
+931931b0-dea9-423a-90e3-cbf01e4ef6e7,07/23/2027 06:00:00,Retail Sales (MoM),HIGH,GBP,Release,0.17,Growth
+5516aaef-5389-434b-9bcb-694c39b0ef2c,07/23/2027 06:00:00,Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+68cf20a4-df1f-459e-b878-e2d054dedaee,07/23/2027 06:00:00,Retail Sales ex-Fuel (MoM),HIGH,GBP,Release,0.17,Growth
+9f21e116-1b76-4f38-9196-7f536eda6b55,07/23/2027 06:00:00,Retail Sales ex-Fuel (YoY),HIGH,GBP,Release,0.17,Growth
+2988afae-784f-48b1-b1b1-f4d2f5320ef2,07/23/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+62e7d181-0b2f-4361-9d09-ffa82041ad7d,07/27/2027 23:01:00,BRC Shop Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+c659ecf3-9b69-479e-a8ae-1cf046dcf70c,07/29/2027 11:00:00,BoE Interest Rate Decision,MEDIUM,GBP,Speech,0.13,Monetary Policy
+8e1cf573-db58-4ec7-bb7d-01da4b09cd86,07/29/2027 11:00:00,BoE Minutes,HIGH,GBP,Release,0.2,Monetary Policy
+0036f4e8-0560-4c95-a338-5501252870ec,07/29/2027 11:00:00,BoE Monetary Policy Report,MEDIUM,GBP,Speech,0.13,Monetary Policy
+7b00ee8e-7e26-4f05-b04d-9ea8b5e1d8af,07/29/2027 11:00:00,BoE Monetary Policy Summary,MEDIUM,GBP,Speech,0.13,Monetary Policy
+41a2b041-22be-4d98-b502-035edff20cab,07/29/2027 11:00:00,BoE MPC Vote Rate Cut,MEDIUM,GBP,Speech,0.13,Monetary Policy
+6e4d67a0-169f-4b56-9b53-1ccac9b1e231,07/29/2027 11:00:00,BoE MPC Vote Rate Hike,MEDIUM,GBP,Speech,0.13,Monetary Policy
+b6d86748-0332-43b3-a0cc-c4d8e018ff0a,07/29/2027 11:00:00,BoE MPC Vote Rate Unchanged,MEDIUM,GBP,Speech,0.13,Monetary Policy
+bccec1ec-52c7-4a13-8cff-c7b548d0b717,07/29/2027 11:30:00,BoE's Governor Bailey speech,MEDIUM,GBP,Speech,0.13,Monetary Policy
+6933b0b9-213d-40b5-92db-97ea60c81e75,07/30/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+ecb07de7-5994-45f9-be86-bf628e13b518,08/02/2027 06:00:00,Nationwide Housing Prices n.s.a (YoY),LOW,GBP,Release,0.07,Housing
+b32ff7ff-3604-43bb-b1c9-0411e8db5499,08/02/2027 06:00:00,Nationwide Housing Prices s.a (MoM),LOW,GBP,Release,0.07,Housing
+0cebd374-d7d3-4bed-9aed-8eb27ca500a0,08/02/2027 08:30:00,Consumer Credit,MEDIUM,GBP,Release,0.14,Confidence
+f54bea3b-933d-4514-abf2-91eb1362ea9c,08/02/2027 08:30:00,M4 Money Supply (MoM),HIGH,GBP,Release,0.19,Inflation
+7a01c28b-51fb-42a9-b911-b5f5dbf3100d,08/02/2027 08:30:00,M4 Money Supply (YoY),HIGH,GBP,Release,0.19,Inflation
+86f8bb34-29c6-4fb2-ade1-008b9300c3ed,08/02/2027 08:30:00,Mortgage Approvals,LOW,GBP,Release,0.07,Housing
+b2210ee5-f311-4b9d-8087-bfb64555c8f4,08/02/2027 08:30:00,Net Lending to Individuals (MoM),MEDIUM,GBP,Release,0.11,Trade and External
+122885fe-0ca2-470b-8ff5-915be10d3a73,08/02/2027 08:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+11e8f7c9-ad24-4096-88f2-d396e9f5de2f,08/04/2027 08:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+8d1d071e-46f9-4726-8f73-07dd0b63cae9,08/04/2027 08:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+3392923a-5e8f-4473-92a5-301b589e46b5,08/05/2027 08:30:00,S&P Global Construction PMI,HIGH,GBP,Release,0.17,Growth
+08c550df-7d87-47bb-a7ae-62331a28f398,08/06/2027 06:00:00,Lloyds House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+4c097f47-a6ad-4d7e-8cec-c60e6691a8dc,08/06/2027 06:00:00,Lloyds House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+dbdf71c7-9ea9-44b8-b242-3df96da94a98,08/06/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+452b4737-f305-4231-82f4-b96b13738084,08/09/2027 23:01:00,BRC Like-For-Like Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+19f94d27-ba1c-48ee-ae75-ec2cc8d451e0,08/11/2027 23:01:00,RICS Housing Price Balance,LOW,GBP,Release,0.07,Housing
+a7d50ca2-50be-46a0-b643-4ce07fa18485,08/13/2027 06:00:00,Goods Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+112a7edf-f5e2-4d45-9fc8-c63ad397db14,08/13/2027 06:00:00,Gross Domestic Product (MoM),LOW,GBP,Release,0.07,Housing
+608ea36d-cfcd-4584-8edf-4973d59df9ad,08/13/2027 06:00:00,Gross Domestic Product (QoQ),HIGH,GBP,Release,0.17,Growth
+186c36da-d2af-4d61-affa-eb57195aa710,08/13/2027 06:00:00,Gross Domestic Product (YoY),HIGH,GBP,Release,0.17,Growth
+fff17a6f-ae00-4a1f-bea5-d1aed2e1d794,08/13/2027 06:00:00,Index of Services (3M/3M),MEDIUM,GBP,Release,0.14,Confidence
+3f6a0d82-10d4-48a4-ad91-f6fca98ddf39,08/13/2027 06:00:00,Industrial Production (MoM),HIGH,GBP,Release,0.17,Growth
+93603244-9e72-4759-81fe-d07bbe87d292,08/13/2027 06:00:00,Industrial Production (YoY),HIGH,GBP,Release,0.17,Growth
+b7a7e2b8-d7c8-4e09-8a87-2daa51262c8c,08/13/2027 06:00:00,Manufacturing Production (MoM),HIGH,GBP,Release,0.17,Growth
+9ac2ae1b-54e5-4e1f-85c3-dcfb0e6ef44c,08/13/2027 06:00:00,Manufacturing Production (YoY),HIGH,GBP,Release,0.17,Growth
+176de802-8c7b-49d4-9172-ba056131aabc,08/13/2027 06:00:00,Total Business Investment (QoQ),HIGH,GBP,Release,0.17,Growth
+364fb767-1b10-411a-987d-e38c89ecb218,08/13/2027 06:00:00,Total Business Investment (YoY),HIGH,GBP,Release,0.17,Growth
+1c8c1994-4c87-425e-888d-42690fc0de60,08/13/2027 06:00:00,Total Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+b8a0529c-5ee0-4f65-b997-aae076e8580f,08/13/2027 06:00:00,Trade Balance; non-EU,MEDIUM,GBP,Release,0.11,Trade and External
+29f0c0ac-8b21-4eba-855e-6fdc4d8ad832,08/13/2027 12:00:00,NIESR GDP Estimate (3M),HIGH,GBP,Release,0.17,Growth
+1045fe86-a750-41d0-848a-6513bbb69c65,08/13/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+eb40faa4-183d-4dad-b577-d871c273a773,08/15/2027 23:01:00,Rightmove House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+7ec6ba62-e492-4004-9447-41f305667562,08/15/2027 23:01:00,Rightmove House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+d74e7e9f-ffe2-4f6e-9f9a-401646b2e1e5,08/17/2027 06:00:00,Average Earnings Excluding Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+4ec1683f-cd8d-41a7-b7f0-7e881ec1e42e,08/17/2027 06:00:00,Average Earnings Including Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+bf5cdb1b-09b4-4d44-8677-2d91b3ea7f45,08/17/2027 06:00:00,Claimant Count Change,HIGH,GBP,Release,0.18,Labor Market
+d0478bfe-5d1f-4f84-8846-a9af89ab7d1d,08/17/2027 06:00:00,Claimant Count Rate,HIGH,GBP,Release,0.18,Labor Market
+65875220-ec64-48ec-ba54-2631711bf7bd,08/17/2027 06:00:00,Employment Change (3M),HIGH,GBP,Release,0.18,Labor Market
+390529e7-724e-4d2a-9889-f5612a5b2e3e,08/17/2027 06:00:00,ILO Unemployment Rate (3M),HIGH,GBP,Release,0.18,Labor Market
+a9d1b144-2cc1-46c7-ab6c-9953cf02aa2b,08/18/2027 06:00:00,Consumer Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+91a072b8-e595-49b5-92a7-2f34bdeb0307,08/18/2027 06:00:00,Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+122614f2-056e-429d-a5d6-bcb65b97ca9d,08/18/2027 06:00:00,Core Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+e8d09c9a-913d-4138-abb3-258543222fc5,08/18/2027 06:00:00,PPI Core Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+aa8557dd-12bb-4c18-aedd-319fb0f8ba9c,08/18/2027 06:00:00,PPI Core Output (YoY) n.s.a ,HIGH,GBP,Release,0.19,Inflation
+4fcbadd0-c403-4e83-beaa-c9b3db004645,08/18/2027 06:00:00,Producer Price Index - Input (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+69f3e3fd-8e5b-4f46-ab17-f552ec0d153a,08/18/2027 06:00:00,Producer Price Index - Input (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+5f7d0834-8232-4822-bf51-378b0a5e387d,08/18/2027 06:00:00,Producer Price Index - Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+f8cb7929-e0a1-4bdb-8efb-211132d49bfd,08/18/2027 06:00:00,Producer Price Index - Output (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+09ab3f01-3fa3-4225-b9b0-b76f09fac114,08/18/2027 06:00:00,Retail Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+51a7103b-dc06-4eff-a6a7-d082d625a36f,08/18/2027 06:00:00,Retail Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+dfba7e85-273a-4e33-bf02-6b61ab81db21,08/18/2027 08:30:00,DCLG House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+3940ea6f-883a-44f4-9f80-a60086d8f5fe,08/19/2027 23:01:00,GfK Consumer Confidence,MEDIUM,GBP,Release,0.14,Confidence
+2c5cbac1-59cf-49f7-bd1f-13d4f2960b2b,08/20/2027 06:00:00,Public Sector Net Borrowing,LOW,GBP,Release,0.09,Money and Credit
+60d2c9c4-f057-471f-a80d-1b6117b10099,08/20/2027 06:00:00,Retail Sales (MoM),HIGH,GBP,Release,0.17,Growth
+bd7c8a5b-75db-4fa4-9a85-f137c00caf5f,08/20/2027 06:00:00,Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+ae1d931b-1df9-4ead-a691-2250a6d4d0cb,08/20/2027 06:00:00,Retail Sales ex-Fuel (MoM),HIGH,GBP,Release,0.17,Growth
+4ad29d3a-870f-4e28-b7d9-f9422797acaf,08/20/2027 06:00:00,Retail Sales ex-Fuel (YoY),HIGH,GBP,Release,0.17,Growth
+ecad1d51-b359-46f6-883d-4c11f49e17b4,08/20/2027 08:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+a2d047d0-e8bd-4d70-8d78-ae64cdbc0255,08/20/2027 08:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+be3a39fa-3a7a-49da-a6dc-d93be34bd1fb,08/20/2027 08:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+5d8b530a-8623-447d-8a5e-6ce5aeb0392b,08/20/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+edafa330-462d-422f-b5b1-49c41a8d386b,08/27/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+373f882d-069b-401e-b0d9-a6f615f51473,08/30/2027 23:01:00,BRC Shop Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+a594ffa9-c7e0-4619-beb2-42698b9a94d2,09/01/2027 06:00:00,Nationwide Housing Prices n.s.a (YoY),LOW,GBP,Release,0.07,Housing
+801c1754-069b-4af4-92c3-6916a6549bbc,09/01/2027 06:00:00,Nationwide Housing Prices s.a (MoM),LOW,GBP,Release,0.07,Housing
+3454fe2f-4395-417f-91f7-11bbb1a3d225,09/01/2027 08:30:00,Consumer Credit,MEDIUM,GBP,Release,0.14,Confidence
+13d6a872-e570-4ced-a602-2e9afc0b4f00,09/01/2027 08:30:00,M4 Money Supply (MoM),HIGH,GBP,Release,0.19,Inflation
+b612e1a7-8c7b-46b5-986c-0eb0816f544e,09/01/2027 08:30:00,M4 Money Supply (YoY),HIGH,GBP,Release,0.19,Inflation
+2c7b1650-4afa-42dd-9948-b9ce76cc94a6,09/01/2027 08:30:00,Mortgage Approvals,LOW,GBP,Release,0.07,Housing
+6265b7fb-2187-430e-8474-4086729d34de,09/01/2027 08:30:00,Net Lending to Individuals (MoM),MEDIUM,GBP,Release,0.11,Trade and External
+3c9c7ba4-acc3-4060-b583-b12326c7687d,09/01/2027 08:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+404a7dfe-775d-4eb7-a6a5-3c07ca1afae8,09/03/2027 08:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+1859cd9c-28e6-44de-adad-5fe42ccdfbc2,09/03/2027 08:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+c99ceb3d-18bc-43b2-b8f7-47520f456a14,09/03/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+08365f16-d6c2-4921-a386-bad432b6548c,09/06/2027 08:30:00,S&P Global Construction PMI,HIGH,GBP,Release,0.17,Growth
+270374bd-c076-49f9-81db-8ea7177d091a,09/07/2027 06:00:00,Lloyds House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+8bbcb874-d3e5-4d3b-9628-190cae2d0dc9,09/07/2027 06:00:00,Lloyds House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+e0eab9c7-7635-4adf-bac0-c694b0025772,09/08/2027 23:01:00,RICS Housing Price Balance,LOW,GBP,Release,0.07,Housing
+2f79e20a-6696-4cbe-af58-57a78f00a1cc,09/10/2027 08:30:00,Consumer Inflation Expectations,MEDIUM,GBP,Release,0.14,Confidence
+23314703-7b5a-4eb8-b5d2-58f61cb5ee29,09/10/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+aa208461-1b8d-4798-bc69-1f99a0f7b407,09/13/2027 23:01:00,BRC Like-For-Like Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+4da582c4-c0de-4f0b-b483-154c45e6d730,09/14/2027 06:00:00,Average Earnings Excluding Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+4348fdf8-b50c-41ed-b671-670658f3edda,09/14/2027 06:00:00,Average Earnings Including Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+42d9773e-61b3-4034-9953-485fafc717e7,09/14/2027 06:00:00,Claimant Count Change,HIGH,GBP,Release,0.18,Labor Market
+f8f4e337-5977-4e08-9ba5-144485eb7fe4,09/14/2027 06:00:00,Claimant Count Rate,HIGH,GBP,Release,0.18,Labor Market
+51fe1643-4a07-4f81-aa3c-ee7b56889b5a,09/14/2027 06:00:00,Employment Change (3M),HIGH,GBP,Release,0.18,Labor Market
+c4ba1c32-2b0c-4c42-938c-c6c683501af4,09/14/2027 06:00:00,ILO Unemployment Rate (3M),HIGH,GBP,Release,0.18,Labor Market
+c001f486-9215-4e0b-a443-db9b735b83a1,09/16/2027 06:00:00,Goods Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+31163798-d478-4aca-b510-a4000174d192,09/16/2027 06:00:00,Gross Domestic Product (MoM),LOW,GBP,Release,0.07,Housing
+fa8e9263-ef08-4784-b245-366003e18f26,09/16/2027 06:00:00,Index of Services (3M/3M),MEDIUM,GBP,Release,0.14,Confidence
+435e162f-f34e-4a80-ac60-4324222c92d0,09/16/2027 06:00:00,Industrial Production (MoM),HIGH,GBP,Release,0.17,Growth
+55f8ed4d-2fac-4731-be9e-051976272d71,09/16/2027 06:00:00,Industrial Production (YoY),HIGH,GBP,Release,0.17,Growth
+99a6364a-ce61-48ad-bd08-1c35cf98ddf8,09/16/2027 06:00:00,Manufacturing Production (MoM),HIGH,GBP,Release,0.17,Growth
+55e82ffc-5122-434c-8fe3-e61ad780c76e,09/16/2027 06:00:00,Manufacturing Production (YoY),HIGH,GBP,Release,0.17,Growth
+82c050e1-7fcc-4bf4-8fce-d0c6c654b9c0,09/16/2027 06:00:00,Total Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+73b4fcd2-54c0-48f4-b185-45b1f4b60922,09/16/2027 06:00:00,Trade Balance; non-EU,MEDIUM,GBP,Release,0.11,Trade and External
+56cd16cb-cbce-49fa-920f-79ab11919986,09/16/2027 11:00:00,BoE Interest Rate Decision,MEDIUM,GBP,Speech,0.13,Monetary Policy
+ecbac16e-5c52-4c4b-81fe-ad4db40d5946,09/16/2027 11:00:00,BoE Minutes,HIGH,GBP,Release,0.2,Monetary Policy
+5d9f23e0-c670-445a-abdb-8e71a08e14e2,09/16/2027 11:00:00,BoE Monetary Policy Summary,MEDIUM,GBP,Speech,0.13,Monetary Policy
+313e9e53-0d1d-4fa4-aad0-f0bbc4f3bbc1,09/16/2027 11:00:00,BoE MPC Vote Rate Cut,MEDIUM,GBP,Speech,0.13,Monetary Policy
+19118adc-6eec-4ce7-9c80-d6aacaabb8b3,09/16/2027 11:00:00,BoE MPC Vote Rate Hike,MEDIUM,GBP,Speech,0.13,Monetary Policy
+bf725d4d-75dd-4b60-9378-d255c4da950d,09/16/2027 11:00:00,BoE MPC Vote Rate Unchanged,MEDIUM,GBP,Speech,0.13,Monetary Policy
+86edd66b-d505-45ad-bc73-d4485c260db4,09/16/2027 12:00:00,NIESR GDP Estimate (3M),HIGH,GBP,Release,0.17,Growth
+87484fa6-1007-43f6-9fa2-d63c19ad330c,09/17/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+f9a14652-b151-47f1-98d9-7011a0112fa0,09/19/2027 23:01:00,Rightmove House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+b6179bf1-ccda-4481-9ff1-32381bd0e6c4,09/19/2027 23:01:00,Rightmove House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+1118103e-209b-4015-9761-2caf39082f0e,09/21/2027 06:00:00,Public Sector Net Borrowing,LOW,GBP,Release,0.09,Money and Credit
+1aaab972-132a-4799-bb34-db8929d177b8,09/22/2027 06:00:00,Consumer Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+c7293aef-4a13-4bbd-848e-820a600f8e53,09/22/2027 06:00:00,Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+983d7dbb-131d-4d00-86f2-099ee8a0dd36,09/22/2027 06:00:00,Core Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+6a5c3ceb-48bf-4441-9c49-768f14b2d11f,09/22/2027 06:00:00,PPI Core Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+1d49b283-68cf-495e-9d8c-dec67129df87,09/22/2027 06:00:00,PPI Core Output (YoY) n.s.a ,HIGH,GBP,Release,0.19,Inflation
+bb6e3b40-436a-4334-83de-8f42209a5eb7,09/22/2027 06:00:00,Producer Price Index - Input (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+aa35e969-da3c-492e-bfb3-4035f3f9e03a,09/22/2027 06:00:00,Producer Price Index - Input (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+f8196715-173a-4e23-b5a9-a16b81fb9f0d,09/22/2027 06:00:00,Producer Price Index - Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+5e491459-db30-45be-b33b-60c58cb15cb5,09/22/2027 06:00:00,Producer Price Index - Output (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+0d0a70c6-2457-4456-986e-94d8ecfef216,09/22/2027 06:00:00,Retail Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+c5c8d909-4b2c-4812-b61f-8f6157a12c05,09/22/2027 06:00:00,Retail Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+c5fd6861-d031-4304-94f3-8cc1e587c4ee,09/22/2027 08:30:00,DCLG House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+a11b952a-7ea5-4b1e-94f2-7bf1f47fc0da,09/22/2027 08:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+be6875f9-f07b-429e-8b64-8e1f7585c8bf,09/22/2027 08:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+7d61ce3c-008a-4aeb-9b0a-e7e3a72fd170,09/22/2027 08:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+221f1e24-ea49-402c-a9bc-c6df257cadd5,09/23/2027 23:01:00,GfK Consumer Confidence,MEDIUM,GBP,Release,0.14,Confidence
+838baf5a-9fb6-420f-a99e-1842424a6bd1,09/24/2027 06:00:00,Retail Sales (MoM),HIGH,GBP,Release,0.17,Growth
+ad682ab1-ce02-43a5-880a-6749a6199abd,09/24/2027 06:00:00,Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+d7a04b64-9037-4e8a-ae85-0de2655a97ab,09/24/2027 06:00:00,Retail Sales ex-Fuel (MoM),HIGH,GBP,Release,0.17,Growth
+6d4f44c3-363e-4512-9efd-25a3483ce73a,09/24/2027 06:00:00,Retail Sales ex-Fuel (YoY),HIGH,GBP,Release,0.17,Growth
+8ca47d6d-0999-4f0b-8f84-e22410ea8df3,09/24/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+0e57974b-411d-4e9b-bd00-bd1b69983591,09/28/2027 23:01:00,BRC Shop Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+9d97ab61-880e-4999-bae1-4f4003eba0d6,09/30/2027 06:00:00,Current Account,MEDIUM,GBP,Release,0.11,Trade and External
+790e8574-9f25-4daf-909b-94209dbc426b,09/30/2027 06:00:00,Gross Domestic Product (QoQ),HIGH,GBP,Release,0.17,Growth
+f2ea5b52-e219-4344-a3f5-3df7e1685e12,09/30/2027 06:00:00,Gross Domestic Product (YoY),HIGH,GBP,Release,0.17,Growth
+c846ba58-8f86-4273-8027-dd4f214afe38,09/30/2027 06:00:00,Nationwide Housing Prices n.s.a (YoY),LOW,GBP,Release,0.07,Housing
+054a4ff3-656f-4c41-b927-ad2531c382ec,09/30/2027 06:00:00,Nationwide Housing Prices s.a (MoM),LOW,GBP,Release,0.07,Housing
+585052a5-43d4-49e5-9647-affb0347098d,09/30/2027 06:00:00,Total Business Investment (QoQ),HIGH,GBP,Release,0.17,Growth
+ca24935d-0641-45fc-b7ea-4401cae24801,09/30/2027 06:00:00,Total Business Investment (YoY),HIGH,GBP,Release,0.17,Growth
+34421a9a-af99-496b-ac15-300b8d25037d,09/30/2027 08:30:00,Consumer Credit,MEDIUM,GBP,Release,0.14,Confidence
+76c28edd-d6f9-4fdb-a119-4091fe315d28,09/30/2027 08:30:00,M4 Money Supply (MoM),HIGH,GBP,Release,0.19,Inflation
+67867483-94c5-45eb-ac9c-9f845548ad7f,09/30/2027 08:30:00,M4 Money Supply (YoY),HIGH,GBP,Release,0.19,Inflation
+d22ff4b2-66f7-4d14-8b3b-90a318a8fb48,09/30/2027 08:30:00,Mortgage Approvals,LOW,GBP,Release,0.07,Housing
+79077c4d-fcad-43a0-a655-c4686239ca64,09/30/2027 08:30:00,Net Lending to Individuals (MoM),MEDIUM,GBP,Release,0.11,Trade and External
+3bfa1536-f0aa-4ebf-9d7b-3aa8180455cd,10/01/2027 08:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+d2373185-cc13-46a2-bdcd-2b13afe916d3,10/01/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+17e9120a-0aa9-4405-b567-91e11bb2321e,10/05/2027 08:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+3a1be14b-df44-46ec-a438-e28624c3bba5,10/05/2027 08:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+13895c6a-1c92-4c4b-9a64-853c7b350203,10/06/2027 08:30:00,S&P Global Construction PMI,HIGH,GBP,Release,0.17,Growth
+a0f60478-b0e5-4214-8f47-750438c72e1b,10/07/2027 06:00:00,Lloyds House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+94184818-fcd9-48f7-9325-ae2250e59901,10/07/2027 06:00:00,Lloyds House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+e46f4f33-98b2-44b0-876d-bcfd831e68d2,10/07/2027 08:30:00,BoE Credit Conditions Survey,HIGH,GBP,Release,0.2,Monetary Policy
+ba659b79-be49-41b0-8089-bce85d3fc046,10/08/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+b34aa7b6-9ac6-44d7-8df7-6c7019737d8d,10/11/2027 23:01:00,BRC Like-For-Like Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+46eae22b-3596-44c0-9007-bcd00f164113,10/13/2027 23:01:00,RICS Housing Price Balance,LOW,GBP,Release,0.07,Housing
+e36d56a6-1dfb-4b02-a5e8-f51dc3de4f50,10/14/2027 06:00:00,Goods Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+04370190-1e0a-4f0e-9383-07efcedbccab,10/14/2027 06:00:00,Gross Domestic Product (MoM),LOW,GBP,Release,0.07,Housing
+a94e6a2b-d270-4358-b53c-089824ea117f,10/14/2027 06:00:00,Index of Services (3M/3M),MEDIUM,GBP,Release,0.14,Confidence
+f7b26b49-48b6-4993-86b4-931bf2ab5975,10/14/2027 06:00:00,Industrial Production (MoM),HIGH,GBP,Release,0.17,Growth
+c37f3664-7b2a-48c2-97d7-3c18012afd9d,10/14/2027 06:00:00,Industrial Production (YoY),HIGH,GBP,Release,0.17,Growth
+e2d62ae8-0d7e-4a6e-8dc5-35f1a49f63e2,10/14/2027 06:00:00,Manufacturing Production (MoM),HIGH,GBP,Release,0.17,Growth
+10e9900b-4519-4d90-b206-57d0ec709e30,10/14/2027 06:00:00,Manufacturing Production (YoY),HIGH,GBP,Release,0.17,Growth
+860bdcf4-e275-401d-9795-4fa381d9a7ea,10/14/2027 06:00:00,Total Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+917ee381-4458-49dc-b959-147096ccb25e,10/14/2027 06:00:00,Trade Balance; non-EU,MEDIUM,GBP,Release,0.11,Trade and External
+6569dae3-6bc8-4593-bb59-134634f19c1e,10/15/2027 12:00:00,NIESR GDP Estimate (3M),HIGH,GBP,Release,0.17,Growth
+52e0de22-4aa5-4a2f-8a9e-c699f4219c02,10/15/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+27dfb665-9889-4fa0-86c1-60e0e82bfc26,10/17/2027 23:01:00,Rightmove House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+25398083-ee4c-4368-b91a-5c48aa02c9f1,10/17/2027 23:01:00,Rightmove House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+b2414e67-f309-4912-bf1c-0653b89c19a7,10/19/2027 06:00:00,Average Earnings Excluding Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+84ab3a0a-b645-4299-b9a9-ae89ae0ffd02,10/19/2027 06:00:00,Average Earnings Including Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+6909351a-eb8b-4768-8048-514cf3ca23b7,10/19/2027 06:00:00,Claimant Count Change,HIGH,GBP,Release,0.18,Labor Market
+8ed31b03-e561-4955-88c8-b0f1d6ad928d,10/19/2027 06:00:00,Claimant Count Rate,HIGH,GBP,Release,0.18,Labor Market
+ad547bb1-c4be-4d85-be16-336d57f8aee3,10/19/2027 06:00:00,Employment Change (3M),HIGH,GBP,Release,0.18,Labor Market
+ff208cee-2f81-46bf-8a59-2d95c2a39834,10/19/2027 06:00:00,ILO Unemployment Rate (3M),HIGH,GBP,Release,0.18,Labor Market
+6c1c1a11-2664-4d30-bb9c-d6bb00b6b7c7,10/20/2027 06:00:00,Consumer Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+91eab391-f96a-48be-ab7c-f857d52ef92f,10/20/2027 06:00:00,Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+9357939b-107d-4796-b8b3-698a64eddafb,10/20/2027 06:00:00,Core Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+550a4e1b-791f-49bf-8713-cd0ff9300b57,10/20/2027 06:00:00,PPI Core Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+b92efb30-f231-4422-80a4-dee25ac7e8dc,10/20/2027 06:00:00,PPI Core Output (YoY) n.s.a ,HIGH,GBP,Release,0.19,Inflation
+d17ce89a-1fae-4b95-8bab-94b69093a169,10/20/2027 06:00:00,Producer Price Index - Input (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+85a92369-eb9c-4f86-ba2d-4b401242a186,10/20/2027 06:00:00,Producer Price Index - Input (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+de968b7f-3eda-42da-a74e-2bd90bda3778,10/20/2027 06:00:00,Producer Price Index - Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+a5352273-9d80-4ca1-b0d9-4b9cc47cdc30,10/20/2027 06:00:00,Producer Price Index - Output (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+02244bbb-9f2d-4f84-849d-18b8d8c701e2,10/20/2027 06:00:00,Retail Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+8fcf3c0d-f09e-4678-bd9f-fad7d32fae2d,10/20/2027 06:00:00,Retail Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+9303a7f1-687e-418c-8fca-10f95e328248,10/20/2027 08:30:00,DCLG House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+c8e1b78d-7cbe-483f-bc42-0de403358a7d,10/21/2027 23:01:00,GfK Consumer Confidence,MEDIUM,GBP,Release,0.14,Confidence
+48650998-0c0a-4462-8fc4-969cdf503069,10/22/2027 06:00:00,Public Sector Net Borrowing,LOW,GBP,Release,0.09,Money and Credit
+377a41c8-0ccb-4fa5-a49f-68cbcfcf1515,10/22/2027 06:00:00,Retail Sales (MoM),HIGH,GBP,Release,0.17,Growth
+cc118a21-30b1-4f16-b0ec-baf540ff69f1,10/22/2027 06:00:00,Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+06f9af51-f6e9-486e-878d-cb99acdb235c,10/22/2027 06:00:00,Retail Sales ex-Fuel (MoM),HIGH,GBP,Release,0.17,Growth
+1d70cdc4-b1b8-431f-92a0-6549cbff4f9b,10/22/2027 06:00:00,Retail Sales ex-Fuel (YoY),HIGH,GBP,Release,0.17,Growth
+715afcce-2a0e-4604-9658-bfcd8f136a0d,10/22/2027 08:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+ad556e95-99ae-4086-804f-40a631d48cad,10/22/2027 08:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+67e68554-68d2-433c-b1f9-3767940938a0,10/22/2027 08:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+a148b5cc-5ab5-4595-9339-1a10147ffbbf,10/22/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+68f2c388-d925-4ac6-a23c-353b0780fa95,10/29/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+142575ab-76ad-437c-a7ee-ffdf61942c21,10/31/2027 02:00:00,Daylight Saving Time ends,HIGH,GBP,Release,0.2,Monetary Policy
+8c63da4e-1db9-4bfe-b200-0b092551a146,11/01/2027 00:01:00,BRC Shop Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+813f97fa-1033-41ed-a198-60eab25faa8f,11/01/2027 09:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+a1cc6552-04aa-4b2a-9eff-2f67c694930f,11/02/2027 07:00:00,Nationwide Housing Prices n.s.a (YoY),LOW,GBP,Release,0.07,Housing
+5e67b780-4da5-4af3-80c4-feba8d7d3b36,11/02/2027 07:00:00,Nationwide Housing Prices s.a (MoM),LOW,GBP,Release,0.07,Housing
+ed3b8f5b-2484-46e7-ba91-8ce04128898c,11/02/2027 09:30:00,Consumer Credit,MEDIUM,GBP,Release,0.14,Confidence
+703e1a64-7b32-40e4-9a90-7b4a6f8efae6,11/02/2027 09:30:00,M4 Money Supply (MoM),HIGH,GBP,Release,0.19,Inflation
+d2e3e0e1-a608-4eac-9d3e-af71f683cca3,11/02/2027 09:30:00,M4 Money Supply (YoY),HIGH,GBP,Release,0.19,Inflation
+1a5500f9-7adc-4889-be71-3dfec1589f6c,11/02/2027 09:30:00,Mortgage Approvals,LOW,GBP,Release,0.07,Housing
+05950d39-f6a4-4da8-a403-4f5ac1d75956,11/02/2027 09:30:00,Net Lending to Individuals (MoM),MEDIUM,GBP,Release,0.11,Trade and External
+06552890-62d2-4316-847d-9cc327a61947,11/03/2027 09:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+d4ad9b7d-9a7c-46d7-bed2-f87c37e02e97,11/03/2027 09:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+630c67f5-23c8-4caf-8b47-4978f1b11398,11/04/2027 09:30:00,S&P Global Construction PMI,HIGH,GBP,Release,0.17,Growth
+6ea7b7d5-27ac-46f2-8c26-4f91347b7cc9,11/04/2027 11:00:00,BoE Monetary Policy Summary,MEDIUM,GBP,Speech,0.13,Monetary Policy
+299612d3-000f-42f2-b2bc-b3cafbc8030f,11/04/2027 12:00:00,BoE Interest Rate Decision,MEDIUM,GBP,Speech,0.13,Monetary Policy
+4a155c81-e52a-4810-8405-685ff48ed72c,11/04/2027 12:00:00,BoE Minutes,HIGH,GBP,Release,0.2,Monetary Policy
+fb607163-38c8-4805-ab96-8a762504607f,11/04/2027 12:00:00,BoE Monetary Policy Report,MEDIUM,GBP,Speech,0.13,Monetary Policy
+27303efc-aed0-4e52-a8bb-338a18e3f8e6,11/04/2027 12:00:00,BoE MPC Vote Rate Cut,MEDIUM,GBP,Speech,0.13,Monetary Policy
+9a968a36-d067-4680-a571-df3b01b62e3e,11/04/2027 12:00:00,BoE MPC Vote Rate Hike,MEDIUM,GBP,Speech,0.13,Monetary Policy
+2b06f4e8-e62f-4515-8639-8b73a0fdeb9a,11/04/2027 12:00:00,BoE MPC Vote Rate Unchanged,MEDIUM,GBP,Speech,0.13,Monetary Policy
+32cbc09c-8d75-4a8e-bb89-5a89ecd10fb8,11/04/2027 12:30:00,BoE's Governor Bailey speech,MEDIUM,GBP,Speech,0.13,Monetary Policy
+00e91c92-6d7e-444e-88c7-45926800352c,11/05/2027 19:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+9990c6a2-5357-43c3-9aeb-308675d21528,11/08/2027 07:00:00,Lloyds House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+817d7daa-bcf3-4c60-b55e-1cd6f79dbf51,11/08/2027 07:00:00,Lloyds House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+6a842220-3d9b-4075-8f25-7ed9a2039541,11/09/2027 00:01:00,BRC Like-For-Like Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+47c31796-9450-407a-a4c2-79d79ab92f9a,11/11/2027 00:01:00,RICS Housing Price Balance,LOW,GBP,Release,0.07,Housing
+c3e4377a-3a35-4549-9062-b0eee298462c,11/12/2027 07:00:00,Goods Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+17a3d640-3e69-4088-a299-08fceec37d0a,11/12/2027 07:00:00,Gross Domestic Product (MoM),LOW,GBP,Release,0.07,Housing
+38616cb1-7359-49a1-a829-c434244607cd,11/12/2027 07:00:00,Gross Domestic Product (QoQ),HIGH,GBP,Release,0.17,Growth
+1eb9d0f8-d106-46ff-aee5-a568eb092e31,11/12/2027 07:00:00,Gross Domestic Product (YoY),HIGH,GBP,Release,0.17,Growth
+d3b69827-b59c-409a-9a70-e052f4e54ff5,11/12/2027 07:00:00,Index of Services (3M/3M),MEDIUM,GBP,Release,0.14,Confidence
+645c332d-b902-4ea5-b8ad-4a2eb6db4957,11/12/2027 07:00:00,Industrial Production (MoM),HIGH,GBP,Release,0.17,Growth
+a99fc48a-b3ca-4c60-a8fb-14a83e3bc7aa,11/12/2027 07:00:00,Industrial Production (YoY),HIGH,GBP,Release,0.17,Growth
+2842dc23-cfd9-4014-b88d-c6040927ffb8,11/12/2027 07:00:00,Manufacturing Production (MoM),HIGH,GBP,Release,0.17,Growth
+ea09b3e0-1e75-4c58-8766-c87acdf33c19,11/12/2027 07:00:00,Manufacturing Production (YoY),HIGH,GBP,Release,0.17,Growth
+f1e8a57e-8c4a-46ea-99f6-af64039c3989,11/12/2027 07:00:00,Total Business Investment (QoQ),HIGH,GBP,Release,0.17,Growth
+4fda8931-f4f6-469d-afd0-f040d8b430ec,11/12/2027 07:00:00,Total Business Investment (YoY),HIGH,GBP,Release,0.17,Growth
+1ceec195-4ff1-485c-a512-244ca6fe5855,11/12/2027 07:00:00,Total Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+83596fec-97a1-411d-b479-0e477cae8ef2,11/12/2027 07:00:00,Trade Balance; non-EU,MEDIUM,GBP,Release,0.11,Trade and External
+498925d6-0a96-4019-870f-de4330af2d7c,11/12/2027 13:00:00,NIESR GDP Estimate (3M),HIGH,GBP,Release,0.17,Growth
+568c3ded-b33c-4341-999d-cded178b2015,11/12/2027 20:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+3d835ad1-9a53-4b07-a15d-0860a59dd30a,11/15/2027 00:01:00,Rightmove House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+91ffd2b5-c607-4d10-ad18-eb8d9e42a499,11/15/2027 00:01:00,Rightmove House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+b06107fb-c134-4f85-9886-d76738d389f5,11/16/2027 06:00:00,Average Earnings Including Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+2bc63811-9995-4247-8878-efb138c57089,11/16/2027 07:00:00,Average Earnings Excluding Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+ccc5b104-fa3a-462b-9c87-83cd7d9ca526,11/16/2027 07:00:00,Claimant Count Change,HIGH,GBP,Release,0.18,Labor Market
+b327518d-41ac-4034-82b6-2d19e5e41433,11/16/2027 07:00:00,Claimant Count Rate,HIGH,GBP,Release,0.18,Labor Market
+c1a9605d-edcd-4aea-81a9-0b0ff00f0632,11/16/2027 07:00:00,Employment Change (3M),HIGH,GBP,Release,0.18,Labor Market
+d6b4c409-7c6b-4991-9fd9-f5fa94e8bfbc,11/16/2027 07:00:00,ILO Unemployment Rate (3M),HIGH,GBP,Release,0.18,Labor Market
+9054cf76-b758-4b6f-836c-4c9964b8206b,11/17/2027 07:00:00,Consumer Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+92fe51c2-e9fc-4762-9c94-473906f41e3d,11/17/2027 07:00:00,Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+0fd7f387-ad50-40cf-97b7-b79cccae2ff7,11/17/2027 07:00:00,Core Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+3ba7e974-7446-4dd9-9f2e-4bac30173774,11/17/2027 07:00:00,PPI Core Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+7f88d909-38b2-4779-8279-d6e3f88943eb,11/17/2027 07:00:00,PPI Core Output (YoY) n.s.a ,HIGH,GBP,Release,0.19,Inflation
+795879c5-19d6-49c6-bfe0-c946dade3909,11/17/2027 07:00:00,Producer Price Index - Input (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+0468a804-f74c-4bbc-b4dc-4e9433629202,11/17/2027 07:00:00,Producer Price Index - Input (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+bd389e4c-60c4-4f51-b5a6-44315de495bf,11/17/2027 07:00:00,Producer Price Index - Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+56c5cb2c-d495-4286-aafa-ed8d48e99237,11/17/2027 07:00:00,Producer Price Index - Output (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+dac7b51a-c016-4ef7-9818-6fa8c4685c5e,11/17/2027 07:00:00,Retail Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+b500710f-75e2-45c2-9341-2b4f726bbd75,11/17/2027 07:00:00,Retail Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+4180010e-2ac9-4e8c-bb2b-4c68344ac84c,11/17/2027 09:30:00,DCLG House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+4b14ee74-8b91-4237-8d62-9afc971a2991,11/19/2027 00:01:00,GfK Consumer Confidence,MEDIUM,GBP,Release,0.14,Confidence
+3095cfac-c89d-42cb-9d55-8cfa33d4edf4,11/19/2027 07:00:00,Public Sector Net Borrowing,LOW,GBP,Release,0.09,Money and Credit
+32906635-328b-4164-b1ee-b65cd0ec4345,11/19/2027 07:00:00,Retail Sales (MoM),HIGH,GBP,Release,0.17,Growth
+beee1977-d89c-48dc-81c9-3fb41257e4fc,11/19/2027 07:00:00,Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+26c118d2-59e3-4eec-b936-26536cd9e245,11/19/2027 07:00:00,Retail Sales ex-Fuel (MoM),HIGH,GBP,Release,0.17,Growth
+747a1476-79b3-4d29-ae16-687fd5eb42ed,11/19/2027 07:00:00,Retail Sales ex-Fuel (YoY),HIGH,GBP,Release,0.17,Growth
+3e2fa5e8-89bb-4e6a-8c0b-3412d514cd58,11/19/2027 20:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+cacb7dfc-660c-4599-980f-9a24734c7597,11/22/2027 09:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+0429a25b-fe46-47e7-979d-05fa06d7318c,11/22/2027 09:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+f232c675-fe1f-4b3f-b0ba-2c2110f8ddf3,11/22/2027 09:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+3520f9bd-eb20-44ab-a395-848f4667c29a,11/26/2027 20:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+07e4343b-da7e-49a5-a558-8bdca8415911,11/30/2027 00:01:00,BRC Shop Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+7414dabb-324e-4f62-b7dc-e5f4aa542ffc,11/30/2027 07:00:00,Nationwide Housing Prices n.s.a (YoY),LOW,GBP,Release,0.07,Housing
+0d11ff5e-4467-4e31-a56e-e6ce5d2fc7d7,11/30/2027 07:00:00,Nationwide Housing Prices s.a (MoM),LOW,GBP,Release,0.07,Housing
+80da1719-09dd-4fe2-8178-e110e46ca1df,11/30/2027 09:30:00,Consumer Credit,MEDIUM,GBP,Release,0.14,Confidence
+bee7afdf-5214-43f6-82a6-56df470085ec,11/30/2027 09:30:00,M4 Money Supply (MoM),HIGH,GBP,Release,0.19,Inflation
+db21ae11-1e0b-432e-a678-eeb94e872c8a,11/30/2027 09:30:00,M4 Money Supply (YoY),HIGH,GBP,Release,0.19,Inflation
+cd1341a1-b49c-43d8-9a8a-ce83d931c444,11/30/2027 09:30:00,Mortgage Approvals,LOW,GBP,Release,0.07,Housing
+850eccb7-80e0-4b95-970b-97e87e3edc02,11/30/2027 09:30:00,Net Lending to Individuals (MoM),MEDIUM,GBP,Release,0.11,Trade and External
+1bae8f40-a6f3-49ec-b5b5-adb72a5cc759,12/01/2027 09:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+bec65d52-12fd-45de-a072-76340badaf40,12/03/2027 09:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+6fdfe1bd-2076-4d42-bdcb-8ded33cd6db4,12/03/2027 09:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+7119a044-e54b-4aea-9bca-c6af8df04b8f,12/03/2027 20:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+e61f05d0-3e8c-4de1-959a-2819122f5536,12/06/2027 09:30:00,S&P Global Construction PMI,HIGH,GBP,Release,0.17,Growth
+a858274c-b326-4ee3-8f74-c24a9d2b4b7b,12/07/2027 00:01:00,BRC Like-For-Like Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+f702ae7d-4dc5-433e-a174-2d28a16402be,12/08/2027 07:00:00,Lloyds House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+73618883-aa92-4229-acd2-4ae9d39b0294,12/08/2027 07:00:00,Lloyds House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+42f767da-d52b-4afb-bcaa-b22f820de38e,12/09/2027 00:01:00,RICS Housing Price Balance,LOW,GBP,Release,0.07,Housing
+a067c5a4-d94a-40b2-8e94-d7f6b83a8c47,12/10/2027 09:30:00,Consumer Inflation Expectations,MEDIUM,GBP,Release,0.14,Confidence
+1b77f2de-9b9b-412b-b6ba-f46cab1fdafb,12/10/2027 13:00:00,NIESR GDP Estimate (3M),HIGH,GBP,Release,0.17,Growth
+afd0e060-9a66-4120-9d21-b394554e9f62,12/10/2027 20:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+52b9db6a-1ac7-4c80-bfaa-23102cef3cbe,12/14/2027 07:00:00,Average Earnings Excluding Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+1c58fe77-a111-4951-8cdc-e084ac2d5ff3,12/14/2027 07:00:00,Average Earnings Including Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+b9fdd2ff-eb32-4ad9-bde2-f8f999043e03,12/14/2027 07:00:00,Claimant Count Change,HIGH,GBP,Release,0.18,Labor Market
+af769a8a-f6a0-4edb-8af4-c735ae48d703,12/14/2027 07:00:00,Claimant Count Rate,HIGH,GBP,Release,0.18,Labor Market
+b25efced-b3e8-40e6-a76c-9ac8449e2f67,12/14/2027 07:00:00,Employment Change (3M),HIGH,GBP,Release,0.18,Labor Market
+6aa15e7b-5469-45f3-b710-04008897c55a,12/14/2027 07:00:00,ILO Unemployment Rate (3M),HIGH,GBP,Release,0.18,Labor Market
+77981eff-cdb9-4f79-9ce3-a754f269be97,12/15/2027 07:00:00,Goods Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+7850e2c2-4901-46c2-9036-ca52ef001d55,12/15/2027 07:00:00,Gross Domestic Product (MoM),LOW,GBP,Release,0.07,Housing
+39f39ffc-17c9-4c9c-887f-8901f8cf3d88,12/15/2027 07:00:00,Index of Services (3M/3M),MEDIUM,GBP,Release,0.14,Confidence
+2d214be3-d1b8-4cd9-88c9-7e684faeeb0e,12/15/2027 07:00:00,Industrial Production (MoM),HIGH,GBP,Release,0.17,Growth
+97f5c623-9aee-4443-bfac-88ea51ec7789,12/15/2027 07:00:00,Industrial Production (YoY),HIGH,GBP,Release,0.17,Growth
+8b929cb3-536e-4859-a3b4-b24f359740a1,12/15/2027 07:00:00,Manufacturing Production (MoM),HIGH,GBP,Release,0.17,Growth
+abbc4e02-f4d3-4632-a628-10c6e38e1007,12/15/2027 07:00:00,Manufacturing Production (YoY),HIGH,GBP,Release,0.17,Growth
+46058c96-c433-43e8-8721-521297364f9a,12/15/2027 07:00:00,Total Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+912994b8-3a4a-47cf-94ba-5f7eeeb228b5,12/15/2027 07:00:00,Trade Balance; non-EU,MEDIUM,GBP,Release,0.11,Trade and External
+5df1e964-0f7b-482c-ae5e-87aab55f836a,12/16/2027 12:00:00,BoE Interest Rate Decision,MEDIUM,GBP,Speech,0.13,Monetary Policy
+27611289-6b64-4e53-b7b7-3a9819904ea4,12/16/2027 12:00:00,BoE Minutes,HIGH,GBP,Release,0.2,Monetary Policy
+a3945a66-bca9-431e-a2b8-57c5995815a9,12/16/2027 12:00:00,BoE Monetary Policy Summary,MEDIUM,GBP,Speech,0.13,Monetary Policy
+0cc25554-07d8-4f10-a4c2-d479b3cecb9f,12/16/2027 12:00:00,BoE MPC Vote Rate Cut,MEDIUM,GBP,Speech,0.13,Monetary Policy
+ef21244a-0eac-4738-91fa-1e7efdc45e87,12/16/2027 12:00:00,BoE MPC Vote Rate Hike,MEDIUM,GBP,Speech,0.13,Monetary Policy
+8079ef84-d14e-4073-9578-199624d0b0ce,12/16/2027 12:00:00,BoE MPC Vote Rate Unchanged,MEDIUM,GBP,Speech,0.13,Monetary Policy
+79b3fa0c-15dd-4a2f-8ea1-64fa2d343593,12/17/2027 00:01:00,GfK Consumer Confidence,MEDIUM,GBP,Release,0.14,Confidence
+84e90340-3886-4a09-8c23-46485d96a8e5,12/17/2027 07:00:00,Retail Sales (MoM),HIGH,GBP,Release,0.17,Growth
+6e93d97e-3939-4202-b8d7-7cc3484f9c98,12/17/2027 07:00:00,Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+966f17f3-20d2-436d-9c4f-beffa0541bf9,12/17/2027 07:00:00,Retail Sales ex-Fuel (MoM),HIGH,GBP,Release,0.17,Growth
+c13e91d5-c66d-4fd2-980a-7da50c2399be,12/17/2027 07:00:00,Retail Sales ex-Fuel (YoY),HIGH,GBP,Release,0.17,Growth
+4575d50c-bb9d-492f-981a-e7427f0b5516,12/17/2027 20:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+120281f6-c304-46b9-a125-57ec354860d5,12/20/2027 00:01:00,Rightmove House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+e316a287-6095-485a-81e0-c8fff349e7e3,12/20/2027 00:01:00,Rightmove House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+f455dc73-68eb-46a7-86cc-b703a24abe7b,12/21/2027 07:00:00,Public Sector Net Borrowing,LOW,GBP,Release,0.09,Money and Credit
+7b832ea1-a8c6-4960-bf84-670a31bce3cc,12/22/2027 07:00:00,Consumer Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+f1a50542-92b3-4d89-9f8c-f8de2103e91c,12/22/2027 07:00:00,Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+f86c6a54-0d11-4933-9145-81f5aa684806,12/22/2027 07:00:00,Core Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+e75e55f1-047c-45ff-97a3-61bdb5977024,12/22/2027 07:00:00,Gross Domestic Product (QoQ),HIGH,GBP,Release,0.17,Growth
+43af7e78-211b-4620-9168-efa7c06cf2d0,12/22/2027 07:00:00,Gross Domestic Product (YoY),HIGH,GBP,Release,0.17,Growth
+4223259e-cf22-4489-8138-edc73b26bfd2,12/22/2027 07:00:00,PPI Core Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+98f8fae6-2514-48e9-80f3-5789ff93e120,12/22/2027 07:00:00,PPI Core Output (YoY) n.s.a ,HIGH,GBP,Release,0.19,Inflation
+f40df7a6-7ec3-4dc4-8bf3-c4752187bdf7,12/22/2027 07:00:00,Producer Price Index - Input (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+56df164c-2889-4afb-ab8b-200b42b1ba28,12/22/2027 07:00:00,Producer Price Index - Input (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+0e4b4578-18f8-4105-94df-840425c3c2d4,12/22/2027 07:00:00,Producer Price Index - Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+1bd7f910-ed0e-41db-9a8f-568feba99f1c,12/22/2027 07:00:00,Producer Price Index - Output (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+bed89237-7224-49b9-ac38-a28b394a44f6,12/22/2027 07:00:00,Retail Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+a7198cf1-f2fc-48cf-a4eb-8161964c7207,12/22/2027 07:00:00,Retail Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+7dfbe038-a82d-45db-8692-2da4c5a1696b,12/22/2027 07:00:00,Total Business Investment (QoQ),HIGH,GBP,Release,0.17,Growth
+3f2f460a-b3b1-4266-8500-1be372938b61,12/22/2027 07:00:00,Total Business Investment (YoY),HIGH,GBP,Release,0.17,Growth
+0ad2df49-0db4-4405-a692-7c1e03668f5c,12/22/2027 09:30:00,DCLG House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+5df85515-c204-4d2a-8fc2-e0a9b57f729a,12/22/2027 09:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+e909b4a5-578e-4df1-a53f-fd83daed66b8,12/22/2027 09:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+64f23cb0-7cd8-41dc-b0bf-e8329e3eccaf,12/22/2027 09:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+04a9ebd8-fb28-47e7-92b6-41c725dd456a,12/23/2027 07:00:00,Current Account,MEDIUM,GBP,Release,0.11,Trade and External
+80df160f-00be-4c39-bf0c-19a79699d356,12/24/2027 20:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+9898ab7e-370e-4787-a16f-cc8ce3de1909,12/30/2027 07:00:00,Nationwide Housing Prices n.s.a (YoY),LOW,GBP,Release,0.07,Housing
+e53e70f3-a2f1-487c-9f5f-bd86a46a0b6d,12/30/2027 07:00:00,Nationwide Housing Prices s.a (MoM),LOW,GBP,Release,0.07,Housing
+dba863c0-be75-4ca6-bc85-f6863eabf64b,12/31/2027 20:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+cf845f87-5df2-4a7d-9d0a-770d86a1f3b4,01/03/2028 09:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+a85950d6-b0c2-499f-90bc-76100335acfa,01/04/2028 09:30:00,Consumer Credit,MEDIUM,GBP,Release,0.14,Confidence
+928df252-7357-4562-a140-bcbe600ca6ba,01/04/2028 09:30:00,M4 Money Supply (MoM),HIGH,GBP,Release,0.19,Inflation
+407db036-e44c-4e07-a0d2-967ba571c025,01/04/2028 09:30:00,M4 Money Supply (YoY),HIGH,GBP,Release,0.19,Inflation
+1fb26135-2d02-41e6-8c60-f98f9daacb96,01/04/2028 09:30:00,Mortgage Approvals,LOW,GBP,Release,0.07,Housing
+9440d037-3cf9-4a64-b950-f3c3d4bb8c47,01/04/2028 09:30:00,Net Lending to Individuals (MoM),MEDIUM,GBP,Release,0.11,Trade and External
+1884c163-ccf1-4d11-9157-f4016355a1a6,01/05/2028 09:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+62c384a8-42fe-4b25-9e2b-89087d965b0b,01/05/2028 09:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+e9c199c3-203d-4ca3-aeb4-1c59c0b4f72b,01/06/2028 00:01:00,BRC Shop Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+2a07e48e-5caf-4d9b-86a2-8be9254abeb9,01/06/2028 09:30:00,S&P Global Construction PMI,HIGH,GBP,Release,0.17,Growth
+f004e9fa-7b89-46be-983a-b6414c01172c,01/07/2028 07:00:00,Lloyds House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+e098454e-f557-4ed1-adca-931f7681746a,01/07/2028 07:00:00,Lloyds House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+79c69627-dc0f-4d24-874a-b037d34250f0,01/07/2028 20:30:00,CFTC GBP NC Net Positions,LOW,GBP,Release,0.09,Money and Credit
+f5ee2228-add8-4429-b499-4c0328b07eed,01/11/2028 00:01:00,BRC Like-For-Like Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+c6f72539-cb2e-4d92-a819-d720dc5e8889,01/13/2028 00:01:00,RICS Housing Price Balance,LOW,GBP,Release,0.07,Housing
+6243a53c-48b2-425a-bf6b-82473fce1093,01/13/2028 09:30:00,BoE Credit Conditions Survey,HIGH,GBP,Release,0.2,Monetary Policy
+53848839-ebee-4ee6-b22b-f3c9d61aab01,01/14/2028 07:00:00,Goods Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+4a614c03-9a8a-4d62-94c4-0366b2693431,01/14/2028 07:00:00,Gross Domestic Product (MoM),LOW,GBP,Release,0.07,Housing
+c178c8d3-00c5-4f83-968f-67ff9ee857e5,01/14/2028 07:00:00,Index of Services (3M/3M),MEDIUM,GBP,Release,0.14,Confidence
+4dfb7f19-8d38-41a3-8f0b-4d626c6ccd79,01/14/2028 07:00:00,Industrial Production (MoM),HIGH,GBP,Release,0.17,Growth
+7e5280a8-bfec-4aeb-8984-1547d3c311c0,01/14/2028 07:00:00,Industrial Production (YoY),HIGH,GBP,Release,0.17,Growth
+c57a0051-f6fb-456e-9a22-86f7596eed91,01/14/2028 07:00:00,Manufacturing Production (MoM),HIGH,GBP,Release,0.17,Growth
+ce1254d3-c11a-4482-ad72-647f7732b80e,01/14/2028 07:00:00,Manufacturing Production (YoY),HIGH,GBP,Release,0.17,Growth
+2d552658-9551-432c-b466-ee6ce0f655cf,01/14/2028 07:00:00,Total Trade Balance,MEDIUM,GBP,Release,0.11,Trade and External
+14f53d96-95c6-47be-b19b-fff9687955d3,01/14/2028 07:00:00,Trade Balance; non-EU,MEDIUM,GBP,Release,0.11,Trade and External
+917b3ad6-f555-42cc-b0f1-ecb2fab60af4,01/14/2028 13:00:00,NIESR GDP Estimate (3M),HIGH,GBP,Release,0.17,Growth
+ccf2ed6f-557b-4a2d-9895-8f902a4c9233,01/17/2028 00:01:00,Rightmove House Price Index (MoM),LOW,GBP,Release,0.07,Housing
+802d1b1e-32c0-4066-95d6-d903d3904ba3,01/17/2028 00:01:00,Rightmove House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+a6990ae6-f7d6-4de4-b3b5-a69477ee7a38,01/18/2028 07:00:00,Average Earnings Excluding Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+a9e75be1-fc57-4076-b1c8-460c7392c892,01/18/2028 07:00:00,Average Earnings Including Bonus (3Mo/Yr),HIGH,GBP,Release,0.18,Labor Market
+971eaa5f-c914-45f0-b55e-0f657db74487,01/18/2028 07:00:00,Claimant Count Change,HIGH,GBP,Release,0.18,Labor Market
+df402220-ae3e-4470-9de0-f46ac4195582,01/18/2028 07:00:00,Claimant Count Rate,HIGH,GBP,Release,0.18,Labor Market
+7e081043-6ca9-4d8a-a6bd-f8be95541bb9,01/18/2028 07:00:00,Employment Change (3M),HIGH,GBP,Release,0.18,Labor Market
+3f61eaee-090f-4c2f-85cf-b60ac05d8aae,01/18/2028 07:00:00,ILO Unemployment Rate (3M),HIGH,GBP,Release,0.18,Labor Market
+831cc137-6451-426a-a832-9065f102764f,01/19/2028 07:00:00,Consumer Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+34c0849c-e3b3-4315-ace5-ee79a1c13f26,01/19/2028 07:00:00,Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+224de729-47dc-4205-be53-e21f95e9f2cf,01/19/2028 07:00:00,Core Consumer Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+c72147fa-f47b-4fae-98ca-d1033bd4917b,01/19/2028 07:00:00,PPI Core Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+afdf345b-7cd9-42e9-bfa4-7d476eddd284,01/19/2028 07:00:00,PPI Core Output (YoY) n.s.a ,HIGH,GBP,Release,0.19,Inflation
+f729fd3c-e361-444a-aaf4-ebd5ec7a5a70,01/19/2028 07:00:00,Producer Price Index - Input (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+3616efa0-9679-435f-b96b-5bc691018534,01/19/2028 07:00:00,Producer Price Index - Input (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+bbfb5207-a3de-4fd2-b0ba-5b4db2a02e39,01/19/2028 07:00:00,Producer Price Index - Output (MoM) n.s.a,HIGH,GBP,Release,0.19,Inflation
+5f6e8468-c76d-4f39-a329-47857a735fbf,01/19/2028 07:00:00,Producer Price Index - Output (YoY) n.s.a,HIGH,GBP,Release,0.19,Inflation
+597a75ca-1d85-41fd-8c06-6bf91f1ce19f,01/19/2028 07:00:00,Retail Price Index (MoM),HIGH,GBP,Release,0.19,Inflation
+c5307da8-8136-4a28-bba9-f76600da7ce6,01/19/2028 07:00:00,Retail Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+21ee12b9-9c00-4c93-a9af-ecf8c118e8ea,01/19/2028 09:30:00,DCLG House Price Index (YoY),LOW,GBP,Release,0.07,Housing
+b8d8c19a-b12e-445c-b075-12e472b9d675,01/20/2028 09:30:00,S&P Global Composite PMI,HIGH,GBP,Release,0.17,Growth
+3c08e0c6-a480-412c-b443-a0bd249496f7,01/20/2028 09:30:00,S&P Global Manufacturing PMI,HIGH,GBP,Release,0.17,Growth
+ae49b939-3c29-4665-8106-b4d8a1b2c4e4,01/20/2028 09:30:00,S&P Global Services PMI,HIGH,GBP,Release,0.17,Growth
+300363b9-4d4f-4f96-8441-c6e4c333dcb5,01/21/2028 00:01:00,GfK Consumer Confidence,MEDIUM,GBP,Release,0.14,Confidence
+738d2428-642f-4b68-98d5-77ac2c5c6aba,01/21/2028 07:00:00,Public Sector Net Borrowing,LOW,GBP,Release,0.09,Money and Credit
+e63fd04b-f385-44ab-bfa4-a23318b8e6cf,01/21/2028 07:00:00,Retail Sales (MoM),HIGH,GBP,Release,0.17,Growth
+3935ef77-94ed-4645-aa76-e6d9c3f9e57c,01/21/2028 07:00:00,Retail Sales (YoY),HIGH,GBP,Release,0.17,Growth
+7c86ab93-3b05-496f-8c13-39eae5ed0bb1,01/21/2028 07:00:00,Retail Sales ex-Fuel (MoM),HIGH,GBP,Release,0.17,Growth
+9cde84e9-cead-49d1-b8d4-8ee09a6e0803,01/21/2028 07:00:00,Retail Sales ex-Fuel (YoY),HIGH,GBP,Release,0.17,Growth
+b8eb6fad-4bd4-4c0f-8881-8eae7f4497b7,01/31/2028 00:01:00,BRC Shop Price Index (YoY),HIGH,GBP,Release,0.19,Inflation
+7477d66e-3f5e-407e-a38c-c4877c88dc18,01/31/2028 07:00:00,Nationwide Housing Prices n.s.a (YoY),LOW,GBP,Release,0.07,Housing
+44132e94-7ce7-48e0-8ff4-bcfb5079ad01,01/31/2028 07:00:00,Nationwide Housing Prices s.a (MoM),LOW,GBP,Release,0.07,Housing

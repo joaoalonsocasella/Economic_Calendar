@@ -7,8 +7,8 @@ dc5f7779-3dba-43a1-ab4b-2cdcc88f381f,01/04/2027 23:50:00,Monetary Base (YoY),LOW
 336a5856-bcae-477d-aeb2-9f028c9d6047,01/06/2027 23:30:00,Labor Cash Earnings (YoY),MEDIUM,JPY
 9a2a4091-6ec0-43b5-8255-dfa1725c8db1,01/06/2027 23:50:00,Foreign Bond Investment,LOW,JPY
 332004c8-404a-43d1-8968-fddb729044c6,01/06/2027 23:50:00,Foreign Bond Investment,LOW,JPY
-5bf148fa-1b3d-4aae-ba2c-6d1117b56886,01/06/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
 d5103a77-0598-4074-8574-20346c5b8128,01/06/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+5bf148fa-1b3d-4aae-ba2c-6d1117b56886,01/06/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
 9db52dc6-6e24-48e0-a6fb-369b2abd8e1d,01/07/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
 6a6524dd-6e47-4610-a383-f1a1271c735a,01/07/2027 23:30:00,Overall Household Spending (YoY),LOW,JPY
 b3f10eb1-f297-4747-a3dd-db5205c0f72b,01/07/2027 23:50:00,JP Foreign Reserves,LOW,JPY
@@ -71,3 +71,845 @@ ce03aab3-3308-40d4-9c56-0e1c0e02afe7,01/31/2027 23:50:00,BoJ Summary of Opinions
 10ea9cd5-3d40-48f6-8c1a-339b2dc23bfa,01/31/2027 23:50:00,Large Retailer Sales,MEDIUM,JPY
 cbdbe3e0-d55b-44d2-8c10-ceb06276beba,01/31/2027 23:50:00,Retail Trade (YoY),MEDIUM,JPY
 1a750efa-d116-4f2d-9e9b-f9c4ab47dbba,01/31/2027 23:50:00,Retail Trade s.a (MoM),MEDIUM,JPY
+1424fcbf-38ee-4dce-8e39-a0349b7329b3,02/01/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+c65afb61-f968-4cac-8c40-d1d8c7129980,02/01/2027 23:50:00,Monetary Base (YoY),LOW,JPY
+e9e9f700-f239-4d8f-ac96-78ef95a857b3,02/02/2027 03:35:00,10-y Bond Auction,LOW,JPY
+7069ed78-b7ef-488e-9bf9-7fa4dd63793e,02/03/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+61a096d3-e622-4a40-9054-5b7a4c84efe6,02/03/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+ca854d38-4bd4-4242-939f-7e57a608c6a1,02/03/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+75e93e28-77d7-4544-9369-f222884a9df7,02/04/2027 05:00:00,Consumer Confidence Index,LOW,JPY
+c4b6f69b-d323-4cd6-8def-c945f1d23c89,02/04/2027 23:50:00,JP Foreign Reserves,LOW,JPY
+b1c5058b-ee96-4346-97c4-437e82cc2dc7,02/05/2027 05:00:00,Coincident Index,LOW,JPY
+8c5cd029-1318-4014-9c42-23a70d081634,02/05/2027 05:00:00,Leading Economic Index,LOW,JPY
+4449dd7f-6e1e-498b-ad6d-90672c46cb45,02/05/2027 20:30:00,CFTC JPY NC Net Positions,LOW,JPY
+8fbbafdf-91b2-453e-beba-09b136c0a9a7,02/07/2027 23:30:00,Labor Cash Earnings (YoY),MEDIUM,JPY
+21a7fb54-f07f-4531-acf4-f675d6bb71e3,02/07/2027 23:50:00,Bank Lending (YoY),LOW,JPY
+410399e8-a706-481c-ae84-3cc92b3099fb,02/07/2027 23:50:00,Current Account n.s.a.,MEDIUM,JPY
+2c4e6272-30c1-4a8c-bdc0-5f09a1abb11e,02/07/2027 23:50:00,Trade Balance - BOP Basis,LOW,JPY
+08aeed46-883e-4eb4-bb55-5ace4a9e01c6,02/08/2027 05:00:00,Eco Watchers Survey: Current,LOW,JPY
+7abdfdb0-8127-4d12-b673-8463dc58e5ca,02/08/2027 05:00:00,Eco Watchers Survey: Outlook,LOW,JPY
+98c123ca-dd3f-4c25-a319-def0ece2c62a,02/08/2027 23:30:00,Overall Household Spending (YoY),LOW,JPY
+d41943ae-148a-4784-9c17-fffa672c0c84,02/08/2027 23:50:00,Money Supply M2+CD (YoY),LOW,JPY
+8557bd90-8eaf-418d-8130-b8105cab3738,02/09/2027 06:00:00,Machine Tool Orders (YoY),LOW,JPY
+f2fd4772-4ff0-4347-aeac-153d37b22131,02/09/2027 23:50:00,Producer Price Index (MoM),LOW,JPY
+faf3edb2-0804-4107-96cf-964bf434e092,02/09/2027 23:50:00,Producer Price Index (YoY),LOW,JPY
+12072493-ce29-48f2-967c-a90f42a54a8d,02/10/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+97169113-ad7d-4821-9f8e-cec50db7eff1,02/10/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+b81e7893-c37e-4ae6-9a35-b81ab35bd4f2,02/12/2027 04:30:00,Capacity Utilization,LOW,JPY
+7140eb92-0a60-4288-b57f-1a9b9c911739,02/12/2027 04:30:00,Industrial Production (MoM),LOW,JPY
+de84e380-dd21-44ce-84e8-9f2540b3cee2,02/12/2027 04:30:00,Industrial Production (YoY),LOW,JPY
+51481386-2faa-43e1-aabc-038ebe531b2b,02/12/2027 20:30:00,CFTC JPY NC Net Positions,LOW,JPY
+3d88a341-bf77-46fc-aa3f-c220b3a25f80,02/15/2027 04:30:00,Tertiary Industry Index (MoM),LOW,JPY
+7b27c7cc-6fd0-42f2-b276-5c65ef02c5f8,02/16/2027 23:50:00,Adjusted Merchandise Trade Balance,MEDIUM,JPY
+9134bc9a-cdc0-4f0c-8f37-7c948a8c770f,02/16/2027 23:50:00,Exports (YoY),MEDIUM,JPY
+ca4e1c87-c441-4ad8-bf4b-7f4eca6a3d75,02/16/2027 23:50:00,Gross Domestic Product (QoQ),HIGH,JPY
+fc997228-b3f1-4f84-ae02-04ea6ef83162,02/16/2027 23:50:00,Gross Domestic Product Annualized,MEDIUM,JPY
+c3d92f4b-b074-4962-9cae-904d74e19b0c,02/16/2027 23:50:00,Gross Domestic Product Deflator (YoY),MEDIUM,JPY
+db88ca5b-da51-49eb-9731-fc5457139271,02/16/2027 23:50:00,Imports (YoY),MEDIUM,JPY
+b5f2e542-3f3a-42b1-972e-a551781ba434,02/16/2027 23:50:00,Merchandise Trade Balance Total,MEDIUM,JPY
+b4d1bb9f-7c1e-42be-b31e-05a95affcf1a,02/17/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+f240162e-7112-46f2-a075-4dbcf6ec7243,02/17/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+e4054381-9c0d-4591-bb42-df89cd40f28a,02/17/2027 23:50:00,Machinery Orders (MoM),LOW,JPY
+888816fd-8781-4fb6-8cc2-68b96b1c239e,02/17/2027 23:50:00,Machinery Orders (YoY),LOW,JPY
+21e32977-aa02-4d11-b3de-4748f2d3df43,02/18/2027 23:30:00,National Consumer Price Index (YoY),MEDIUM,JPY
+64091944-743f-49e6-928d-b523fb89b9c3,02/18/2027 23:30:00,"National CPI ex Food, Energy (YoY)",MEDIUM,JPY
+702f3db8-6866-43dc-ba8d-f6c3b3fe562e,02/18/2027 23:30:00,National CPI ex Fresh Food (YoY),MEDIUM,JPY
+609ad3e5-b7c0-4ba8-bbb7-a4789261fd99,02/19/2027 20:30:00,CFTC JPY NC Net Positions,LOW,JPY
+16d7bb16-591b-4be9-aaa5-45a2b5d430a0,02/23/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+40679fc3-cd25-4b63-a6a2-99e9d528f1eb,02/23/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+57ec6b6a-849e-4b42-a97c-7c709203621b,02/23/2027 23:50:00,Corporate Service Price Index (YoY),LOW,JPY
+ca71351d-80a6-47a0-8cee-7cf5b3cecff1,02/24/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+910667a8-0b02-4d14-a741-c354e9476b0b,02/24/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+fa526b47-3a65-4fba-9b96-dbaa61cc292d,02/25/2027 23:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+23b2809b-d302-4083-80ae-f19adc634a0a,02/25/2027 23:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+9794c275-43f3-4b1d-9300-245cdccd35a1,02/25/2027 23:30:00,Tokyo CPI ex Fresh Food (YoY),MEDIUM,JPY
+8e5f6600-345c-4859-880b-9ccc7add766a,02/26/2027 05:00:00,Annualized Housing Starts,LOW,JPY
+5099a350-3e65-4ba4-8f7a-94d146b426a4,02/26/2027 05:00:00,Coincident Index,LOW,JPY
+a4a2e2bd-d1f3-4b5f-bd12-1356afa381f8,02/26/2027 05:00:00,Construction Orders (YoY),LOW,JPY
+141aa474-b9b9-4b0f-b3d9-a92c351a8f38,02/26/2027 05:00:00,Housing Starts (YoY),LOW,JPY
+4aada208-32fc-4f63-8128-c0724b1833e9,02/26/2027 05:00:00,Leading Economic Index,LOW,JPY
+155d2144-6eb1-4368-8337-b955a7adc58c,02/26/2027 20:30:00,CFTC JPY NC Net Positions,LOW,JPY
+f5ebb47f-2418-4588-8844-f158a1e6b04e,02/28/2027 23:50:00,Capital Spending,LOW,JPY
+6a626c7b-33ce-4e7d-8153-f20e4c077047,02/28/2027 23:50:00,Industrial Production (MoM),LOW,JPY
+40ff364c-9fb5-41ac-8e3e-8b2476db86e1,02/28/2027 23:50:00,Industrial Production (YoY),LOW,JPY
+484e878c-5682-4572-8cc4-61ae5cd2cbd1,02/28/2027 23:50:00,Large Retailer Sales,MEDIUM,JPY
+3621808d-2a80-4834-8b0d-09d25a691963,02/28/2027 23:50:00,Retail Trade (YoY),MEDIUM,JPY
+0bd388be-f28e-414d-a227-b914f771cf9a,02/28/2027 23:50:00,Retail Trade s.a (MoM),MEDIUM,JPY
+7f9b6b28-ce5b-4116-b0b9-e52a9f4280bf,03/01/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+9ac07770-1dd4-4c0b-9447-dad3686ea0f7,03/01/2027 23:30:00,Jobs / Applicants Ratio,LOW,JPY
+23da1de4-fcc8-4c1f-b675-d10c2245746e,03/01/2027 23:30:00,Unemployment Rate,MEDIUM,JPY
+0eb1aae9-b25e-4ad9-86fd-b211640c7d38,03/01/2027 23:50:00,Monetary Base (YoY),LOW,JPY
+8bddc502-3a29-4388-8657-d966628748d7,03/02/2027 03:35:00,10-y Bond Auction,LOW,JPY
+3780f3f8-d8bf-4f73-bfa5-1b179a59ac90,03/02/2027 05:00:00,Consumer Confidence Index,LOW,JPY
+dbe6fdc0-4930-4aac-b5ab-78246910ba50,03/03/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+4499d688-7836-428e-a925-42c9ca092c6c,03/03/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+8539aaab-b7c9-4c23-b307-c2ae54c05394,03/03/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+05dbf4d1-cca2-4b1b-8913-522d7039a805,03/04/2027 23:50:00,JP Foreign Reserves,LOW,JPY
+1c5ec7a2-a703-494d-9115-978735fdfb63,03/05/2027 20:30:00,CFTC JPY NC Net Positions,LOW,JPY
+8dd4d6a9-59bf-491a-8759-783953530b0e,03/07/2027 23:30:00,Labor Cash Earnings (YoY),MEDIUM,JPY
+8949b83c-a05e-4c49-b403-19e4b9cea374,03/07/2027 23:50:00,Current Account n.s.a.,MEDIUM,JPY
+2b3868d7-47b9-43c2-9276-657470147ac6,03/07/2027 23:50:00,Trade Balance - BOP Basis,LOW,JPY
+75ac6c07-2846-429c-b067-e26d51a8926c,03/08/2027 05:00:00,Eco Watchers Survey: Current,LOW,JPY
+096b64a9-1d27-44a0-a910-4b9fdea5206b,03/08/2027 05:00:00,Eco Watchers Survey: Outlook,LOW,JPY
+74560fdf-f109-4254-bb14-81de01e65f49,03/08/2027 23:30:00,Overall Household Spending (YoY),LOW,JPY
+511192f8-3ddb-4619-b978-4f8e16114cdb,03/08/2027 23:50:00,Money Supply M2+CD (YoY),LOW,JPY
+10975025-6b3f-43ea-b7c3-1aea5b72b654,03/09/2027 05:00:00,Coincident Index,LOW,JPY
+a544b34f-9acf-480b-89d5-a7f7d9e2d77e,03/09/2027 05:00:00,Leading Economic Index,LOW,JPY
+90bda012-b025-4ca4-aa5a-a510895e32a0,03/09/2027 23:50:00,Bank Lending (YoY),LOW,JPY
+3857c87b-b4bd-492d-9ac0-c0d622a63273,03/09/2027 23:50:00,Producer Price Index (MoM),LOW,JPY
+fdd418d0-ffad-4387-80cb-433c054b7137,03/09/2027 23:50:00,Producer Price Index (YoY),LOW,JPY
+fdb39c4f-03bd-40aa-955e-74ad54b90215,03/10/2027 06:00:00,Machine Tool Orders (YoY),LOW,JPY
+2253ba0d-81a0-4241-b342-454aa523d74b,03/10/2027 23:50:00,BSI Large Manufacturing Conditions Index (QoQ),LOW,JPY
+808fbab4-1db1-4bdd-9608-7d2d01d8dbe0,03/10/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+d891b414-1069-48ae-bf0c-4ee7b9b3663b,03/10/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+6c856ab9-24d2-4b08-aad0-1cddbb0e552c,03/10/2027 23:50:00,Gross Domestic Product (QoQ),HIGH,JPY
+c3d03bc3-4d9c-458d-87de-97c7e2f3376c,03/10/2027 23:50:00,Gross Domestic Product Annualized,MEDIUM,JPY
+93ab3611-53de-4765-bb60-87c6e86abe16,03/10/2027 23:50:00,Gross Domestic Product Deflator (YoY),MEDIUM,JPY
+585658eb-b0c4-4330-a56c-354a10d5524f,03/12/2027 04:30:00,Capacity Utilization,LOW,JPY
+5e5b7a07-531d-43c1-9a73-3344c21a577c,03/12/2027 04:30:00,Industrial Production (MoM),LOW,JPY
+2e1eea07-bba2-44bd-ac39-1ff0dce69090,03/12/2027 04:30:00,Industrial Production (YoY),LOW,JPY
+fb039317-33fa-4c36-a43e-bf90feed0f82,03/12/2027 20:30:00,CFTC JPY NC Net Positions,LOW,JPY
+f439973d-e2d2-4213-a2c3-f413e67325a3,03/15/2027 04:30:00,Tertiary Industry Index (MoM),LOW,JPY
+22fa1fbf-5c68-4afd-83b4-02521c79c088,03/16/2027 23:50:00,Adjusted Merchandise Trade Balance,MEDIUM,JPY
+c3323e1f-a6bd-4b57-b37c-49c0e86c866e,03/16/2027 23:50:00,Exports (YoY),MEDIUM,JPY
+a9ec419e-2b0a-4297-9335-55888fd2bbc8,03/16/2027 23:50:00,Imports (YoY),MEDIUM,JPY
+8e350f19-39dc-4240-8b6e-a5faf46602aa,03/16/2027 23:50:00,Merchandise Trade Balance Total,MEDIUM,JPY
+916fb049-e3ac-4bd6-baeb-da8316ad49f6,03/17/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+c7480a2f-e1c7-4d58-8874-8b9f7dcf0465,03/17/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+ebdc6002-c938-4adf-ac26-0954e96fafca,03/17/2027 23:50:00,Machinery Orders (MoM),LOW,JPY
+d29bc28b-d6b3-45cc-9b0d-508133c69d75,03/17/2027 23:50:00,Machinery Orders (YoY),LOW,JPY
+f785d0e6-f728-4f4d-9290-571bf0bdef50,03/18/2027 03:00:00,BoJ Interest Rate Decision,HIGH,JPY
+1b14708e-e613-4baa-adf1-20cf9246a1f0,03/18/2027 03:00:00,BoJ Monetary Policy Statement,HIGH,JPY
+08dee27a-6586-4c67-85af-45d23723081d,03/18/2027 06:30:00,BoJ Press Conference,HIGH,JPY
+993230a8-db01-4e9e-8d8a-aea46c1c991c,03/18/2027 23:30:00,National Consumer Price Index (YoY),MEDIUM,JPY
+bbe596d5-5c4d-4008-91ff-7b11dc81b3c5,03/18/2027 23:30:00,"National CPI ex Food, Energy (YoY)",MEDIUM,JPY
+5e3caa14-a634-4370-8f5c-0c19dcb4d387,03/18/2027 23:30:00,National CPI ex Fresh Food (YoY),MEDIUM,JPY
+079e7dd0-72ff-4742-9a92-1c7f526b36a0,03/19/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+2c38583f-ce30-4e44-888b-bfe52ca61e4a,03/23/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+8c9c58e9-6bd6-4b4f-8979-283471c06db5,03/23/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+69757ead-5310-4da8-88d5-e3970ec35835,03/23/2027 23:50:00,BoJ Monetary Policy Meeting Minutes,MEDIUM,JPY
+f9543d55-246c-45b5-88d0-eb3d262ffb2f,03/23/2027 23:50:00,Corporate Service Price Index (YoY),LOW,JPY
+f711cf6e-08fe-4c34-bc89-a467166543c0,03/24/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+80721105-5b19-421f-b165-44873facdf1b,03/24/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+591e57e7-995f-4245-81db-8e1585db1c75,03/25/2027 23:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+e9d70db7-7e8f-4639-bbfd-609fdc39ba40,03/25/2027 23:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+507bbc00-d0fc-431d-aea1-f994d4f12c58,03/25/2027 23:30:00,Tokyo CPI ex Fresh Food (YoY),MEDIUM,JPY
+a49410d5-efa4-4b06-8713-7f9fab0413f4,03/26/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+59f97b05-b8eb-4311-b3d6-280a1bcd0143,03/28/2027 23:50:00,BoJ Summary of Opinions,LOW,JPY
+41560d0f-abfc-4af5-ad11-26d5a55988ce,03/29/2027 05:00:00,Coincident Index,LOW,JPY
+a7e646a5-f8e1-4b9b-8e98-9861795fde90,03/29/2027 05:00:00,Leading Economic Index,LOW,JPY
+ec8e63d8-7db6-4ae4-bc04-b401698870d7,03/29/2027 23:30:00,Jobs / Applicants Ratio,LOW,JPY
+0f26afdb-65c5-4019-8b77-814445659d35,03/29/2027 23:30:00,Unemployment Rate,MEDIUM,JPY
+e27e38bf-30dc-40ba-98c6-28b788afd1a8,03/29/2027 23:50:00,Industrial Production (MoM),LOW,JPY
+21984a28-c72c-4e33-818f-b3723f0623f8,03/29/2027 23:50:00,Industrial Production (YoY),LOW,JPY
+000616dc-ea4a-46f5-b064-6d6b468adb7f,03/30/2027 23:50:00,Large Retailer Sales,MEDIUM,JPY
+5980bd59-5851-423a-8999-9c17266ceeb0,03/30/2027 23:50:00,Retail Trade (YoY),MEDIUM,JPY
+8bf39355-93fd-43ea-a9a7-2cc83ed9670e,03/30/2027 23:50:00,Retail Trade s.a (MoM),MEDIUM,JPY
+c3471120-11f2-41da-940d-46e98eaa4ba9,03/31/2027 05:00:00,Annualized Housing Starts,LOW,JPY
+ed2b47e9-8832-41b2-8c17-2f3771f8eb84,03/31/2027 05:00:00,Construction Orders (YoY),LOW,JPY
+32b966c1-70f3-4988-8392-743f5922d537,03/31/2027 05:00:00,Housing Starts (YoY),LOW,JPY
+c3cd24c5-5ceb-4959-9e12-a781c4e531a8,03/31/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+26d0d4af-4212-474f-8f03-ed0939506c07,03/31/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+00604964-5449-4d2a-87b1-cf89aeb7918c,03/31/2027 23:50:00,Tankan Large All Industry Capex,MEDIUM,JPY
+70012b11-2f5b-498c-8ab3-c3c970211744,03/31/2027 23:50:00,Tankan Large Manufacturing Index,HIGH,JPY
+86a26e43-cadc-4ab8-ac10-a6e316cf5832,03/31/2027 23:50:00,Tankan Large Manufacturing Outlook,MEDIUM,JPY
+6387d4ae-3f94-4c47-b6ba-06b0f0959a3b,03/31/2027 23:50:00,Tankan Non - Manufacturing Index,LOW,JPY
+2e07ecba-428e-4c4e-93c5-ed44885c075c,03/31/2027 23:50:00,Tankan Non - Manufacturing Outlook,LOW,JPY
+9bc21e38-ba61-472b-8d65-e3ade12af562,04/01/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+84e7ad02-4448-46a6-95c3-4dcb9add35e1,04/01/2027 03:35:00,10-y Bond Auction,LOW,JPY
+e04bf7fc-f913-4002-8b7d-6d0ec54e4ef8,04/01/2027 05:00:00,Consumer Confidence Index,LOW,JPY
+96d7d31b-354a-4750-802b-2e8b964b1b57,04/02/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+fe2499d5-995b-4506-b0af-f90d140df11a,04/05/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+0728397b-05f9-4a70-810d-616bc7a63594,04/05/2027 23:50:00,Monetary Base (YoY),LOW,JPY
+c046c3f2-bb6d-46d0-9a53-7be3463d7fd9,04/06/2027 05:00:00,Coincident Index,LOW,JPY
+08947079-faaf-4adb-a5c8-d752be931459,04/06/2027 05:00:00,Leading Economic Index,LOW,JPY
+746c454a-ba7d-432d-9208-fabaa7855924,04/07/2027 23:30:00,Labor Cash Earnings (YoY),MEDIUM,JPY
+7e4233d1-dfa6-4a22-a8f0-8d52b3ab3026,04/07/2027 23:50:00,Current Account n.s.a.,MEDIUM,JPY
+d1381455-a387-433a-bfba-fc85ba43483c,04/07/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+1e89b572-7bc7-44bc-abdc-0751a7c1f881,04/07/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+3be271df-c203-4da4-a74a-34641f6c2a70,04/07/2027 23:50:00,Trade Balance - BOP Basis,LOW,JPY
+12883dce-0043-40ac-b2fc-718806cbc745,04/08/2027 05:00:00,Eco Watchers Survey: Current,LOW,JPY
+083ed7de-0af8-4958-8135-7eeffe47f21b,04/08/2027 05:00:00,Eco Watchers Survey: Outlook,LOW,JPY
+a615b9d7-9ac2-4e69-b6e3-971e7399f7ea,04/08/2027 23:30:00,Overall Household Spending (YoY),LOW,JPY
+f06c1dba-1851-4c11-91cc-a9fa02c1110d,04/08/2027 23:50:00,JP Foreign Reserves,LOW,JPY
+ced1f6fa-a733-496b-8521-22f11036715e,04/08/2027 23:50:00,Money Supply M2+CD (YoY),LOW,JPY
+ecf9aa90-8941-463b-8b33-88d942a4c7d0,04/09/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+e49c1d4c-716a-4e52-9572-aa4f29019b32,04/12/2027 23:50:00,Bank Lending (YoY),LOW,JPY
+22ee0a4e-e0a1-46dc-ad35-402abdf3d636,04/12/2027 23:50:00,Producer Price Index (MoM),LOW,JPY
+7611b1d1-f856-4bfd-b20e-ef5f16d61281,04/12/2027 23:50:00,Producer Price Index (YoY),LOW,JPY
+5c468232-0ad0-49bb-a9a5-bbeb39c9a833,04/14/2027 04:30:00,Capacity Utilization,LOW,JPY
+4fa057f1-04a6-4a37-949e-4cb2c3422ffb,04/14/2027 04:30:00,Industrial Production (MoM),LOW,JPY
+944ff4c8-814b-4fb0-a35f-0c120ceaaaab,04/14/2027 04:30:00,Industrial Production (YoY),LOW,JPY
+e57448ec-0491-4c69-8929-b59023355b5b,04/14/2027 06:00:00,Machine Tool Orders (YoY),LOW,JPY
+c9de382b-0025-4b05-a39d-74580526c028,04/14/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+282d2a9a-2be9-470a-89ae-0783694568fc,04/14/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+15c6a6a0-6580-4764-98a3-e7bd1a45ba95,04/14/2027 23:50:00,Machinery Orders (MoM),LOW,JPY
+911241fe-0d48-4a87-b58e-c4e7663cc6d2,04/14/2027 23:50:00,Machinery Orders (YoY),LOW,JPY
+6817d95d-537b-48f7-8d1e-31f4aeb86305,04/16/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+cce5d12c-31a8-499f-b2c6-7a7f5eeab1e8,04/19/2027 04:30:00,Tertiary Industry Index (MoM),LOW,JPY
+9e9d9d43-a504-47ad-aaa0-7421fb79e96f,04/20/2027 23:50:00,Adjusted Merchandise Trade Balance,MEDIUM,JPY
+d62d5eb4-dc4d-49fa-bf8f-339587848736,04/20/2027 23:50:00,Exports (YoY),MEDIUM,JPY
+9149b47a-c6cb-4294-ae59-aca9e32d457f,04/20/2027 23:50:00,Imports (YoY),MEDIUM,JPY
+c6a52676-c882-4ff8-b7a5-d6d1a9be84ca,04/20/2027 23:50:00,Merchandise Trade Balance Total,MEDIUM,JPY
+de3ece05-8484-4346-a969-0334d0c4fb00,04/21/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+1f25d809-11d6-46da-90bd-5df435445aea,04/21/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+747b26f4-eaff-4be5-b284-49228e5a4f01,04/22/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+4c8afede-c8d3-442b-a3e2-32e6bcca2f84,04/22/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+54436837-a8df-42fb-bfba-74c51a24f61d,04/22/2027 23:30:00,National Consumer Price Index (YoY),MEDIUM,JPY
+4e697e30-80bd-4f35-8d3e-499eceff9507,04/22/2027 23:30:00,"National CPI ex Food, Energy (YoY)",MEDIUM,JPY
+447bb962-40d0-4d95-bdf8-90d2b3cb0c86,04/22/2027 23:30:00,National CPI ex Fresh Food (YoY),MEDIUM,JPY
+9a1e0c61-1747-4b32-991f-66f764d6f6a6,04/23/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+9c378d94-4f34-47ad-bc9d-22aae0294b11,04/26/2027 23:50:00,Corporate Service Price Index (YoY),LOW,JPY
+06e4f81e-6c6e-4d9e-8ae1-523f78613cbe,04/28/2027 03:00:00,BoJ Interest Rate Decision,HIGH,JPY
+521c799e-cb5e-413d-b542-b243b3e84d9c,04/28/2027 03:00:00,BoJ Monetary Policy Statement,HIGH,JPY
+42a8652e-f73d-424e-8455-d3cc9393ffa1,04/28/2027 03:00:00,BoJ Outlook Report,MEDIUM,JPY
+7d5fb669-7e56-4edb-ad24-b93ead0eb78f,04/28/2027 06:30:00,BoJ Press Conference,HIGH,JPY
+a0eb28a5-abb2-4467-8ddb-e6610f5b07c8,04/28/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+91a7565a-e612-4fcf-98f5-7cf901317039,04/28/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+43eb289a-f80a-4d34-9efa-62aa593fd4ae,04/29/2027 05:00:00,Coincident Index,LOW,JPY
+39dc7caf-d9d2-405b-aa85-9ae82e5b7593,04/29/2027 05:00:00,Leading Economic Index,LOW,JPY
+dcab49c3-723d-4ffc-a433-b9445b6ef1b8,04/29/2027 23:30:00,Jobs / Applicants Ratio,LOW,JPY
+a8fe194b-913e-4f09-9bc8-9e93a86bf2b9,04/29/2027 23:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+28ba5a69-5179-4edd-b8e6-1288c1a62df5,04/29/2027 23:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+8c3d4fbc-b249-43b5-8ba1-2b56c83e88f4,04/29/2027 23:30:00,Tokyo CPI ex Fresh Food (YoY),MEDIUM,JPY
+fb3d4ea9-ed7c-4225-a1ba-807b4178e1be,04/29/2027 23:30:00,Unemployment Rate,MEDIUM,JPY
+ac31ac6a-96da-4ed4-a65a-edff66db05f5,04/29/2027 23:50:00,Industrial Production (MoM),LOW,JPY
+1f7d772c-3136-4db2-8023-e9f4053cb74b,04/29/2027 23:50:00,Industrial Production (YoY),LOW,JPY
+b1f70453-db57-4417-8677-7aef333b9580,04/29/2027 23:50:00,Large Retailer Sales,MEDIUM,JPY
+7955aca9-28e9-46dc-a07c-1956fec4e41f,04/29/2027 23:50:00,Retail Trade (YoY),MEDIUM,JPY
+32662a2a-b7c3-4433-8d6e-eacbaead923e,04/29/2027 23:50:00,Retail Trade s.a (MoM),MEDIUM,JPY
+d1a1bb13-ebb3-42e1-b63a-2b6fe6f4b4d2,04/30/2027 05:00:00,Annualized Housing Starts,LOW,JPY
+89480c76-2f5f-4041-8c8d-7dde9cae4e11,04/30/2027 05:00:00,Construction Orders (YoY),LOW,JPY
+0087636e-f5fc-457b-b7de-c10d949b49c8,04/30/2027 05:00:00,Housing Starts (YoY),LOW,JPY
+67394fcd-cd43-4eb1-af5d-cb6521e39a53,04/30/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+59094fdf-8fbc-4234-9222-14f673c389d7,05/02/2027 23:50:00,Monetary Base (YoY),LOW,JPY
+e3ed5622-9a8a-4fa5-bd5d-49d7f919b569,05/03/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+0b523869-bf0f-40ba-98f3-38df22da656d,05/04/2027 03:35:00,10-y Bond Auction,LOW,JPY
+7f1daf3c-2d6d-4aed-9b8c-67f1381650a7,05/04/2027 05:00:00,Consumer Confidence Index,LOW,JPY
+6b5645f1-173a-4e17-a0f7-3f2d645f6a42,05/04/2027 23:30:00,Labor Cash Earnings (YoY),MEDIUM,JPY
+feca06dc-d32c-4dc1-a777-af76aa5a9c4a,05/05/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+ba5b4278-77e8-4861-8bc6-9c872c1e60f6,05/05/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+41dd21b1-02b9-47b3-9973-ca996279bf05,05/05/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+7399ef2d-3d5b-43dc-a83d-dec41b6ff407,05/06/2027 05:00:00,Coincident Index,LOW,JPY
+8b516d9e-e02c-4384-949b-f52c8f44a848,05/06/2027 05:00:00,Leading Economic Index,LOW,JPY
+b4988452-168c-4731-b57c-c983ab127433,05/06/2027 23:30:00,Overall Household Spending (YoY),LOW,JPY
+705cc5b3-8c0f-43c5-865b-8aafab94b792,05/06/2027 23:50:00,BoJ Monetary Policy Meeting Minutes,MEDIUM,JPY
+e68be0c2-139f-431d-a71c-e20e1404314a,05/06/2027 23:50:00,JP Foreign Reserves,LOW,JPY
+5a8a106d-0778-4f37-87e7-725b703368c4,05/07/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+30f56516-ad81-4d4a-954a-b8db0fc2ddaa,05/09/2027 23:50:00,Current Account n.s.a.,MEDIUM,JPY
+f2b4dc38-283c-432e-9d67-9c909587ef85,05/09/2027 23:50:00,Trade Balance - BOP Basis,LOW,JPY
+4ff4a867-41ce-4403-a3a9-51cf7053d270,05/10/2027 05:00:00,Eco Watchers Survey: Current,LOW,JPY
+590ad999-7082-4250-bb35-9f3cac6a8ec4,05/10/2027 05:00:00,Eco Watchers Survey: Outlook,LOW,JPY
+96aed65e-3805-4ab8-ad84-842c9fb874e3,05/10/2027 23:50:00,Bank Lending (YoY),LOW,JPY
+7413ea08-b0c6-435c-ad9c-7ee2c3449910,05/11/2027 06:00:00,Machine Tool Orders (YoY),LOW,JPY
+7cfbdbd9-d4cc-40a0-a2f8-49e7a35929d3,05/11/2027 23:50:00,BoJ Summary of Opinions,LOW,JPY
+720a0607-86a5-4a4c-ba50-e3a7c521c0a5,05/11/2027 23:50:00,Producer Price Index (MoM),LOW,JPY
+1d89b07b-e0be-4cca-9385-4d55e8da3d9b,05/11/2027 23:50:00,Producer Price Index (YoY),LOW,JPY
+7f5701be-0540-4e95-b572-69baff6d71d5,05/12/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+a7bd68ff-b6ed-4c7f-a473-5327901b9485,05/12/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+b5e87eca-5a1d-43af-902f-1d01bc0f409a,05/12/2027 23:50:00,Money Supply M2+CD (YoY),LOW,JPY
+584298e5-0211-46a1-91a4-215be8ed4c15,05/14/2027 04:30:00,Capacity Utilization,LOW,JPY
+9078884c-9b21-42ec-b5ce-8888f2502874,05/14/2027 04:30:00,Industrial Production (MoM),LOW,JPY
+88037dce-7459-44cb-adab-36ff5b10d350,05/14/2027 04:30:00,Industrial Production (YoY),LOW,JPY
+be5a62a1-28dc-4d3a-beb4-8d6e88490a0a,05/14/2027 04:30:00,Tertiary Industry Index (MoM),LOW,JPY
+35c65ce4-5e58-48fc-a29a-a8aa4d3d9e6d,05/14/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+aca17c0b-2c30-4635-974e-1d64808d51b9,05/16/2027 23:50:00,Gross Domestic Product (QoQ),HIGH,JPY
+d1e55429-35df-4b4f-a259-7d947c43b5d5,05/16/2027 23:50:00,Gross Domestic Product Annualized,MEDIUM,JPY
+416224af-c882-4911-b4ac-660ddc380fbf,05/16/2027 23:50:00,Gross Domestic Product Deflator (YoY),MEDIUM,JPY
+e5a132d3-e856-4b37-88e5-34dde839330d,05/18/2027 23:50:00,Machinery Orders (MoM),LOW,JPY
+5fdf5d97-c7bc-488c-b513-bb721ba5abff,05/18/2027 23:50:00,Machinery Orders (YoY),LOW,JPY
+b2d72ccb-0ad3-46e3-8d54-10749309f9b3,05/19/2027 23:50:00,Adjusted Merchandise Trade Balance,MEDIUM,JPY
+5b4bebc9-82d4-4e79-b778-f0db50f0c99f,05/19/2027 23:50:00,Exports (YoY),MEDIUM,JPY
+73ebe609-51ff-4940-9eee-09daec60cb18,05/19/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+9613a6a4-a80f-4891-aedf-e9c697813635,05/19/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+02b2cc13-2b00-4be9-bc70-5083b0e1ea85,05/19/2027 23:50:00,Imports (YoY),MEDIUM,JPY
+caa46eb8-7d46-48e8-beba-f542589f7907,05/19/2027 23:50:00,Merchandise Trade Balance Total,MEDIUM,JPY
+78dc46ad-260c-4a64-96c0-963bb88d0f41,05/20/2027 23:30:00,National Consumer Price Index (YoY),MEDIUM,JPY
+3effe192-0d79-48da-a215-5339d1d0e235,05/20/2027 23:30:00,"National CPI ex Food, Energy (YoY)",MEDIUM,JPY
+9e952509-9b02-43fc-a041-b11e8c55280f,05/20/2027 23:30:00,National CPI ex Fresh Food (YoY),MEDIUM,JPY
+dc68ed28-fa6a-49ff-ba6c-c6f47ef14444,05/21/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+1095982b-ab24-4013-b2a0-6be71ab6251d,05/21/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+5d51b49f-728b-45f4-aba5-bf43e8627777,05/21/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+b3c5ab81-b226-4b91-8725-1fe34ebb5a01,05/25/2027 23:50:00,Corporate Service Price Index (YoY),LOW,JPY
+2cfe0b8d-54db-44bd-9b2c-622cffc953c8,05/26/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+ecefece2-7d0a-436b-a24d-0195d348a89b,05/26/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+6a10cae0-07b5-4e7b-8049-8dd0a5a3b849,05/27/2027 23:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+583dacaa-c5e2-4c71-89d6-1bded8bc4608,05/27/2027 23:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+254e886e-992d-4738-85be-98565eb98945,05/27/2027 23:30:00,Tokyo CPI ex Fresh Food (YoY),MEDIUM,JPY
+cb8d9795-7497-4e8d-b9e2-7d32c2d72f67,05/28/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+e999ccd5-bcdd-4dd9-aad8-913ca8913c8a,05/30/2027 23:50:00,Industrial Production (MoM),LOW,JPY
+1b29616a-63cb-44b3-8429-1a9a5fef8cc5,05/30/2027 23:50:00,Industrial Production (YoY),LOW,JPY
+2a9cf7e9-8747-49be-adee-1d81b6e14380,05/30/2027 23:50:00,Large Retailer Sales,MEDIUM,JPY
+b808acde-a69a-4fbf-8434-a9038283284a,05/30/2027 23:50:00,Retail Trade (YoY),MEDIUM,JPY
+090485df-944b-4a9b-832a-374390b843e2,05/30/2027 23:50:00,Retail Trade s.a (MoM),MEDIUM,JPY
+61c2b7f7-0bea-43a5-9548-fb02264959b7,05/31/2027 05:00:00,Annualized Housing Starts,LOW,JPY
+941dac3f-277d-459d-b8ab-927c53b49c43,05/31/2027 05:00:00,Coincident Index,LOW,JPY
+bf5a3ecc-d0fb-4595-8b5d-fe43e0ce8a90,05/31/2027 05:00:00,Construction Orders (YoY),LOW,JPY
+848c4fb1-a472-4e93-822b-02d913c7581b,05/31/2027 05:00:00,Housing Starts (YoY),LOW,JPY
+325493c6-2e79-4e3f-b21b-e15da4c17c8b,05/31/2027 05:00:00,Leading Economic Index,LOW,JPY
+2711762b-3dcb-4149-a3b1-e39d3c9a5bea,05/31/2027 23:30:00,Jobs / Applicants Ratio,LOW,JPY
+ef90d6fc-6b86-46d8-8cce-33cd9ce7b183,05/31/2027 23:30:00,Unemployment Rate,MEDIUM,JPY
+3ee5aeff-9630-4e7c-8a20-3f0148813710,05/31/2027 23:50:00,Capital Spending,LOW,JPY
+d56daa24-d48f-45ec-b24e-df5247f252c8,06/01/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+2685169e-ff7b-426c-a595-a164589cd6af,06/01/2027 23:50:00,Monetary Base (YoY),LOW,JPY
+f6867f32-e2d0-4778-8459-1d97f04b1f2b,06/02/2027 05:00:00,Consumer Confidence Index,LOW,JPY
+33765db0-54ff-4f3a-9a74-decd6de32f4f,06/02/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+8106791b-3c94-4c84-8a5b-a9316bf5fb3d,06/02/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+bc704feb-fab5-4163-aa8b-698ed1a5a6c4,06/03/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+0a97a5e3-86d8-4dba-b799-0a76d66045ed,06/03/2027 03:35:00,10-y Bond Auction,LOW,JPY
+2f96fcbc-ef0a-4949-9cab-81e032e71f97,06/04/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+6073598e-16ca-4e0d-a205-ae937cedb0b2,06/06/2027 23:30:00,Labor Cash Earnings (YoY),MEDIUM,JPY
+dc549871-ceba-4904-8b6e-ee1185146fe3,06/06/2027 23:50:00,Gross Domestic Product (QoQ),HIGH,JPY
+ae35c5c0-e8ba-48fe-b31f-a8cdb92d6e7c,06/06/2027 23:50:00,Gross Domestic Product Annualized,MEDIUM,JPY
+43df71c7-90f3-4f22-ad07-898c7d54eb3c,06/06/2027 23:50:00,Gross Domestic Product Deflator (YoY),MEDIUM,JPY
+9a724e13-b89c-4281-9a47-989d72eeffef,06/07/2027 05:00:00,Coincident Index,LOW,JPY
+35126ed2-0ca6-476b-af24-1e654d0eea51,06/07/2027 05:00:00,Leading Economic Index,LOW,JPY
+f4d0bb80-5c2a-42d8-aef5-40ea2b9ed1e9,06/07/2027 23:30:00,Overall Household Spending (YoY),LOW,JPY
+15e29456-7f5a-42ef-a650-e64fc5b9fd24,06/08/2027 05:00:00,Eco Watchers Survey: Current,LOW,JPY
+62b34484-29b8-44e6-a164-f07a29dae6a1,06/08/2027 05:00:00,Eco Watchers Survey: Outlook,LOW,JPY
+68afd4ab-53b6-4932-b11d-521e7c147fde,06/08/2027 23:50:00,Current Account n.s.a.,MEDIUM,JPY
+ad6990dc-4595-4174-ad16-014095af8854,06/08/2027 23:50:00,JP Foreign Reserves,LOW,JPY
+f67f3e64-e067-4376-9308-02dce28a8d12,06/08/2027 23:50:00,Money Supply M2+CD (YoY),LOW,JPY
+08e9708a-f9e2-4196-b653-7a7794d4a0ce,06/08/2027 23:50:00,Trade Balance - BOP Basis,LOW,JPY
+3d62ed79-573a-4bf1-9ae7-ac23e6df4440,06/09/2027 23:50:00,Bank Lending (YoY),LOW,JPY
+3207de66-9018-4b18-b1b1-188ff03e5c1b,06/09/2027 23:50:00,BSI Large Manufacturing Conditions Index (QoQ),LOW,JPY
+d49d3b61-1634-4d0a-870c-c9808033d000,06/09/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+ec13ec3b-4c0c-40ec-a871-e113e9cd0434,06/09/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+2a447cbb-9ced-496f-a18f-a37c4fde4c3b,06/10/2027 06:00:00,Machine Tool Orders (YoY),LOW,JPY
+1507e393-2e91-4522-80ba-834a4c89e77a,06/10/2027 23:50:00,Producer Price Index (MoM),LOW,JPY
+eb5920f4-9741-45f4-b6ab-fabae1b2dde0,06/10/2027 23:50:00,Producer Price Index (YoY),LOW,JPY
+26e93cf9-a34d-4949-951c-4d8e826b10f6,06/11/2027 03:00:00,BoJ Interest Rate Decision,HIGH,JPY
+fabdec72-c235-4b56-a187-09a4217bdbb5,06/11/2027 03:00:00,BoJ Monetary Policy Statement,HIGH,JPY
+b33d7b92-8a68-42ca-82e6-3b50224771a6,06/11/2027 06:30:00,BoJ Press Conference,HIGH,JPY
+bfa2ce15-cd83-42b1-a7b7-41a32664e7dd,06/11/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+7c7b04e6-21ae-47d1-b5a4-d5041e3b7609,06/14/2027 04:30:00,Capacity Utilization,LOW,JPY
+00bb0fb7-e704-47d6-aa1d-80c747fe7eb1,06/14/2027 04:30:00,Industrial Production (MoM),LOW,JPY
+eae0878c-1359-46a6-8564-f431907ba19f,06/14/2027 04:30:00,Industrial Production (YoY),LOW,JPY
+3050c197-5d0a-437b-83d8-5b7be31d41c8,06/15/2027 04:30:00,Tertiary Industry Index (MoM),LOW,JPY
+91639775-1a7b-4ab3-9079-5c211fe62dd6,06/15/2027 23:50:00,BoJ Monetary Policy Meeting Minutes,MEDIUM,JPY
+cab12317-8b5c-4241-88a1-28e6967bfc2d,06/16/2027 23:50:00,Adjusted Merchandise Trade Balance,MEDIUM,JPY
+6e7b23a4-d514-411f-bbfd-4b785e9704bf,06/16/2027 23:50:00,Exports (YoY),MEDIUM,JPY
+8d881c80-0461-48d4-9f5e-07cfa742aea6,06/16/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+886a764e-e2ee-4ff0-a1d7-3c6852f38fe4,06/16/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+95f87c91-0d97-4387-ab2b-98e57771ff90,06/16/2027 23:50:00,Imports (YoY),MEDIUM,JPY
+16291cd9-49d4-4d7c-bf10-fee35282c5d8,06/16/2027 23:50:00,Machinery Orders (MoM),LOW,JPY
+624a7f2f-3526-4fdd-940c-81eb26e4c796,06/16/2027 23:50:00,Machinery Orders (YoY),LOW,JPY
+03e2f576-aa8f-4c02-b974-f7d33439e246,06/16/2027 23:50:00,Merchandise Trade Balance Total,MEDIUM,JPY
+259b4a08-9b37-428c-bfbf-7015356922ab,06/17/2027 23:30:00,National Consumer Price Index (YoY),MEDIUM,JPY
+c6779539-a4e6-4b20-9dad-aa1b2e1b2143,06/17/2027 23:30:00,"National CPI ex Food, Energy (YoY)",MEDIUM,JPY
+6dab12be-2e60-48c7-a770-aa69ca8b46db,06/17/2027 23:30:00,National CPI ex Fresh Food (YoY),MEDIUM,JPY
+6f8d8e19-cad4-43ac-9c76-277355eb064a,06/18/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+f6af3c46-58ea-4d1d-8f3b-333f86719901,06/20/2027 23:50:00,BoJ Summary of Opinions,LOW,JPY
+d4ddac81-4016-4e48-98f4-a8aab4e75d3c,06/23/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+224e7e98-6c29-4ff2-8017-e48eb215bdbe,06/23/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+9948133b-f003-4c0e-9d89-3a9af173c382,06/23/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+d937b3ac-1a42-46bc-917f-1ad01ed8883c,06/23/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+2993fc34-9943-46b2-8d7b-5e73121a6bf9,06/24/2027 23:50:00,Corporate Service Price Index (YoY),LOW,JPY
+a6c8e70d-0483-4b96-81c0-7387be930799,06/25/2027 05:00:00,Coincident Index,LOW,JPY
+e2a4f2c4-2481-482e-9702-4aff5273d570,06/25/2027 05:00:00,Leading Economic Index,LOW,JPY
+8d05fb01-3198-4b13-b9ce-b169ba2aa0a3,06/25/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+0767a0d5-3460-4810-b5d9-60caecabdeaf,06/28/2027 23:30:00,Jobs / Applicants Ratio,LOW,JPY
+0db85094-97ca-4ef5-8a32-eb32fa70e349,06/28/2027 23:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+b0d90538-2aae-4b9a-9e8d-dd7a69609947,06/28/2027 23:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+a8f4da08-c872-4470-999c-92cbe498af36,06/28/2027 23:30:00,Tokyo CPI ex Fresh Food (YoY),MEDIUM,JPY
+e6edebfc-156b-4167-aa74-67dfbadf61d4,06/28/2027 23:30:00,Unemployment Rate,MEDIUM,JPY
+04086f5e-1d38-4b98-b0d8-d593fbf9a367,06/29/2027 23:50:00,Industrial Production (MoM),LOW,JPY
+8d058b8c-a117-4a7c-8520-557762d2877a,06/29/2027 23:50:00,Industrial Production (YoY),LOW,JPY
+cbc6ef60-1545-4108-b192-809f2f024860,06/30/2027 05:00:00,Annualized Housing Starts,LOW,JPY
+30e93eb4-db8a-4b0c-a331-f2de5700b7a0,06/30/2027 05:00:00,Construction Orders (YoY),LOW,JPY
+c9ce49c1-9e72-48e1-bfb5-abb4aa47d1aa,06/30/2027 05:00:00,Housing Starts (YoY),LOW,JPY
+e2207ed7-08e2-4d13-99a0-219cdd69b11e,06/30/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+6727d3d4-521d-45e3-a709-7870dca860ab,06/30/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+ef8b652f-0419-4a32-89d4-22b90e46709c,06/30/2027 23:50:00,Large Retailer Sales,MEDIUM,JPY
+d7451435-d7f2-4159-9de1-eb8561496315,06/30/2027 23:50:00,Retail Trade (YoY),MEDIUM,JPY
+85535e1a-915e-4fe5-8526-6073d6b53487,06/30/2027 23:50:00,Retail Trade s.a (MoM),MEDIUM,JPY
+dec58f5e-a455-4391-a8d5-dc6d610ffee5,06/30/2027 23:50:00,Tankan Large All Industry Capex,MEDIUM,JPY
+3f2ad6e0-46b7-4ca1-82b7-6db5307673bc,06/30/2027 23:50:00,Tankan Large Manufacturing Index,HIGH,JPY
+f29f1014-4d1c-4519-b749-32be7f67812e,06/30/2027 23:50:00,Tankan Large Manufacturing Outlook,MEDIUM,JPY
+170b3d8d-4c7a-47c3-a6e0-410bc5487b50,06/30/2027 23:50:00,Tankan Non - Manufacturing Index,LOW,JPY
+d7bf33e4-7f6a-4903-892d-8b3db3912d6d,06/30/2027 23:50:00,Tankan Non - Manufacturing Outlook,LOW,JPY
+7d8e9439-ef9a-4307-a8d2-c0037e65ec9d,07/01/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+41378a40-ac24-47fb-98fc-416a9865f048,07/01/2027 03:35:00,10-y Bond Auction,LOW,JPY
+c6353ff8-e944-4fe8-9778-409fe0e30520,07/01/2027 05:00:00,Consumer Confidence Index,LOW,JPY
+bedcaea9-50d8-48e7-b5cc-86dffd759271,07/02/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+041e5476-9d67-4637-88fd-fccc9a5cc776,07/05/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+7eb0d5b0-2922-4529-ba64-ac695cb83bfe,07/05/2027 23:50:00,Monetary Base (YoY),LOW,JPY
+8cb836e1-416f-456d-83a8-1ec8507237ff,07/07/2027 05:00:00,Coincident Index,LOW,JPY
+5ba63179-25ef-4959-9a94-cc553d3d472f,07/07/2027 05:00:00,Leading Economic Index,LOW,JPY
+6a590b8d-5c3e-4655-a7a5-2a6a2bc03714,07/07/2027 23:30:00,Labor Cash Earnings (YoY),MEDIUM,JPY
+3c14f1b0-969d-429f-8475-22fe9487726e,07/07/2027 23:50:00,Bank Lending (YoY),LOW,JPY
+7871609a-150a-4794-b03c-897fa3f93e2f,07/07/2027 23:50:00,Current Account n.s.a.,MEDIUM,JPY
+c0c80b52-910d-4a7d-96f2-f0ba8e7d67f8,07/07/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+3a1f3cb1-3648-42f6-8f29-fe2152dbe06f,07/07/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+d2618d64-452b-4734-b6ab-ed3c4b0284ba,07/07/2027 23:50:00,Trade Balance - BOP Basis,LOW,JPY
+5eba72cc-d0dc-4dc7-b503-6d02b39226f1,07/08/2027 05:00:00,Eco Watchers Survey: Current,LOW,JPY
+110c2810-6c6e-4d45-865b-7a2844508f26,07/08/2027 05:00:00,Eco Watchers Survey: Outlook,LOW,JPY
+77475753-5562-4762-85cd-dcb480b014f9,07/08/2027 23:30:00,Overall Household Spending (YoY),LOW,JPY
+9222802b-fcf0-40c1-80c6-035351b02692,07/08/2027 23:50:00,JP Foreign Reserves,LOW,JPY
+1e9357d3-c5c8-4492-806c-e4e6797283b1,07/08/2027 23:50:00,Money Supply M2+CD (YoY),LOW,JPY
+a194460a-a495-48fb-ae31-3bcad1718cf4,07/09/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+fc6585af-0a8b-4512-a4ec-4c277aa839cb,07/12/2027 23:50:00,Producer Price Index (MoM),LOW,JPY
+ca7a6978-17cb-4330-b024-e6b46c3c4eb1,07/12/2027 23:50:00,Producer Price Index (YoY),LOW,JPY
+6ad30573-8d35-45c6-97de-4e61efb28b3b,07/13/2027 06:00:00,Machine Tool Orders (YoY),LOW,JPY
+88d7b15d-5578-49a6-b39d-52e53d74f920,07/14/2027 04:30:00,Capacity Utilization,LOW,JPY
+fedbfcfb-a3e0-449a-9f83-618dc03fb639,07/14/2027 04:30:00,Industrial Production (MoM),LOW,JPY
+d41e5ea6-6f0c-4a44-ac4b-b1817d8c3a03,07/14/2027 04:30:00,Industrial Production (YoY),LOW,JPY
+37bf7d5f-1e66-463a-86ce-e248fe7ba7fd,07/14/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+be9c8af8-5ed6-43de-883d-5e03147a07ee,07/14/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+30d9b03d-2978-4d8f-bb21-851c5f4db24b,07/14/2027 23:50:00,Machinery Orders (MoM),LOW,JPY
+d4bd4ce2-c2a7-4394-a6d9-b7fc54919ab8,07/14/2027 23:50:00,Machinery Orders (YoY),LOW,JPY
+64766730-8968-4e0f-b931-f825a7197a56,07/16/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+49365020-7501-48b3-a46c-52c8fa9b73bc,07/19/2027 04:30:00,Tertiary Industry Index (MoM),LOW,JPY
+4e5ddf78-0c36-4db3-82f5-441a1921b9ba,07/20/2027 23:50:00,Adjusted Merchandise Trade Balance,MEDIUM,JPY
+aa53717d-486b-4e0b-b8b8-1dea617118e8,07/20/2027 23:50:00,Exports (YoY),MEDIUM,JPY
+f3c6a9d2-4728-40cb-a11c-753d6b6bd443,07/20/2027 23:50:00,Imports (YoY),MEDIUM,JPY
+2418667f-b7d2-4000-b2b6-802f30f4c9dc,07/20/2027 23:50:00,Merchandise Trade Balance Total,MEDIUM,JPY
+184d590a-a1b8-422b-a7cd-5ec9ed4a7b29,07/21/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+d11a232a-6ae3-474c-a5ae-bc37c900451d,07/21/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+8bc931e4-dfdd-4c8d-a05c-b87d6e2281a2,07/22/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+36ba69c5-82ba-4d5b-a56b-9bd4ed591a51,07/22/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+21644ef7-1dbe-4178-8018-79b4554446ec,07/22/2027 03:00:00,BoJ Interest Rate Decision,HIGH,JPY
+a80fa620-7ea3-4d2d-8c03-cd33d8679342,07/22/2027 03:00:00,BoJ Monetary Policy Statement,HIGH,JPY
+e2f33ee0-5a61-4755-9d82-265fed344fd1,07/22/2027 03:00:00,BoJ Outlook Report,MEDIUM,JPY
+398dd510-ddb3-4304-8bf2-e2284e8baf08,07/22/2027 06:30:00,BoJ Press Conference,HIGH,JPY
+26567675-8133-48af-a8b8-9527d81a1bd2,07/22/2027 23:30:00,National Consumer Price Index (YoY),MEDIUM,JPY
+65d0f085-d66c-48c5-9956-4c30022d5b3e,07/22/2027 23:30:00,"National CPI ex Food, Energy (YoY)",MEDIUM,JPY
+32d67998-b781-4dcb-b18e-fcdb78a64499,07/22/2027 23:30:00,National CPI ex Fresh Food (YoY),MEDIUM,JPY
+f03502e3-320c-4100-86e3-83884cd79b4d,07/23/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+52ba0050-f114-4a4e-8c8e-a36efe14919f,07/26/2027 23:50:00,BoJ Monetary Policy Meeting Minutes,MEDIUM,JPY
+34108c04-327c-48f0-bfb7-9d516dcc4880,07/26/2027 23:50:00,Corporate Service Price Index (YoY),LOW,JPY
+ef76dfbc-5ab9-4440-a391-5de6ac57dc60,07/28/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+c7b7a63b-f4a5-47a3-a7bf-827ecb1ccbfb,07/28/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+b694c242-03ea-499a-a517-426d0dbcc78c,07/29/2027 05:00:00,Coincident Index,LOW,JPY
+f7f7141f-d905-4b69-aaf8-32cf79458edf,07/29/2027 05:00:00,Leading Economic Index,LOW,JPY
+ae94eb48-e7f6-41eb-bfc5-0ffd96b3fe09,07/29/2027 23:30:00,Jobs / Applicants Ratio,LOW,JPY
+a41732ab-7645-414a-bd2a-38cbce51ccb8,07/29/2027 23:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+a39eba07-6836-4d57-b54b-b2d6c000c8a6,07/29/2027 23:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+42afd2d9-d0ca-4565-ad99-7e0c0b327cfe,07/29/2027 23:30:00,Tokyo CPI ex Fresh Food (YoY),MEDIUM,JPY
+4c17628f-3eeb-494f-a4b6-c45e75099d8e,07/29/2027 23:30:00,Unemployment Rate,MEDIUM,JPY
+fe483207-5a48-4e89-af6a-5472fbd35e3a,07/29/2027 23:50:00,BoJ Summary of Opinions,LOW,JPY
+08141a80-c168-40b6-8fc9-7a3edc21ffe4,07/29/2027 23:50:00,Industrial Production (MoM),LOW,JPY
+47c5c674-3a7d-4118-a0a6-dbc14f6f23fd,07/29/2027 23:50:00,Industrial Production (YoY),LOW,JPY
+09d128c7-0c89-43b8-8d7e-94bf39d50bb3,07/29/2027 23:50:00,Large Retailer Sales,MEDIUM,JPY
+257810a3-03f3-455b-8990-45230339f043,07/29/2027 23:50:00,Retail Trade (YoY),MEDIUM,JPY
+e0aaf9d3-ca71-4588-b664-c257a799229d,07/29/2027 23:50:00,Retail Trade s.a (MoM),MEDIUM,JPY
+61fbe46f-1334-4edc-b713-e536c0be6f0f,07/30/2027 05:00:00,Annualized Housing Starts,LOW,JPY
+770d8986-abfd-4ea6-9428-58ba5d5212fa,07/30/2027 05:00:00,Construction Orders (YoY),LOW,JPY
+82802f7b-0540-4240-a62a-897da325d265,07/30/2027 05:00:00,Housing Starts (YoY),LOW,JPY
+9dbc2b3e-95ea-414f-ab4d-dd00afb7950b,07/30/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+0f2e03bf-4760-4ac0-81f8-58f4246a1fc7,08/02/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+9bdcb010-a5d5-4d9b-afff-0918fc483716,08/02/2027 23:50:00,Monetary Base (YoY),LOW,JPY
+2cc46077-46bc-4693-a9ec-138783514eab,08/03/2027 03:35:00,10-y Bond Auction,LOW,JPY
+73612d5d-c330-46ef-a7ff-dfb338cd5cc8,08/04/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+8e4543b4-0200-451e-83c0-c69743fc9dc7,08/04/2027 05:00:00,Consumer Confidence Index,LOW,JPY
+1f437db9-e45f-4249-a04e-eaa894585dde,08/04/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+1a151952-b0e4-4b2c-b818-b261f89eeec3,08/04/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+5bd63651-5019-4d6a-81fc-72e9547d442d,08/05/2027 05:00:00,Coincident Index,LOW,JPY
+d183bdc3-fba0-4413-bbb6-7c57f659b402,08/05/2027 05:00:00,Leading Economic Index,LOW,JPY
+9b898231-9b98-4b9f-aef5-267ce4f2ae60,08/05/2027 23:30:00,Overall Household Spending (YoY),LOW,JPY
+3e9694c2-cbbd-48a2-be14-3b9098c9396c,08/05/2027 23:50:00,JP Foreign Reserves,LOW,JPY
+1fe6d06f-15b9-4002-a2f8-de7a8ffc97ea,08/06/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+952df9cf-617e-4188-94f4-ace1f587d1ec,08/08/2027 23:30:00,Labor Cash Earnings (YoY),MEDIUM,JPY
+c074f90a-f3c2-4737-b55e-9aa072244759,08/08/2027 23:50:00,Bank Lending (YoY),LOW,JPY
+773c0739-7d3f-49ea-a8ad-721485172d61,08/08/2027 23:50:00,Current Account n.s.a.,MEDIUM,JPY
+4da48703-69d9-4e38-8b21-51d8d4a2223c,08/08/2027 23:50:00,Trade Balance - BOP Basis,LOW,JPY
+1ddf45ad-efab-4d32-b6e0-46ee6df1dce0,08/09/2027 05:00:00,Eco Watchers Survey: Current,LOW,JPY
+0732ce42-2f15-4a46-8c02-5c637f966bf2,08/09/2027 05:00:00,Eco Watchers Survey: Outlook,LOW,JPY
+638fc085-eab5-497f-b740-c0a1442c349b,08/10/2027 23:50:00,Money Supply M2+CD (YoY),LOW,JPY
+cc7a6efa-fd61-453a-ac8b-62412e8894a8,08/11/2027 06:00:00,Machine Tool Orders (YoY),LOW,JPY
+4a24799f-278b-4c85-bbb7-cce6c05ab5fb,08/11/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+4c7401f5-d701-4770-9c4a-34d03953f38b,08/11/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+ff93c0ed-3023-4bc3-9b44-44a44900229c,08/11/2027 23:50:00,Producer Price Index (MoM),LOW,JPY
+bf9bb267-edb1-40d7-8691-1dc8e4d9a851,08/11/2027 23:50:00,Producer Price Index (YoY),LOW,JPY
+6d5840f0-786f-4eee-9548-7e3965d44965,08/13/2027 04:30:00,Capacity Utilization,LOW,JPY
+93161cd5-9160-415e-912a-e5845f1490d7,08/13/2027 04:30:00,Industrial Production (MoM),LOW,JPY
+ecdef599-4ca8-4b61-bf87-dc52711ef036,08/13/2027 04:30:00,Industrial Production (YoY),LOW,JPY
+e024f84e-86c4-4ae4-8dcf-3da254969baa,08/13/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+7f247c19-89cb-4a43-8ad9-d760c04a0a99,08/15/2027 23:50:00,Gross Domestic Product (QoQ),HIGH,JPY
+04096a21-5ba5-4956-b95c-50ac66a8c710,08/15/2027 23:50:00,Gross Domestic Product Annualized,MEDIUM,JPY
+dabc4caf-e5be-432a-982e-cd0f6ad2ee64,08/15/2027 23:50:00,Gross Domestic Product Deflator (YoY),MEDIUM,JPY
+70c7f95e-1773-47c5-9514-4ffc625bbf38,08/17/2027 04:30:00,Tertiary Industry Index (MoM),LOW,JPY
+2a81135f-3ac3-4d1d-8bcc-7d18abdee488,08/18/2027 23:50:00,Adjusted Merchandise Trade Balance,MEDIUM,JPY
+71af3b4a-524d-4afb-8194-163f9c27907c,08/18/2027 23:50:00,Exports (YoY),MEDIUM,JPY
+a9c51d7d-c720-4490-8d5a-475173edf8bd,08/18/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+8cfcb140-ba27-4f8f-83a5-777faf85d183,08/18/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+a3673a2f-704a-478f-bac9-08073dc557c4,08/18/2027 23:50:00,Imports (YoY),MEDIUM,JPY
+9c70b519-7c2b-4536-b49d-d437c66177ba,08/18/2027 23:50:00,Machinery Orders (MoM),LOW,JPY
+87dfc090-79b0-485c-a636-5c49d54ae449,08/18/2027 23:50:00,Machinery Orders (YoY),LOW,JPY
+2764e315-d375-4205-a87a-32a922f98776,08/18/2027 23:50:00,Merchandise Trade Balance Total,MEDIUM,JPY
+7b41eca3-2f03-434e-9a4a-a4208917aaae,08/19/2027 23:30:00,National Consumer Price Index (YoY),MEDIUM,JPY
+71aca1df-f395-46da-be51-03467ff96106,08/19/2027 23:30:00,"National CPI ex Food, Energy (YoY)",MEDIUM,JPY
+b0d911c7-99a5-4289-9ac2-a1ef575bfb7e,08/19/2027 23:30:00,National CPI ex Fresh Food (YoY),MEDIUM,JPY
+58aea30d-5ce1-460e-a99f-0d532e97081b,08/20/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+7e5b0d69-8c9d-4451-a4fe-cbc65dc35d6e,08/23/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+f014e569-b651-42b0-a399-ff8d78db14ec,08/23/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+8925a69f-aca5-4169-9b3c-f956b0a73717,08/24/2027 23:50:00,Corporate Service Price Index (YoY),LOW,JPY
+bb938fc0-89e0-48e5-8136-ad650597cc5f,08/25/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+62176778-153c-4637-8bcf-a2169a91020f,08/25/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+6bdb94b1-1f43-4c85-958f-24aeca0a7e94,08/27/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+7e44bf4a-aeae-483e-8407-c29cbde1ed97,08/30/2027 05:00:00,Coincident Index,LOW,JPY
+4f6b7c53-362c-41b4-9b60-1c88645267b2,08/30/2027 05:00:00,Leading Economic Index,LOW,JPY
+acfaeac3-af87-432e-a66e-c8ae05429cac,08/30/2027 23:30:00,Jobs / Applicants Ratio,LOW,JPY
+6955ed39-e826-4e02-9de4-6399ac3d5336,08/30/2027 23:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+64da15f4-d542-4051-9272-7f122180f73b,08/30/2027 23:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+380e305d-6078-4b94-9b0d-77ce4d53ecf9,08/30/2027 23:30:00,Tokyo CPI ex Fresh Food (YoY),MEDIUM,JPY
+c87455be-92a3-4c63-b8ce-b210dba0f5f4,08/30/2027 23:30:00,Unemployment Rate,MEDIUM,JPY
+739d6ecb-c9be-4e06-8954-2c1647b52ad5,08/30/2027 23:50:00,Capital Spending,LOW,JPY
+a6875ded-c86e-4707-830c-fb6c2820fa30,08/30/2027 23:50:00,Industrial Production (MoM),LOW,JPY
+955a75ed-f357-4240-b8dd-4378432769e8,08/30/2027 23:50:00,Industrial Production (YoY),LOW,JPY
+ea4abfed-7d86-4937-8e95-4501c433c0e3,08/31/2027 05:00:00,Annualized Housing Starts,LOW,JPY
+ea04a6bb-9102-4a47-955c-4175059a7dd9,08/31/2027 05:00:00,Construction Orders (YoY),LOW,JPY
+01667a3b-aa75-42bf-8298-57868ab9b01a,08/31/2027 05:00:00,Housing Starts (YoY),LOW,JPY
+c97f3fd6-3142-4e06-abdf-c0601e0ff507,08/31/2027 23:50:00,Large Retailer Sales,MEDIUM,JPY
+95d279e7-7b58-4aed-8f48-dfe977208195,08/31/2027 23:50:00,Retail Trade (YoY),MEDIUM,JPY
+79200555-b9d1-4d12-88f0-9baf9bee47a7,08/31/2027 23:50:00,Retail Trade s.a (MoM),MEDIUM,JPY
+42c15dfe-ff8c-4647-8806-3e86bd5653e1,09/01/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+60fdd5e9-292e-43a7-b359-d3041102ecd3,09/01/2027 05:00:00,Consumer Confidence Index,LOW,JPY
+7e1290ec-969d-487a-ae6b-a7edbe1a4b77,09/01/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+6cb5fd0b-686c-476a-8734-a2c14b032e31,09/01/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+9305bfc8-0087-4bb2-ba9c-19ea5ab4f516,09/01/2027 23:50:00,Monetary Base (YoY),LOW,JPY
+7c894c74-5489-494d-b8a1-6c4136a1974f,09/02/2027 03:35:00,10-y Bond Auction,LOW,JPY
+c294e3b8-55c4-4dc2-95a2-98626568c533,09/03/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+6671b1f4-31ce-4ed2-91d3-27425f08b83f,09/03/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+12c4a0c9-ce7a-4fcd-9bc1-692c16ec0d24,09/06/2027 23:30:00,Overall Household Spending (YoY),LOW,JPY
+869bd570-ec27-4358-8b4b-f50ebef2f3b8,09/06/2027 23:50:00,Gross Domestic Product (QoQ),HIGH,JPY
+21816cdc-f585-4b86-9414-2d21ce7534b1,09/06/2027 23:50:00,Gross Domestic Product Annualized,MEDIUM,JPY
+d3f6dcbb-9aef-4e0b-a3b6-82b9eb8665b9,09/06/2027 23:50:00,Gross Domestic Product Deflator (YoY),MEDIUM,JPY
+993243d9-f89f-4e44-abf3-f6b14549b65e,09/07/2027 05:00:00,Coincident Index,LOW,JPY
+2c7ef56e-3a49-4fdb-992a-a062532d9b9e,09/07/2027 05:00:00,Leading Economic Index,LOW,JPY
+f7b072b5-85e7-47d9-8df8-021c80d3ebf2,09/07/2027 23:30:00,Labor Cash Earnings (YoY),MEDIUM,JPY
+e25c6259-681f-4034-b62e-a89527f47d30,09/07/2027 23:50:00,Current Account n.s.a.,MEDIUM,JPY
+d3e2a01e-6a0d-42fb-a02f-c23604b812f1,09/07/2027 23:50:00,Trade Balance - BOP Basis,LOW,JPY
+6fa225e0-4817-4a8e-87f2-d25e51ce2ef2,09/08/2027 05:00:00,Eco Watchers Survey: Current,LOW,JPY
+1c18ce80-9b1a-40a6-92c5-a34a96e5a5e3,09/08/2027 05:00:00,Eco Watchers Survey: Outlook,LOW,JPY
+e66c4783-9fd4-42f8-8c67-d4726840223d,09/08/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+58d3181f-338d-4e0c-87b4-48a26ec52946,09/08/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+b3acdf9e-45ea-41eb-981f-be32b77e106c,09/08/2027 23:50:00,Money Supply M2+CD (YoY),LOW,JPY
+4e8e7f59-ed14-42b2-a01e-40ec7bfa0b3f,09/09/2027 06:00:00,Machine Tool Orders (YoY),LOW,JPY
+c2538aa2-42b0-4b5a-8c2c-3912bd4146da,09/09/2027 23:50:00,Bank Lending (YoY),LOW,JPY
+c9b269ca-bad1-461c-b2fc-6bce2e321cef,09/09/2027 23:50:00,JP Foreign Reserves,LOW,JPY
+27271c4f-4414-4231-b70c-98301d4864b6,09/09/2027 23:50:00,Producer Price Index (MoM),LOW,JPY
+3c297644-e97a-4e30-92de-10895a1eee74,09/09/2027 23:50:00,Producer Price Index (YoY),LOW,JPY
+a7038be8-a95a-408b-b0b7-f880ee0b0149,09/10/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+0f2d837e-e147-4c53-8bae-95d2bd948031,09/12/2027 23:50:00,BSI Large Manufacturing Conditions Index (QoQ),LOW,JPY
+103b4014-b2a8-46dd-b061-0ec39d0659a5,09/14/2027 04:30:00,Capacity Utilization,LOW,JPY
+d755beb4-dd87-4bd0-bd7a-6d9a0cbf650c,09/14/2027 04:30:00,Industrial Production (MoM),LOW,JPY
+f2f6e3ec-28c4-4271-9b66-5d46e476a3c5,09/14/2027 04:30:00,Industrial Production (YoY),LOW,JPY
+456c4ac9-7485-41b7-a018-6175ab259515,09/15/2027 04:30:00,Tertiary Industry Index (MoM),LOW,JPY
+f045fd41-60df-4246-a6fa-81c5bd4e2dae,09/15/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+efd75f07-c942-4edb-96d5-879414a0d1fc,09/15/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+66a002ef-68a9-45e1-8672-7ce054ad39e2,09/15/2027 23:50:00,Machinery Orders (MoM),LOW,JPY
+7cee05d6-468b-45b4-a41e-6ea45c431789,09/15/2027 23:50:00,Machinery Orders (YoY),LOW,JPY
+5133f63f-3c61-4638-bc11-ad451da3959b,09/17/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+c4e887e7-f88a-4cfd-b5dd-eebabfc6b984,09/21/2027 23:50:00,Adjusted Merchandise Trade Balance,MEDIUM,JPY
+4a896119-1179-48bf-9758-42005105ce7d,09/21/2027 23:50:00,Exports (YoY),MEDIUM,JPY
+25cc9105-2122-4401-9118-b852c5de5a74,09/21/2027 23:50:00,Imports (YoY),MEDIUM,JPY
+2533b074-cc64-4094-bd6c-1aee0b47beb8,09/21/2027 23:50:00,Merchandise Trade Balance Total,MEDIUM,JPY
+30f3054c-b2cb-4c62-a917-277eb0d9ba84,09/22/2027 03:00:00,BoJ Interest Rate Decision,HIGH,JPY
+aece2cc9-9619-4263-bb43-42d938f7c496,09/22/2027 03:00:00,BoJ Monetary Policy Statement,HIGH,JPY
+102ed75c-a32f-40b0-b9fc-305165ad9c9f,09/22/2027 06:30:00,BoJ Press Conference,HIGH,JPY
+cdd08aad-8b99-4547-847d-bce104c34d10,09/22/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+7843926f-56b3-43c8-88b3-a542471ba50b,09/22/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+7df0a6fd-0738-4f5a-ba58-02333f7e03e9,09/23/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+034a08e8-da16-4f48-82ba-21367c052804,09/23/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+606dbfe0-4b70-4f2b-a247-23c01f75f019,09/23/2027 23:30:00,National Consumer Price Index (YoY),MEDIUM,JPY
+a50affde-93ff-4c42-aa72-d29810b9c1f6,09/23/2027 23:30:00,"National CPI ex Food, Energy (YoY)",MEDIUM,JPY
+43ce9bba-af86-4447-82d2-621917b9e6c4,09/23/2027 23:30:00,National CPI ex Fresh Food (YoY),MEDIUM,JPY
+99799dbe-afb1-43a1-87a7-ab277417169a,09/23/2027 23:50:00,Corporate Service Price Index (YoY),LOW,JPY
+7337553d-17f8-4cf4-a06e-f29f610a2a96,09/24/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+6bb396ec-9553-4eb7-acd3-53534ac378dd,09/27/2027 23:50:00,BoJ Monetary Policy Meeting Minutes,MEDIUM,JPY
+b80a56c9-6d79-4e23-9940-6faca2d96494,09/28/2027 05:00:00,Coincident Index,LOW,JPY
+0c017aa8-7dd0-4144-ae05-19684e03d2aa,09/28/2027 05:00:00,Leading Economic Index,LOW,JPY
+bd95359e-55b9-4a70-8571-ed40839ab0b9,09/29/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+00b29fc4-c3b2-45bc-bb55-e1b768e9a1d2,09/29/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+1f1e10d8-fad8-487f-adfe-3b29977cdbea,09/29/2027 23:50:00,Industrial Production (MoM),LOW,JPY
+9644f5fc-d8d7-4c1f-ad95-0fce5d3fcaef,09/29/2027 23:50:00,Industrial Production (YoY),LOW,JPY
+0b11ebff-eaa4-4e38-ba79-416e4d0dea0a,09/30/2027 05:00:00,Annualized Housing Starts,LOW,JPY
+0d95e0bb-7e48-4d5d-b24b-c08ae1be089e,09/30/2027 05:00:00,Construction Orders (YoY),LOW,JPY
+1732e637-5389-42e6-88cf-4f1ff020a445,09/30/2027 05:00:00,Housing Starts (YoY),LOW,JPY
+bfbd101e-f1b4-47d6-80d6-05c34c6ad57b,09/30/2027 23:30:00,Jobs / Applicants Ratio,LOW,JPY
+7524af4a-0c12-491d-b4c2-e4f96036a599,09/30/2027 23:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+46fa77ad-794e-40c5-9186-4dc4336c69fa,09/30/2027 23:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+4e6c5b07-9e68-4190-a3af-c9b9418c424e,09/30/2027 23:30:00,Tokyo CPI ex Fresh Food (YoY),MEDIUM,JPY
+51819c1b-5fc4-4d91-9da3-808298eee02e,09/30/2027 23:30:00,Unemployment Rate,MEDIUM,JPY
+3a99df86-d8a2-4903-9aaf-0432f04c6105,09/30/2027 23:50:00,BoJ Summary of Opinions,LOW,JPY
+8be46deb-0914-4747-a069-23d849a7df71,09/30/2027 23:50:00,Large Retailer Sales,MEDIUM,JPY
+7300f2cb-2e52-4655-99d5-45d92122792c,09/30/2027 23:50:00,Retail Trade (YoY),MEDIUM,JPY
+fed89a11-11a9-47d3-9617-fff5989e38e7,09/30/2027 23:50:00,Retail Trade s.a (MoM),MEDIUM,JPY
+8a71262f-98be-4423-ba59-d88a795b4733,09/30/2027 23:50:00,Tankan Large All Industry Capex,MEDIUM,JPY
+4bc5aee7-8b9e-44a6-a372-c8b14d5f74a3,09/30/2027 23:50:00,Tankan Large Manufacturing Index,HIGH,JPY
+fabf9206-0894-448c-824d-deab706223f4,09/30/2027 23:50:00,Tankan Large Manufacturing Outlook,MEDIUM,JPY
+4bf54699-415b-4539-a7e4-c4d3bb4671ae,09/30/2027 23:50:00,Tankan Non - Manufacturing Index,LOW,JPY
+865bf33c-838f-4fc6-8227-42fc91673457,09/30/2027 23:50:00,Tankan Non - Manufacturing Outlook,LOW,JPY
+95b0fefc-1d5d-409e-bbd2-68383b9edc1b,10/01/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+a26cc802-d129-407f-bd3b-b3e1512adf9d,10/01/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+e581d1ce-e9b2-4f96-bffd-cec9af306b59,10/03/2027 23:50:00,Monetary Base (YoY),LOW,JPY
+e692bdce-b970-4d33-9686-19a6cd1358c3,10/05/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+88482e1f-d4f8-4167-891d-1adeb0ddcd19,10/05/2027 03:35:00,10-y Bond Auction,LOW,JPY
+eeb622c8-6ec8-4069-b9d3-4936e57bb9af,10/05/2027 05:00:00,Consumer Confidence Index,LOW,JPY
+1d7bd090-d778-47bc-9d7d-af13878f95ef,10/06/2027 23:30:00,Labor Cash Earnings (YoY),MEDIUM,JPY
+792f478e-6f78-45bc-82f1-26927091b30a,10/06/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+23cee08a-8371-4cc0-8576-2e9e70a0fc0c,10/06/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+c3f2013f-6d64-4f8c-a89f-4b0424dabbc1,10/07/2027 05:00:00,Coincident Index,LOW,JPY
+aadcd426-47ab-4ca2-a283-aa6b7c6e103a,10/07/2027 05:00:00,Leading Economic Index,LOW,JPY
+d90b330c-6d0a-4160-8231-20d26d45ee4f,10/07/2027 23:30:00,Overall Household Spending (YoY),LOW,JPY
+57a88007-ba6e-42f7-8fb2-02fd46834fec,10/07/2027 23:50:00,Bank Lending (YoY),LOW,JPY
+7504821b-a319-4192-98b4-07a0a15ef1e0,10/07/2027 23:50:00,JP Foreign Reserves,LOW,JPY
+d9e52e36-b3cb-4348-a861-cefee22b1683,10/08/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+f8dc1bc1-2816-4397-8e88-551d248904f2,10/10/2027 23:50:00,Current Account n.s.a.,MEDIUM,JPY
+264400f6-9084-4f14-9e4c-5e105f602e51,10/10/2027 23:50:00,Trade Balance - BOP Basis,LOW,JPY
+5de6cc03-bf02-4a56-a2ab-356dab06d6a0,10/11/2027 05:00:00,Eco Watchers Survey: Current,LOW,JPY
+cc401c23-9421-4204-aa52-a493fcde6707,10/11/2027 05:00:00,Eco Watchers Survey: Outlook,LOW,JPY
+f12187f6-972f-4591-a825-b63a6a6a0481,10/12/2027 23:50:00,Money Supply M2+CD (YoY),LOW,JPY
+46fc98de-e5d0-4d38-9cba-ed23e42074d3,10/13/2027 06:00:00,Machine Tool Orders (YoY),LOW,JPY
+fe6ef31a-e00a-4f28-8a91-29c166ccf8e0,10/13/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+3bf32df0-47f0-444b-b80b-12b7c5c744ec,10/13/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+d03abd4a-87fb-4bf9-9320-392b455e60dd,10/13/2027 23:50:00,Producer Price Index (MoM),LOW,JPY
+5c58d962-5182-43e2-8700-0f1b8d0f5b38,10/13/2027 23:50:00,Producer Price Index (YoY),LOW,JPY
+9fed4d01-111e-4076-8dc4-60795867b1e2,10/14/2027 04:30:00,Capacity Utilization,LOW,JPY
+c667390d-74a4-44f6-8c4c-d5c0be1c1d16,10/14/2027 04:30:00,Industrial Production (MoM),LOW,JPY
+5db52a27-a841-4721-878e-39c2a7f17e39,10/14/2027 04:30:00,Industrial Production (YoY),LOW,JPY
+a2789bd9-fc6c-4842-96b3-85079bbc72b0,10/15/2027 04:30:00,Tertiary Industry Index (MoM),LOW,JPY
+e75be966-7976-4293-895b-7b0d8b1afc3b,10/15/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+f725e70f-9cf2-42f1-9736-6b8e9bf800d5,10/19/2027 23:50:00,Adjusted Merchandise Trade Balance,MEDIUM,JPY
+9426ed65-1c1e-44cb-b490-a83f7de15684,10/19/2027 23:50:00,Exports (YoY),MEDIUM,JPY
+e94b225d-51f5-4187-b078-1807a6cc9d76,10/19/2027 23:50:00,Imports (YoY),MEDIUM,JPY
+2ab6b741-c13d-45a3-b566-1bcabf2c12b6,10/19/2027 23:50:00,Machinery Orders (MoM),LOW,JPY
+48a0baab-314e-4bf0-9021-920db444abfb,10/19/2027 23:50:00,Machinery Orders (YoY),LOW,JPY
+2aa89d15-8cf2-4eb3-8bbe-d20d8480029c,10/19/2027 23:50:00,Merchandise Trade Balance Total,MEDIUM,JPY
+fb32ed9a-a157-4956-9486-88367a7d1ab8,10/20/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+6a511194-2be9-4bf2-b4bb-860384145701,10/20/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+e78f762a-b8f2-453b-87c1-30b8adf6598d,10/21/2027 23:30:00,National Consumer Price Index (YoY),MEDIUM,JPY
+dc26d128-665f-4ea2-9e75-3460b3cd67e8,10/21/2027 23:30:00,"National CPI ex Food, Energy (YoY)",MEDIUM,JPY
+8a00ec25-d95e-490f-b08b-3f52a9623f82,10/21/2027 23:30:00,National CPI ex Fresh Food (YoY),MEDIUM,JPY
+34ed8913-a3cb-48a8-9844-dd5f40db9912,10/22/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+a4a5f8dd-5893-4373-8ee0-ef64ab22e45d,10/22/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+109848e5-4382-4373-8090-c37536b2fb58,10/22/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+9d695701-5f0d-41e4-a530-87a3778ecb1c,10/26/2027 23:50:00,Corporate Service Price Index (YoY),LOW,JPY
+e9373b81-eb3a-4786-b8c8-8afedd697cf6,10/27/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+541e08e1-c0f0-44e7-82ee-64ef8a0e3ba3,10/27/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+66606593-c46e-473f-9001-1ffa7f8af796,10/28/2027 05:00:00,Coincident Index,LOW,JPY
+b532979c-17ff-444d-abdc-b2afb7e7dfa5,10/28/2027 05:00:00,Leading Economic Index,LOW,JPY
+2449d0d2-f646-49f8-b5fd-7c7a898a7e35,10/28/2027 23:30:00,Jobs / Applicants Ratio,LOW,JPY
+b14df697-baf6-41a4-81f5-e57dd08801a2,10/28/2027 23:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+8f8cec44-5192-4148-89a2-0fff0e19d82d,10/28/2027 23:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+b4e682d0-0fb8-468a-89be-238746f715ed,10/28/2027 23:30:00,Tokyo CPI ex Fresh Food (YoY),MEDIUM,JPY
+63fc026a-e9bb-4687-93c6-ee37daba7fd4,10/28/2027 23:30:00,Unemployment Rate,MEDIUM,JPY
+7444a0ba-e69a-4968-93e0-32536710109b,10/28/2027 23:50:00,Industrial Production (MoM),LOW,JPY
+69df897a-f1d8-4a40-9e90-5223f4c70c59,10/28/2027 23:50:00,Industrial Production (YoY),LOW,JPY
+7488f1e0-378d-4d0d-b097-ea9f3f43afde,10/28/2027 23:50:00,Large Retailer Sales,MEDIUM,JPY
+97b8e1f3-3109-47b8-90eb-c323fc36e5bf,10/28/2027 23:50:00,Retail Trade (YoY),MEDIUM,JPY
+e2566705-1a9d-4633-a4d8-3056471c6884,10/28/2027 23:50:00,Retail Trade s.a (MoM),MEDIUM,JPY
+b70d915a-5050-429c-a05e-e86df72598b7,10/29/2027 03:00:00,BoJ Interest Rate Decision,HIGH,JPY
+e34da464-1a2a-4ca3-8155-b6b57c166968,10/29/2027 03:00:00,BoJ Monetary Policy Statement,HIGH,JPY
+45641cdf-a417-430f-a497-93822fb64430,10/29/2027 03:00:00,BoJ Outlook Report,MEDIUM,JPY
+1d52d9a4-917a-44a6-8c79-19e14bdbcce1,10/29/2027 05:00:00,Annualized Housing Starts,LOW,JPY
+a9c88233-e685-48d7-a4ed-eaaf8d01969f,10/29/2027 05:00:00,Construction Orders (YoY),LOW,JPY
+efb655c1-a914-4e05-94d3-e5bc0a3b5ab6,10/29/2027 05:00:00,Housing Starts (YoY),LOW,JPY
+93c7468e-83e7-4c1e-9060-2a94326f435a,10/29/2027 06:30:00,BoJ Press Conference,HIGH,JPY
+9d75647c-a563-4d27-893b-e2582220d4b0,10/29/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+33bd2bde-a0ba-4e1a-9a58-3bd6f7a05509,11/01/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+d5619717-b366-4772-b311-19f2883fd607,11/02/2027 03:35:00,10-y Bond Auction,LOW,JPY
+28afdad8-0906-4622-8110-3342c1b0b413,11/02/2027 23:50:00,Monetary Base (YoY),LOW,JPY
+f5a9a801-4800-41ea-92e6-ac148950e042,11/03/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+4ddc95c1-eee8-442c-bcde-070e315c5f5a,11/03/2027 23:50:00,BoJ Monetary Policy Meeting Minutes,MEDIUM,JPY
+bd071a64-611a-4160-8631-321a409f65f7,11/03/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+0659e400-7ed2-4065-9192-73062b95eabe,11/03/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+e76a6d27-c155-4b97-8ef1-32694e84eedd,11/04/2027 05:00:00,Consumer Confidence Index,LOW,JPY
+506c87a5-0932-4b8c-b2f2-ab5e96c4dee1,11/04/2027 23:50:00,JP Foreign Reserves,LOW,JPY
+21f57417-75ed-4fe3-a996-abf8ff7b2176,11/05/2027 05:00:00,Coincident Index,LOW,JPY
+5d294b4b-eb79-40f4-967d-379ba151333a,11/05/2027 05:00:00,Leading Economic Index,LOW,JPY
+0d5d9ab7-a8d7-4820-9f58-07cea8c4f1fe,11/05/2027 19:30:00,CFTC JPY NC Net Positions,LOW,JPY
+659272e0-ccd8-49cc-8914-9974f48779cf,11/07/2027 23:30:00,Labor Cash Earnings (YoY),MEDIUM,JPY
+fed20dd8-6492-48d9-bba4-6b6140d9cc8e,11/07/2027 23:50:00,Current Account n.s.a.,MEDIUM,JPY
+cabc3dc0-b934-43c6-aeba-3cf176ffa66b,11/07/2027 23:50:00,Trade Balance - BOP Basis,LOW,JPY
+62a2d86d-7625-4ef9-a619-6926614081c9,11/08/2027 05:00:00,Eco Watchers Survey: Current,LOW,JPY
+996944a7-63e2-46b2-bd55-98c89d4a20f1,11/08/2027 05:00:00,Eco Watchers Survey: Outlook,LOW,JPY
+c55b1950-2dd3-4f23-be4a-aeb5b1b8c9b2,11/08/2027 23:30:00,Overall Household Spending (YoY),LOW,JPY
+6fe151ff-4ef7-4fed-9a35-a42588de9552,11/08/2027 23:50:00,BoJ Summary of Opinions,LOW,JPY
+116a584d-9cc7-4629-8bd7-4731fa38a150,11/09/2027 23:50:00,Bank Lending (YoY),LOW,JPY
+0b1242d3-76ce-4421-8810-85bc4500db13,11/09/2027 23:50:00,Money Supply M2+CD (YoY),LOW,JPY
+12bf0464-8210-4f0e-9f29-8120da09e40e,11/10/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+a9b589aa-a88b-4f44-b0c1-ae58a8c04cca,11/10/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+e2eeab8d-48a0-41d9-9bf8-32638224b39e,11/11/2027 06:00:00,Machine Tool Orders (YoY),LOW,JPY
+fe3486f9-2e01-4d61-9f3e-260599fef94f,11/11/2027 23:50:00,Producer Price Index (MoM),LOW,JPY
+2ce42730-c2f8-4c98-ac34-d2048df4b477,11/11/2027 23:50:00,Producer Price Index (YoY),LOW,JPY
+52ded0cd-d5b8-4ef3-b694-ca749365f038,11/12/2027 04:30:00,Capacity Utilization,LOW,JPY
+9e273174-9875-4c7d-9aeb-b35d4c42ca9b,11/12/2027 04:30:00,Industrial Production (MoM),LOW,JPY
+074f5cf4-5f28-4c40-b5ba-55a96fd8a57a,11/12/2027 04:30:00,Industrial Production (YoY),LOW,JPY
+9d7f189b-e9d3-4ae2-a8c2-3c3396e7e665,11/12/2027 20:30:00,CFTC JPY NC Net Positions,LOW,JPY
+13e9ccf2-f8e7-4754-9ef5-074c59419e36,11/15/2027 04:30:00,Tertiary Industry Index (MoM),LOW,JPY
+9d986b8f-45f0-4bcf-997e-7d3531fdfc48,11/16/2027 23:50:00,Gross Domestic Product (QoQ),HIGH,JPY
+7700e4e5-47a2-4140-9afa-1fdb887bb3af,11/16/2027 23:50:00,Gross Domestic Product Annualized,MEDIUM,JPY
+747f749c-3d9f-42a3-9d00-7cb163080adf,11/16/2027 23:50:00,Gross Domestic Product Deflator (YoY),MEDIUM,JPY
+476cda47-5ee6-41d9-883b-c75e4ce20955,11/17/2027 23:50:00,Adjusted Merchandise Trade Balance,MEDIUM,JPY
+3cb7532c-dec3-47ec-870a-76979e0822e9,11/17/2027 23:50:00,Exports (YoY),MEDIUM,JPY
+4480a531-2782-41c2-8085-72501b4ab45a,11/17/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+38f66b78-e871-416a-b44d-0c81902795d1,11/17/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+8a708324-7025-4132-b211-c6caa025edce,11/17/2027 23:50:00,Imports (YoY),MEDIUM,JPY
+158c359c-ac1d-49b3-9a94-ebcd75a17f08,11/17/2027 23:50:00,Machinery Orders (MoM),LOW,JPY
+31167e2b-7964-4e4a-96f2-376429a34494,11/17/2027 23:50:00,Machinery Orders (YoY),LOW,JPY
+afc2173d-af68-4bb1-8edb-83a3e4e6a464,11/17/2027 23:50:00,Merchandise Trade Balance Total,MEDIUM,JPY
+ab4cd029-6223-47ba-ab8a-c116f2d64373,11/18/2027 23:30:00,National Consumer Price Index (YoY),MEDIUM,JPY
+4568542d-2d64-4b9f-867a-2dae8de2cd9d,11/18/2027 23:30:00,"National CPI ex Food, Energy (YoY)",MEDIUM,JPY
+5a9f0e06-063e-4b6b-ae87-bd5f8ee14195,11/18/2027 23:30:00,National CPI ex Fresh Food (YoY),MEDIUM,JPY
+27f772ab-463a-4449-91b7-188943943a9f,11/19/2027 20:30:00,CFTC JPY NC Net Positions,LOW,JPY
+35eec871-9ac7-47f5-a74b-b944c12d6af7,11/23/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+f33e5d2c-3bce-489e-a7c9-f842f10cb4b5,11/23/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+b89ea3c4-4fa1-497f-aff8-94ecc62ae4bd,11/24/2027 23:50:00,Corporate Service Price Index (YoY),LOW,JPY
+abcec6a6-04c2-40f7-b3ba-44c8756f76e1,11/24/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+ede8c10d-1a86-4f22-8230-8ea3dbe75817,11/24/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+4d5f3bf2-4080-4bf3-b13d-6f84a7b5a1c6,11/25/2027 23:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+9bdf9daf-a5ff-4829-960e-21ae868a9eda,11/25/2027 23:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+1bd65483-e1c0-4465-b6f0-014811938d64,11/25/2027 23:30:00,Tokyo CPI ex Fresh Food (YoY),MEDIUM,JPY
+f6cc3bab-ba7d-422e-8132-10b484bbf2c6,11/26/2027 20:30:00,CFTC JPY NC Net Positions,LOW,JPY
+88576ccb-28aa-4bb0-81b5-0725940552cb,11/28/2027 23:50:00,Industrial Production (MoM),LOW,JPY
+6f6e5815-6aeb-4771-8e8a-002adad70e29,11/28/2027 23:50:00,Industrial Production (YoY),LOW,JPY
+e79f90ae-3e5d-49bd-b338-f4dede58b938,11/29/2027 05:00:00,Coincident Index,LOW,JPY
+f21bb33e-c557-46be-afee-ec00a7ce20da,11/29/2027 05:00:00,Leading Economic Index,LOW,JPY
+b35a5511-7ad9-4125-9c76-a46b658c528d,11/29/2027 23:30:00,Jobs / Applicants Ratio,LOW,JPY
+b19c5097-0272-4402-b4a6-dafbeaf394f0,11/29/2027 23:30:00,Unemployment Rate,MEDIUM,JPY
+a3c701fc-f051-4f1a-baec-b83244396c4f,11/29/2027 23:50:00,Capital Spending,LOW,JPY
+d38d81d6-2dd5-445c-a9f2-105d5f07ea22,11/30/2027 05:00:00,Annualized Housing Starts,LOW,JPY
+f384b4b1-9c57-4e68-ba39-9671a44cb340,11/30/2027 05:00:00,Construction Orders (YoY),LOW,JPY
+e834af58-b055-4482-8622-99cda3a88d67,11/30/2027 05:00:00,Housing Starts (YoY),LOW,JPY
+b50e7985-1a30-4410-a013-d40dee18217f,11/30/2027 23:50:00,Large Retailer Sales,MEDIUM,JPY
+8c82e6b2-8a2b-4e81-9f75-48a57558168f,11/30/2027 23:50:00,Retail Trade (YoY),MEDIUM,JPY
+fe709acf-ae69-4227-9a32-f5ce1569fcf3,11/30/2027 23:50:00,Retail Trade s.a (MoM),MEDIUM,JPY
+7246b930-17fb-4a53-9660-fbfa5888fa10,12/01/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+63b8f882-3217-4355-8c49-83a6d7645655,12/01/2027 05:00:00,Consumer Confidence Index,LOW,JPY
+2cc639f4-be60-4c3f-838b-0ea4d64238ed,12/01/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+d08f6f16-0fc5-4e02-b62d-4eb09981be60,12/01/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+6babd94d-f1ed-4ea3-805a-2e1e48561d0d,12/01/2027 23:50:00,Monetary Base (YoY),LOW,JPY
+f28c8392-015d-48f1-8d27-2eb06191e13b,12/02/2027 03:35:00,10-y Bond Auction,LOW,JPY
+53d0a64b-7a7f-468e-83ce-e5c4bc8d56d0,12/03/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+ef39f6c8-b60f-4772-8af3-bfa9789b1a8a,12/03/2027 20:30:00,CFTC JPY NC Net Positions,LOW,JPY
+90b84fec-d1a3-4e5a-9311-0f6baabdacd1,12/05/2027 23:50:00,Gross Domestic Product (QoQ),HIGH,JPY
+e16ab887-6d24-4778-83fa-50a37940331a,12/05/2027 23:50:00,Gross Domestic Product Annualized,MEDIUM,JPY
+adad773c-23c2-4f28-9142-57be5cfc5258,12/05/2027 23:50:00,Gross Domestic Product Deflator (YoY),MEDIUM,JPY
+801c98a0-22f1-4bc3-bb42-68e79dde1e43,12/06/2027 23:30:00,Overall Household Spending (YoY),LOW,JPY
+19556c02-e961-4615-9464-b7d844ddfa02,12/07/2027 23:30:00,Labor Cash Earnings (YoY),MEDIUM,JPY
+6366adc0-4196-48cf-880f-93afd3121983,12/07/2027 23:50:00,Current Account n.s.a.,MEDIUM,JPY
+f94700bb-a251-4881-a7b3-a29dda83e971,12/07/2027 23:50:00,Trade Balance - BOP Basis,LOW,JPY
+9fa78242-cd90-477c-a729-26dd613fccf6,12/08/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+c2cbf1b6-b4f3-4e6b-89ea-3d0d73cb269d,12/08/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+cced6f49-f155-4e1f-b422-07912dc2d960,12/09/2027 05:00:00,Coincident Index,LOW,JPY
+fb448eb3-4d35-418f-9b6a-d38db2f668a5,12/09/2027 05:00:00,Eco Watchers Survey: Current,LOW,JPY
+86fcf2af-c7d8-4097-bda1-032dc7f625f2,12/09/2027 05:00:00,Eco Watchers Survey: Outlook,LOW,JPY
+62bc88ea-a572-4cf5-b680-ae5ae49bf1b2,12/09/2027 05:00:00,Leading Economic Index,LOW,JPY
+baeb0bc6-9332-4709-b2bc-c4d9ed6f9d51,12/09/2027 06:00:00,Machine Tool Orders (YoY),LOW,JPY
+a2d5f561-b941-41ce-a77b-be31c9f67409,12/09/2027 23:50:00,Bank Lending (YoY),LOW,JPY
+bac4999e-5687-4314-a632-118f68187668,12/09/2027 23:50:00,BSI Large Manufacturing Conditions Index (QoQ),LOW,JPY
+54ddb8f2-de55-4be4-b0fe-20101f312e27,12/09/2027 23:50:00,JP Foreign Reserves,LOW,JPY
+0d6c9d62-eae8-4586-a754-a4f3f495320a,12/09/2027 23:50:00,Money Supply M2+CD (YoY),LOW,JPY
+4c154ed6-4d26-424d-ab75-d1e2b14c85ce,12/09/2027 23:50:00,Producer Price Index (MoM),LOW,JPY
+3dd881eb-8839-4fc2-993a-612315b7b5ed,12/09/2027 23:50:00,Producer Price Index (YoY),LOW,JPY
+bcee1779-677b-4f8f-9b7e-468a551c6d36,12/10/2027 20:30:00,CFTC JPY NC Net Positions,LOW,JPY
+0be31fa4-4fa5-4a06-b906-fd769abfec68,12/12/2027 23:50:00,Tankan Large All Industry Capex,MEDIUM,JPY
+7a8379df-c062-417b-b697-a58d3faf2877,12/12/2027 23:50:00,Tankan Large Manufacturing Index,HIGH,JPY
+a73dce44-c4a0-4195-8e09-3975a546271e,12/12/2027 23:50:00,Tankan Large Manufacturing Outlook,MEDIUM,JPY
+e188b33e-1bd6-4d1f-9ffa-4615a1e3112d,12/12/2027 23:50:00,Tankan Non - Manufacturing Index,LOW,JPY
+1912e62f-cf85-47e2-8a59-417812d31ccd,12/12/2027 23:50:00,Tankan Non - Manufacturing Outlook,LOW,JPY
+7cc5bad4-85dc-426b-975e-ed5cf55cf10f,12/14/2027 04:30:00,Capacity Utilization,LOW,JPY
+900c38f1-377e-4373-b425-cc8765177d53,12/14/2027 04:30:00,Industrial Production (MoM),LOW,JPY
+a28b4b94-b5e9-4f57-869c-1d059e2b5c10,12/14/2027 04:30:00,Industrial Production (YoY),LOW,JPY
+7b53d327-6d4b-4f5a-97ed-ea532211318e,12/15/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+d71bf6b9-9a4a-4844-84f9-976eaff21315,12/15/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+84d5d309-49f6-42d3-bd82-405e55a61924,12/15/2027 23:50:00,Machinery Orders (MoM),LOW,JPY
+581ac46f-9349-408e-856b-9b4d6012fdc0,12/15/2027 23:50:00,Machinery Orders (YoY),LOW,JPY
+d7ba0c63-fa74-4056-a19d-e1c5d3f4288b,12/16/2027 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+81913905-cf0b-43e0-ba5f-9ac93603063b,12/16/2027 00:30:00,Jibun Bank Services PMI,LOW,JPY
+569be03f-de1a-4b1a-b135-de371f0179f9,12/16/2027 23:30:00,National Consumer Price Index (YoY),MEDIUM,JPY
+7050c7ae-7603-4cd5-a610-96e4b7914295,12/16/2027 23:30:00,"National CPI ex Food, Energy (YoY)",MEDIUM,JPY
+e77ea4f1-f0aa-4600-95d9-6b211b6d77ce,12/16/2027 23:30:00,National CPI ex Fresh Food (YoY),MEDIUM,JPY
+890e408a-d1cd-4543-bfab-cb95f07fb788,12/16/2027 23:50:00,Adjusted Merchandise Trade Balance,MEDIUM,JPY
+a1640a21-7ee1-449e-afee-871de826892f,12/16/2027 23:50:00,Exports (YoY),MEDIUM,JPY
+61d5afc7-bb22-4db5-9ec7-b8f988d03d48,12/16/2027 23:50:00,Imports (YoY),MEDIUM,JPY
+3e2bc1fb-a667-43ca-a110-3b2dbed1a5b7,12/16/2027 23:50:00,Merchandise Trade Balance Total,MEDIUM,JPY
+341be478-9357-4c76-b18f-cf565fccd2d5,12/17/2027 03:00:00,BoJ Interest Rate Decision,HIGH,JPY
+78e85b69-cf94-448a-b815-b2d8fdcebbd4,12/17/2027 03:00:00,BoJ Monetary Policy Statement,HIGH,JPY
+f86d5024-294e-4212-a5d2-04346e504d04,12/17/2027 04:30:00,Tertiary Industry Index (MoM),LOW,JPY
+2cff3dab-a4a7-48ef-bfff-f3fce1ff4960,12/17/2027 06:30:00,BoJ Press Conference,HIGH,JPY
+506769d5-1403-4ee3-8da8-9a8cd30bab8e,12/17/2027 20:30:00,CFTC JPY NC Net Positions,LOW,JPY
+cbea17bf-ba96-47f4-81f5-ded029af421c,12/21/2027 23:50:00,BoJ Monetary Policy Meeting Minutes,MEDIUM,JPY
+816eb998-f197-4c05-abac-c6f32d5c7589,12/22/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+ade8a5f0-8252-43a2-96b5-1e938748663f,12/22/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+050f26c5-b1ed-4a39-b09a-7c4f7b9cd59a,12/23/2027 23:50:00,Corporate Service Price Index (YoY),LOW,JPY
+4cde8b18-2922-457a-b516-869852f77fdf,12/24/2027 05:00:00,Coincident Index,LOW,JPY
+e3842914-84cf-4839-8327-d6697fb55509,12/24/2027 05:00:00,Leading Economic Index,LOW,JPY
+adbde79c-fbbc-438b-b9ef-6cd9b2d36a6b,12/24/2027 20:30:00,CFTC JPY NC Net Positions,LOW,JPY
+6200620c-f6d9-4170-b832-7a303fdf26e3,12/26/2027 23:50:00,BoJ Summary of Opinions,LOW,JPY
+74cdfc0b-da1a-45d2-b898-2bea111c7541,12/26/2027 23:50:00,Industrial Production (MoM),LOW,JPY
+d9272300-546c-44c1-922c-1376b54fece4,12/26/2027 23:50:00,Industrial Production (YoY),LOW,JPY
+5227a49c-872f-40da-9929-b150ab87775a,12/26/2027 23:50:00,Large Retailer Sales,MEDIUM,JPY
+1feae4d3-1b5b-491e-8f13-6d5d2a67b6b4,12/26/2027 23:50:00,Retail Trade (YoY),MEDIUM,JPY
+953742f0-f826-4a9d-9135-305a21ed1f0b,12/26/2027 23:50:00,Retail Trade s.a (MoM),MEDIUM,JPY
+7efa8727-c7b0-49a3-8c59-80d372838be5,12/27/2027 05:00:00,Annualized Housing Starts,LOW,JPY
+80355d71-3bf3-43ec-b4e4-5b35bf40fe27,12/27/2027 05:00:00,Construction Orders (YoY),LOW,JPY
+34813734-4f2e-45bc-b6c8-e5be0058a124,12/27/2027 05:00:00,Housing Starts (YoY),LOW,JPY
+3dd15e06-c1e9-4254-b1dc-1d9d6e06afdb,12/27/2027 23:30:00,Jobs / Applicants Ratio,LOW,JPY
+6db93873-4d00-4844-a4fd-6f3cf946e980,12/27/2027 23:30:00,Unemployment Rate,MEDIUM,JPY
+0d1ec911-f904-4abb-891e-dc222d242914,12/29/2027 23:50:00,Foreign Bond Investment,LOW,JPY
+b8abafbd-ac0b-4fc9-9691-c37e5e7c4ff1,12/29/2027 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+d531204f-ce2b-4ade-9158-e0032a802936,12/31/2027 20:30:00,CFTC JPY NC Net Positions,LOW,JPY
+53154045-7ca2-4d0f-b7eb-65f7cdc66ba8,01/03/2028 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+24445ae2-8ac6-4e03-b651-3b7befadc169,01/04/2028 03:35:00,10-y Bond Auction,LOW,JPY
+d61130f8-9c83-4f5e-a830-251899851922,01/04/2028 05:00:00,Consumer Confidence Index,LOW,JPY
+c231846f-3377-4e38-8e0e-7c21bbae965a,01/05/2028 00:30:00,Jibun Bank Services PMI,LOW,JPY
+cf358fce-d01f-45f1-8cf9-94e31b8a06b2,01/05/2028 23:50:00,Foreign Bond Investment,LOW,JPY
+4f5dd30e-ec61-450a-beb8-a4393a2b3ef7,01/05/2028 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+d22f692b-5012-448a-8eeb-2f1ea25e8f07,01/05/2028 23:50:00,Monetary Base (YoY),LOW,JPY
+c31a228e-93db-4b56-bc51-ae40516781dc,01/06/2028 05:00:00,Coincident Index,LOW,JPY
+fcdffdec-27ea-4a5d-9f47-e141db41d4e0,01/06/2028 05:00:00,Leading Economic Index,LOW,JPY
+da484bc9-38ef-4285-a0a6-932db5fa0fc7,01/06/2028 23:30:00,Labor Cash Earnings (YoY),MEDIUM,JPY
+a9fdd06a-8a5b-4b3a-982a-e077bb861c77,01/06/2028 23:30:00,Overall Household Spending (YoY),LOW,JPY
+cf91eae9-5234-48f1-9a60-2dff39330eec,01/06/2028 23:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+71f1c289-a4d9-46d5-9d9f-03f795bdf316,01/06/2028 23:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+53325877-f367-4e96-8140-605a544a68ac,01/06/2028 23:30:00,Tokyo CPI ex Fresh Food (YoY),MEDIUM,JPY
+11775933-ec80-4a89-aafa-2f5a5e93cf80,01/06/2028 23:50:00,JP Foreign Reserves,LOW,JPY
+2761249e-1bd6-47d5-8345-e6dffbe18bd9,01/07/2028 20:30:00,CFTC JPY NC Net Positions,LOW,JPY
+063abacb-def3-4534-9f3d-2930d2227092,01/09/2028 23:50:00,Bank Lending (YoY),LOW,JPY
+391b16a9-28b6-4f41-912e-db378ae55bbc,01/09/2028 23:50:00,Current Account n.s.a.,MEDIUM,JPY
+2a21a8c2-298c-42e1-87ee-33464dd51e46,01/09/2028 23:50:00,Money Supply M2+CD (YoY),LOW,JPY
+de3143d1-8e2c-49f9-88cc-38a30ab95c02,01/09/2028 23:50:00,Trade Balance - BOP Basis,LOW,JPY
+f3ebc7e2-ac77-476e-8937-448ccd2ae7fb,01/10/2028 05:00:00,Eco Watchers Survey: Current,LOW,JPY
+6b0b224a-50f3-4d3a-9809-1f7cee688a91,01/10/2028 05:00:00,Eco Watchers Survey: Outlook,LOW,JPY
+140f2b61-79d7-41b3-8271-025a9f0eead1,01/12/2028 06:00:00,Machine Tool Orders (YoY),LOW,JPY
+339aad0f-3994-46bc-b3b4-662916df9645,01/12/2028 23:50:00,Foreign Bond Investment,LOW,JPY
+1f9805a7-072d-4372-a382-ebfcd4fbe9b0,01/12/2028 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+3bc5abba-44c7-4bb9-8199-118e29788563,01/12/2028 23:50:00,Producer Price Index (MoM),LOW,JPY
+02f4035f-3592-4381-a209-fe62f2abb46a,01/12/2028 23:50:00,Producer Price Index (YoY),LOW,JPY
+b723ddae-789e-4a6f-83ec-345a86b17adb,01/14/2028 04:30:00,Capacity Utilization,LOW,JPY
+0dd403fc-d4e7-4b4d-9bf1-4cbe968ab9eb,01/14/2028 04:30:00,Industrial Production (MoM),LOW,JPY
+0d817772-80c2-44b5-8800-a9be3b8be1d1,01/14/2028 04:30:00,Industrial Production (YoY),LOW,JPY
+17c049c6-8c3c-4a2b-a514-26a7cb9cd910,01/14/2028 04:30:00,Tertiary Industry Index (MoM),LOW,JPY
+50c3cedf-1964-49ac-a31d-b35ca94f0132,01/18/2028 23:50:00,Adjusted Merchandise Trade Balance,MEDIUM,JPY
+f32089b4-14c9-4416-ae73-98c29140b5c9,01/18/2028 23:50:00,Exports (YoY),MEDIUM,JPY
+ead78ca2-540e-4908-a0a7-e58fd939ef24,01/18/2028 23:50:00,Imports (YoY),MEDIUM,JPY
+64543f76-9f63-4934-9924-2c0c76a27bc0,01/18/2028 23:50:00,Merchandise Trade Balance Total,MEDIUM,JPY
+25763bb3-a8e3-48c3-a4d4-5fd32dfc12e7,01/19/2028 23:50:00,Foreign Bond Investment,LOW,JPY
+c7e4ab12-16c3-408e-89e1-2642e13a12e3,01/19/2028 23:50:00,Foreign Investment in Japan Stocks,LOW,JPY
+156b3ae8-96d0-467e-ae46-3fcf97c5e731,01/19/2028 23:50:00,Machinery Orders (MoM),LOW,JPY
+ff65db5f-1a6f-44ba-9d93-77dbe37567b1,01/19/2028 23:50:00,Machinery Orders (YoY),LOW,JPY
+7938e86f-3d17-466e-9a85-3500b28c4060,01/20/2028 23:30:00,National Consumer Price Index (YoY),MEDIUM,JPY
+b85812ad-ce95-4a4d-b692-93d3c96ec1a6,01/20/2028 23:30:00,"National CPI ex Food, Energy (YoY)",MEDIUM,JPY
+bd9b1a65-29d9-461e-84ad-2990eacad506,01/20/2028 23:30:00,National CPI ex Fresh Food (YoY),MEDIUM,JPY
+d11e8c6e-7e4c-4e0f-9c82-6e86e58895c9,01/21/2028 03:00:00,BoJ Outlook Report,MEDIUM,JPY
+18d78b84-801e-4dd3-a01c-f0916c76e56c,01/24/2028 00:30:00,Jibun Bank Manufacturing PMI,LOW,JPY
+ec4ff938-1af9-4fb9-9ca0-845f4f6bc767,01/24/2028 00:30:00,Jibun Bank Services PMI,LOW,JPY
+7df64601-26f0-460f-8182-0a85678d2b16,01/25/2028 23:50:00,Corporate Service Price Index (YoY),LOW,JPY
+f7a9f5b1-dc4f-44c8-9c74-9c5b237ddcd8,01/27/2028 05:00:00,Coincident Index,LOW,JPY
+fec217a1-880d-4ff0-b5ae-60e1517a3f39,01/27/2028 05:00:00,Leading Economic Index,LOW,JPY
+fd65a374-acc5-4f1f-a1f5-56c69872f21c,01/30/2028 23:50:00,Industrial Production (MoM),LOW,JPY
+2c9750e5-bf90-4d26-b6d8-e5a6e2487f42,01/30/2028 23:50:00,Industrial Production (YoY),LOW,JPY
+3f549bc6-9feb-4cd4-9959-26eed1144083,01/30/2028 23:50:00,Large Retailer Sales,MEDIUM,JPY
+74984cab-d5d4-4092-8ce0-8763563ab57c,01/30/2028 23:50:00,Retail Trade (YoY),MEDIUM,JPY
+e8c36922-17c4-4c7c-8817-449317ac409d,01/30/2028 23:50:00,Retail Trade s.a (MoM),MEDIUM,JPY
+39799a54-3d05-4956-aa3d-8d7c34894f94,01/31/2028 05:00:00,Annualized Housing Starts,LOW,JPY
+2d6b8682-9e1a-42cf-83b9-f6750d60a536,01/31/2028 05:00:00,Construction Orders (YoY),LOW,JPY
+00dc721b-870a-494a-ad59-7cb7697a4318,01/31/2028 05:00:00,Housing Starts (YoY),LOW,JPY
+05eefd02-97e3-4713-a872-ff4497c7aa2e,01/31/2028 23:30:00,Jobs / Applicants Ratio,LOW,JPY
+20645585-d4f8-4bdf-930b-52338167caff,01/31/2028 23:30:00,Tokyo Consumer Price Index (YoY),HIGH,JPY
+5e2a2b60-b9c7-4573-8ddb-72d64c20eecd,01/31/2028 23:30:00,"Tokyo CPI ex Food, Energy (YoY)",HIGH,JPY
+acc9111e-2eae-49af-b006-265227ba41a9,01/31/2028 23:30:00,Tokyo CPI ex Fresh Food (YoY),MEDIUM,JPY
+68962b37-523a-4fb0-8fa0-927ef566cb4f,01/31/2028 23:30:00,Unemployment Rate,MEDIUM,JPY
